@@ -1,0 +1,2302 @@
+{
+  "retiredAt": "2026-10-30",
+  "products": [
+    {
+      "id": "wpc-d114-c2-10",
+      "slug": "wpc-interior-doors-d114-c2-10",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C2-10",
+        "ar": "D114-C2-10"
+      },
+      "code": "D114-C2-10",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c2-10-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c2-10.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=2",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=2",
+      "sourceSha256": "e7e3623527c24a44d99dabc5dd4bbb4e31e3966e26a28c8288fd75dd61dd3d1d",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c182",
+      "slug": "wpc-interior-doors-d114-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C182",
+        "ar": "D114-C182"
+      },
+      "code": "D114-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=3",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=3",
+      "sourceSha256": "89199b274e88054ff616571b9e629fec65c9c9db56a31f4e181cea024923f1d2",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c132",
+      "slug": "wpc-interior-doors-d114-c132",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C132",
+        "ar": "D114-C132"
+      },
+      "code": "D114-C132",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c132-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c132.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=4",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=4",
+      "sourceSha256": "ba52535ba480059d176310febcec6a3eb4d09a56196879e4d919964d8d5339d8",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c021",
+      "slug": "wpc-interior-doors-d114-c021",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C021",
+        "ar": "D114-C021"
+      },
+      "code": "D114-C021",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c021-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c021.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=5",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=5",
+      "sourceSha256": "d49eb085a6365e08ef1031a4cf58f738a6a9d97093f42c204f5de48a488e18b3",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c091",
+      "slug": "wpc-interior-doors-d114-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C091",
+        "ar": "D114-C091"
+      },
+      "code": "D114-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=6",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=6",
+      "sourceSha256": "e561bd00910f16405cc0d4419cbd88de7c1fc57b7beb7008ba3b731a1212cf4a",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c173",
+      "slug": "wpc-interior-doors-d114-c173",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C173",
+        "ar": "D114-C173"
+      },
+      "code": "D114-C173",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c173-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c173.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=7",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=7",
+      "sourceSha256": "5fc9925709f4893f3ecc1686588cc3630d51b502a13eb28978147fec095a1333",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c205",
+      "slug": "wpc-interior-doors-d114-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C205",
+        "ar": "D114-C205"
+      },
+      "code": "D114-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=8",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=8",
+      "sourceSha256": "8567e5b80ab6ab8c90b0b905ea3bf72997e32bdf42dab5c4af42980fd49c8617",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c160",
+      "slug": "wpc-interior-doors-d114-c160",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C160",
+        "ar": "D114-C160"
+      },
+      "code": "D114-C160",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c160-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c160.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=9",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=9",
+      "sourceSha256": "2fddeb538fba91d48141a38473b26d0ca23022cfdcb488b5f83826cb31f957f9",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c198",
+      "slug": "wpc-interior-doors-d114-c198",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C198",
+        "ar": "D114-C198"
+      },
+      "code": "D114-C198",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c198-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c198.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=10",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=10",
+      "sourceSha256": "efce457313c0155597b3e7bbe941ab05f9b4fc645e8bef2d1c29987fb850d70d",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c115",
+      "slug": "wpc-interior-doors-d114-c115",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C115",
+        "ar": "D114-C115"
+      },
+      "code": "D114-C115",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c115-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c115.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=11",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=11",
+      "sourceSha256": "176a560301941a9fa036b7c7eee207ffd5a90344f0683f84bbaf1a66ed79da7c",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d114-c8001",
+      "slug": "wpc-interior-doors-d114-c8001",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D114-C8001",
+        "ar": "D114-C8001"
+      },
+      "code": "D114-C8001",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d114-c8001-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d114-c8001.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=12",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=12",
+      "sourceSha256": "604ee52dad85f32ead630c772bf1826ca66bd93faf1ac17894f9a859cb965d03",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d113-c115",
+      "slug": "wpc-interior-doors-d113-c115",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D113-C115",
+        "ar": "D113-C115"
+      },
+      "code": "D113-C115",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d113-c115-light-wood-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d113-c115-light-wood.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=13",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=13",
+      "sourceSha256": "48615572fe0af1df6b4bb2e070753cb0c56da0feff6b9c69afbad8e6a86f34b2",
+      "uploadBatch": "2026-10-04-wpc-interior-doors",
+      "additionalImages": [
+        {
+          "image": "/catalog/branded/wpc/d113-c115-pale-grey-elmelegi-v1.webp",
+          "label": {
+            "en": "Pale grey finish",
+            "ar": "تشطيب رمادي فاتح"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wpc-d112-c091",
+      "slug": "wpc-interior-doors-d112-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D112-C091",
+        "ar": "D112-C091"
+      },
+      "code": "D112-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d112-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d112-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=14",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=14",
+      "sourceSha256": "d57ba95a557a4d5058c9e000aa7716d079a0378b1a2ef255c1cb469fe5159653",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d112-c160",
+      "slug": "wpc-interior-doors-d112-c160",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D112-C160",
+        "ar": "D112-C160"
+      },
+      "code": "D112-C160",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d112-c160-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d112-c160.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=14",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=14",
+      "sourceSha256": "47aee123b247d1e5c0dc85984bfe7a1a4581304475025d4946fc77a8d5ac58a7",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d109-c2-10",
+      "slug": "wpc-interior-doors-d109-c2-10",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D109-C2-10",
+        "ar": "D109-C2-10"
+      },
+      "code": "D109-C2-10",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d109-c2-10-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d109-c2-10.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=15",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=15",
+      "sourceSha256": "5b538bcc7659f0b8755dcd6f6d18c3592c02356e5a593d64af7b0cda62f1f91d",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d109-c160",
+      "slug": "wpc-interior-doors-d109-c160",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D109-C160",
+        "ar": "D109-C160"
+      },
+      "code": "D109-C160",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d109-c160-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d109-c160.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=15",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=15",
+      "sourceSha256": "42f4898dc35a2f92de7cee0943b91f929e0c3bbdc82b73a1c75428b16423e8b0",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d103-c21",
+      "slug": "wpc-interior-doors-d103-c21",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D103-C21",
+        "ar": "D103-C21"
+      },
+      "code": "D103-C21",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d103-c21-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d103-c21.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=16",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=16",
+      "sourceSha256": "111feb6a55a5f761f0a39653fe28586cc6486b68131b7388ccbebe2a37228197",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d103-c173",
+      "slug": "wpc-interior-doors-d103-c173",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D103-C173",
+        "ar": "D103-C173"
+      },
+      "code": "D103-C173",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d103-c173-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d103-c173.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=16",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=16",
+      "sourceSha256": "999c1d96b80edd64fdfaac9f1a98b7327b4fa8d3246f9e327464fe4997918bf3",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d125-c091",
+      "slug": "wpc-interior-doors-d125-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D125-C091",
+        "ar": "D125-C091"
+      },
+      "code": "D125-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d125-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d125-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=17",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=17",
+      "sourceSha256": "1adb8cbac3b875599937ab4eab319594ec1ef243d3fa554cd95584815f90c1a4",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d125-c132",
+      "slug": "wpc-interior-doors-d125-c132",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D125-C132",
+        "ar": "D125-C132"
+      },
+      "code": "D125-C132",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d125-c132-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d125-c132.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=17",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=17",
+      "sourceSha256": "63ccf5b71bc02d6f75e37bd6c084b0dfcebec3d087f726066bf5664785fce24f",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d130-c182",
+      "slug": "wpc-interior-doors-d130-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D130-C182",
+        "ar": "D130-C182"
+      },
+      "code": "D130-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d130-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d130-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=18",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=18",
+      "sourceSha256": "59749e1e0896c27f658dc6a04cd3666a03ecd40b2ea13bda1337e9cbaaef8269",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d130-c205",
+      "slug": "wpc-interior-doors-d130-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D130-C205",
+        "ar": "D130-C205"
+      },
+      "code": "D130-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d130-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d130-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=18",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=18",
+      "sourceSha256": "53e67b4dc3b41dc98368c6e61914b9972ebe41c720bacd38f727294bd426556c",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d115-c21",
+      "slug": "wpc-interior-doors-d115-c21",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D115-C21",
+        "ar": "D115-C21"
+      },
+      "code": "D115-C21",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d115-c21-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d115-c21.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=19",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=19",
+      "sourceSha256": "ac0bad9b36fff8a8d4cb7acf5eb6ba33c5eb4bedc2efdd7dc395453ae5c856f5",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d115-c091",
+      "slug": "wpc-interior-doors-d115-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D115-C091",
+        "ar": "D115-C091"
+      },
+      "code": "D115-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d115-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d115-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=19",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=19",
+      "sourceSha256": "89fa4d295bbaebc17d724bc4affab9726cd0a0a99404823f0fa58ae5883e980d",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d123-c132",
+      "slug": "wpc-interior-doors-d123-c132",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D123-C132",
+        "ar": "D123-C132"
+      },
+      "code": "D123-C132",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d123-c132-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d123-c132.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=20",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=20",
+      "sourceSha256": "f5e793f5fa0967481d7e04b0b2aa96172e5be04d79eb1a265b5b9e77c2ef4139",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d123-c182",
+      "slug": "wpc-interior-doors-d123-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D123-C182",
+        "ar": "D123-C182"
+      },
+      "code": "D123-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d123-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d123-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=20",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=20",
+      "sourceSha256": "c19cb7248606d2e52dff467223da604e47807222bec912d0d8aadf141616e921",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d124-c115",
+      "slug": "wpc-interior-doors-d124-c115",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D124-C115",
+        "ar": "D124-C115"
+      },
+      "code": "D124-C115",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d124-c115-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d124-c115.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=22",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=22",
+      "sourceSha256": "a0035bfc3ec8f8c1c6261fcab43d65cad06f10685be1fad4d724934adec55ed7",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d124-c198",
+      "slug": "wpc-interior-doors-d124-c198",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D124-C198",
+        "ar": "D124-C198"
+      },
+      "code": "D124-C198",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d124-c198-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d124-c198.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=22",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=22",
+      "sourceSha256": "a7b0be91be2fb13bf4064b65bfcc9c317e36344f1fac80fc6e8aa3aefe74bc61",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d131-c21",
+      "slug": "wpc-interior-doors-d131-c21",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D131-C21",
+        "ar": "D131-C21"
+      },
+      "code": "D131-C21",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d131-c21-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d131-c21.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=23",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=23",
+      "sourceSha256": "5d46a9013337ed51dd34a51142a440b96b4208a6aa4c66191d8e1c009d7a9202",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d131-c198",
+      "slug": "wpc-interior-doors-d131-c198",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D131-C198",
+        "ar": "D131-C198"
+      },
+      "code": "D131-C198",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d131-c198-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d131-c198.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=23",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=23",
+      "sourceSha256": "e65fd4d431bc4814f3de0c26f77385fffe1c38dc68bf0745b55100d2917a1bb4",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d132-c091",
+      "slug": "wpc-interior-doors-d132-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D132-C091",
+        "ar": "D132-C091"
+      },
+      "code": "D132-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d132-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d132-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=24",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=24",
+      "sourceSha256": "db11ad5c68e85125fd2dfa735274c9f9c743278adeb837d0b7c84137bb90923a",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d132-c132",
+      "slug": "wpc-interior-doors-d132-c132",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D132-C132",
+        "ar": "D132-C132"
+      },
+      "code": "D132-C132",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d132-c132-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d132-c132.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=24",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=24",
+      "sourceSha256": "eea36531af62a073978cc90b2cedc8bdf7f40c91811729de0d6c843cc6ad4e9e",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d133-c205",
+      "slug": "wpc-interior-doors-d133-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D133-C205",
+        "ar": "D133-C205"
+      },
+      "code": "D133-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d133-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d133-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=25",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=25",
+      "sourceSha256": "67fac2e1cea77312dbb067dc14fe87de0604ccad2371bf4b171c5c6a335a6506",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d133-c21",
+      "slug": "wpc-interior-doors-d133-c21",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D133-C21",
+        "ar": "D133-C21"
+      },
+      "code": "D133-C21",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d133-c21-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d133-c21.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=25",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=25",
+      "sourceSha256": "c55fd7708405f9ca34477b25ec51fc803f2b4a1aa941b0b7736edb2497dcc8a1",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d400-c205",
+      "slug": "wpc-interior-doors-d400-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D400-C205",
+        "ar": "D400-C205"
+      },
+      "code": "D400-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d400-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d400-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=26",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=26",
+      "sourceSha256": "562e2dc17e4bba05c3bd6917ac0c021601361d9d3364ced25ae68bca8dd393c2",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d400-c182",
+      "slug": "wpc-interior-doors-d400-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D400-C182",
+        "ar": "D400-C182"
+      },
+      "code": "D400-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d400-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d400-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=26",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=26",
+      "sourceSha256": "561984689bccfd101612f33c6161bc3cef10f46a32819557bfdca4962608ee9b",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d100-c205",
+      "slug": "wpc-interior-doors-d100-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D100-C205",
+        "ar": "D100-C205"
+      },
+      "code": "D100-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d100-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d100-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=27",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=27",
+      "sourceSha256": "b13c0d75a6bead3399a18d37d071300733beb9f4b8669ef753e3366059e9ee34",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d100-c155",
+      "slug": "wpc-interior-doors-d100-c155",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D100-C155",
+        "ar": "D100-C155"
+      },
+      "code": "D100-C155",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d100-c155-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d100-c155.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=27",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=27",
+      "sourceSha256": "6f5c61b1176d1f9579cba525d4be14585f1c4072808b1faf5ba197a6cc32f246",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d104-c182",
+      "slug": "wpc-interior-doors-d104-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D104-C182",
+        "ar": "D104-C182"
+      },
+      "code": "D104-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d104-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d104-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=28",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=28",
+      "sourceSha256": "b36400c29d186e3fcb2cd97dac644b3a967efd473913b08f027ddfffe7fb21ed",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d104-c198",
+      "slug": "wpc-interior-doors-d104-c198",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D104-C198",
+        "ar": "D104-C198"
+      },
+      "code": "D104-C198",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d104-c198-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d104-c198.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=28",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=28",
+      "sourceSha256": "d3fd1bdfcebc9087bd8eab5914918902ff1429fc36c8b6ef0abbdbd46f02004a",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c205",
+      "slug": "wpc-interior-doors-d120-c205",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C205",
+        "ar": "D120-C205"
+      },
+      "code": "D120-C205",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c205-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c205.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "826e743f6ba25f8e06df0820d09d57dd9f9a4343da94e211247cc0d60027ec64",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c115",
+      "slug": "wpc-interior-doors-d120-c115",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C115",
+        "ar": "D120-C115"
+      },
+      "code": "D120-C115",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c115-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c115.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "48cd36702ddb5c0a5a7286352f240f68e02b1d9ff515763bf5b7d3af743d57c6",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c182",
+      "slug": "wpc-interior-doors-d120-c182",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C182",
+        "ar": "D120-C182"
+      },
+      "code": "D120-C182",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c182-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c182.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "7213bd0549a732c52e1a42f04a43b0df7fa0d41977981b01271343d4cafd43b2",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c091",
+      "slug": "wpc-interior-doors-d120-c091",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C091",
+        "ar": "D120-C091"
+      },
+      "code": "D120-C091",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c091-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c091.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "6cdf97a3b62964ea0edab354354d442610e5447ea2d03e4afca6f815c9413db6",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c021",
+      "slug": "wpc-interior-doors-d120-c021",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C021",
+        "ar": "D120-C021"
+      },
+      "code": "D120-C021",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c021-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c021.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "f096eda35b14ed5d4952cab22ef2b633de94c5420e984d29832072293afc4cde",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    },
+    {
+      "id": "wpc-d120-c160",
+      "slug": "wpc-interior-doors-d120-c160",
+      "family": "interior",
+      "category": "wpc-interior-doors",
+      "categoryName": {
+        "en": "WPC Interior Doors",
+        "ar": "أبواب داخلية WPC"
+      },
+      "name": {
+        "en": "D120-C160",
+        "ar": "D120-C160"
+      },
+      "code": "D120-C160",
+      "description": {
+        "en": "WPC interior door with a wood-texture finish and the design shown. One-piece door leaf without filler, with a matching frame. Ask us to confirm the required size, finish and installation details.",
+        "ar": "باب داخلي WPC بتشطيب بملمس الخشب والتصميم الموضح. ضلفة قطعة واحدة بدون حشوات مع حلق مطابق. تواصل معنا لتأكيد المقاس والتشطيب وتفاصيل التركيب المطلوبة."
+      },
+      "image": "/catalog/branded/wpc/d120-c160-elmelegi-v1.webp",
+      "imageWidth": 1200,
+      "imageHeight": 1500,
+      "originalImage": "data/source-images/wpc/d120-c160.png",
+      "sourceUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceImageUrl": "customer-upload://Untitled%20design.pdf#page=29",
+      "sourceSha256": "8ab189a24b59737d960b310fb5e494d0099844ab8156e3e4699fc9c866f84165",
+      "uploadBatch": "2026-10-04-wpc-interior-doors"
+    }
+  ],
+  "manifest": {
+    "sourcePdf": "Untitled design.pdf",
+    "doors": [
+      {
+        "code": "D114-C2-10",
+        "page": 2,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c2-10.png",
+        "crop": [
+          20,
+          390,
+          664,
+          1764
+        ],
+        "sourceSha256": "e7e3623527c24a44d99dabc5dd4bbb4e31e3966e26a28c8288fd75dd61dd3d1d"
+      },
+      {
+        "code": "D114-C182",
+        "page": 3,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c182.png",
+        "crop": [
+          20,
+          396,
+          664,
+          1760
+        ],
+        "sourceSha256": "89199b274e88054ff616571b9e629fec65c9c9db56a31f4e181cea024923f1d2"
+      },
+      {
+        "code": "D114-C132",
+        "page": 4,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c132.png",
+        "crop": [
+          20,
+          386,
+          664,
+          1766
+        ],
+        "sourceSha256": "ba52535ba480059d176310febcec6a3eb4d09a56196879e4d919964d8d5339d8"
+      },
+      {
+        "code": "D114-C021",
+        "page": 5,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c021.png",
+        "crop": [
+          20,
+          394,
+          664,
+          1774
+        ],
+        "sourceSha256": "d49eb085a6365e08ef1031a4cf58f738a6a9d97093f42c204f5de48a488e18b3"
+      },
+      {
+        "code": "D114-C091",
+        "page": 6,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c091.png",
+        "crop": [
+          20,
+          394,
+          664,
+          1760
+        ],
+        "sourceSha256": "e561bd00910f16405cc0d4419cbd88de7c1fc57b7beb7008ba3b731a1212cf4a"
+      },
+      {
+        "code": "D114-C173",
+        "page": 7,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c173.png",
+        "crop": [
+          20,
+          402,
+          664,
+          1770
+        ],
+        "sourceSha256": "5fc9925709f4893f3ecc1686588cc3630d51b502a13eb28978147fec095a1333"
+      },
+      {
+        "code": "D114-C205",
+        "page": 8,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c205.png",
+        "crop": [
+          20,
+          392,
+          664,
+          1770
+        ],
+        "sourceSha256": "8567e5b80ab6ab8c90b0b905ea3bf72997e32bdf42dab5c4af42980fd49c8617"
+      },
+      {
+        "code": "D114-C160",
+        "page": 9,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c160.png",
+        "crop": [
+          20,
+          402,
+          664,
+          1762
+        ],
+        "sourceSha256": "2fddeb538fba91d48141a38473b26d0ca23022cfdcb488b5f83826cb31f957f9"
+      },
+      {
+        "code": "D114-C198",
+        "page": 10,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c198.png",
+        "crop": [
+          20,
+          402,
+          664,
+          1766
+        ],
+        "sourceSha256": "efce457313c0155597b3e7bbe941ab05f9b4fc645e8bef2d1c29987fb850d70d"
+      },
+      {
+        "code": "D114-C115",
+        "page": 11,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c115.png",
+        "crop": [
+          20,
+          392,
+          664,
+          1768
+        ],
+        "sourceSha256": "176a560301941a9fa036b7c7eee207ffd5a90344f0683f84bbaf1a66ed79da7c"
+      },
+      {
+        "code": "D114-C8001",
+        "page": 12,
+        "variant": "",
+        "source": "data/source-images/wpc/d114-c8001.png",
+        "crop": [
+          44,
+          326,
+          732,
+          1820
+        ],
+        "sourceSha256": "604ee52dad85f32ead630c772bf1826ca66bd93faf1ac17894f9a859cb965d03"
+      },
+      {
+        "code": "D113-C115",
+        "page": 13,
+        "variant": "-light-wood",
+        "source": "data/source-images/wpc/d113-c115-light-wood.png",
+        "crop": [
+          20,
+          386,
+          690,
+          1740
+        ],
+        "sourceSha256": "48615572fe0af1df6b4bb2e070753cb0c56da0feff6b9c69afbad8e6a86f34b2"
+      },
+      {
+        "code": "D113-C115",
+        "page": 13,
+        "variant": "-pale-grey",
+        "source": "data/source-images/wpc/d113-c115-pale-grey.png",
+        "crop": [
+          756,
+          386,
+          1400,
+          1748
+        ],
+        "sourceSha256": "4ebf9c2e09f5dc7b3925fbb049def7a8ec643fdda708a189a7939b4b52024f3c"
+      },
+      {
+        "code": "D112-C091",
+        "page": 14,
+        "variant": "",
+        "source": "data/source-images/wpc/d112-c091.png",
+        "crop": [
+          20,
+          384,
+          690,
+          1746
+        ],
+        "sourceSha256": "d57ba95a557a4d5058c9e000aa7716d079a0378b1a2ef255c1cb469fe5159653"
+      },
+      {
+        "code": "D112-C160",
+        "page": 14,
+        "variant": "",
+        "source": "data/source-images/wpc/d112-c160.png",
+        "crop": [
+          756,
+          386,
+          1400,
+          1746
+        ],
+        "sourceSha256": "47aee123b247d1e5c0dc85984bfe7a1a4581304475025d4946fc77a8d5ac58a7"
+      },
+      {
+        "code": "D109-C2-10",
+        "page": 15,
+        "variant": "",
+        "source": "data/source-images/wpc/d109-c2-10.png",
+        "crop": [
+          20,
+          386,
+          690,
+          1758
+        ],
+        "sourceSha256": "5b538bcc7659f0b8755dcd6f6d18c3592c02356e5a593d64af7b0cda62f1f91d"
+      },
+      {
+        "code": "D109-C160",
+        "page": 15,
+        "variant": "",
+        "source": "data/source-images/wpc/d109-c160.png",
+        "crop": [
+          756,
+          390,
+          1400,
+          1756
+        ],
+        "sourceSha256": "42f4898dc35a2f92de7cee0943b91f929e0c3bbdc82b73a1c75428b16423e8b0"
+      },
+      {
+        "code": "D103-C21",
+        "page": 16,
+        "variant": "",
+        "source": "data/source-images/wpc/d103-c21.png",
+        "crop": [
+          20,
+          390,
+          690,
+          1760
+        ],
+        "sourceSha256": "111feb6a55a5f761f0a39653fe28586cc6486b68131b7388ccbebe2a37228197"
+      },
+      {
+        "code": "D103-C173",
+        "page": 16,
+        "variant": "",
+        "source": "data/source-images/wpc/d103-c173.png",
+        "crop": [
+          756,
+          388,
+          1400,
+          1758
+        ],
+        "sourceSha256": "999c1d96b80edd64fdfaac9f1a98b7327b4fa8d3246f9e327464fe4997918bf3"
+      },
+      {
+        "code": "D125-C091",
+        "page": 17,
+        "variant": "",
+        "source": "data/source-images/wpc/d125-c091.png",
+        "crop": [
+          20,
+          412,
+          690,
+          1768
+        ],
+        "sourceSha256": "1adb8cbac3b875599937ab4eab319594ec1ef243d3fa554cd95584815f90c1a4"
+      },
+      {
+        "code": "D125-C132",
+        "page": 17,
+        "variant": "",
+        "source": "data/source-images/wpc/d125-c132.png",
+        "crop": [
+          756,
+          420,
+          1400,
+          1760
+        ],
+        "sourceSha256": "63ccf5b71bc02d6f75e37bd6c084b0dfcebec3d087f726066bf5664785fce24f"
+      },
+      {
+        "code": "D130-C182",
+        "page": 18,
+        "variant": "",
+        "source": "data/source-images/wpc/d130-c182.png",
+        "crop": [
+          20,
+          386,
+          690,
+          1750
+        ],
+        "sourceSha256": "59749e1e0896c27f658dc6a04cd3666a03ecd40b2ea13bda1337e9cbaaef8269"
+      },
+      {
+        "code": "D130-C205",
+        "page": 18,
+        "variant": "",
+        "source": "data/source-images/wpc/d130-c205.png",
+        "crop": [
+          756,
+          386,
+          1400,
+          1752
+        ],
+        "sourceSha256": "53e67b4dc3b41dc98368c6e61914b9972ebe41c720bacd38f727294bd426556c"
+      },
+      {
+        "code": "D115-C21",
+        "page": 19,
+        "variant": "",
+        "source": "data/source-images/wpc/d115-c21.png",
+        "crop": [
+          20,
+          356,
+          690,
+          1710
+        ],
+        "sourceSha256": "ac0bad9b36fff8a8d4cb7acf5eb6ba33c5eb4bedc2efdd7dc395453ae5c856f5"
+      },
+      {
+        "code": "D115-C091",
+        "page": 19,
+        "variant": "",
+        "source": "data/source-images/wpc/d115-c091.png",
+        "crop": [
+          756,
+          356,
+          1400,
+          1710
+        ],
+        "sourceSha256": "89fa4d295bbaebc17d724bc4affab9726cd0a0a99404823f0fa58ae5883e980d"
+      },
+      {
+        "code": "D123-C132",
+        "page": 20,
+        "variant": "",
+        "source": "data/source-images/wpc/d123-c132.png",
+        "crop": [
+          20,
+          392,
+          690,
+          1760
+        ],
+        "sourceSha256": "f5e793f5fa0967481d7e04b0b2aa96172e5be04d79eb1a265b5b9e77c2ef4139"
+      },
+      {
+        "code": "D123-C182",
+        "page": 20,
+        "variant": "",
+        "source": "data/source-images/wpc/d123-c182.png",
+        "crop": [
+          756,
+          392,
+          1400,
+          1762
+        ],
+        "sourceSha256": "c19cb7248606d2e52dff467223da604e47807222bec912d0d8aadf141616e921"
+      },
+      {
+        "code": "D124-C115",
+        "page": 22,
+        "variant": "",
+        "source": "data/source-images/wpc/d124-c115.png",
+        "crop": [
+          20,
+          386,
+          690,
+          1768
+        ],
+        "sourceSha256": "a0035bfc3ec8f8c1c6261fcab43d65cad06f10685be1fad4d724934adec55ed7"
+      },
+      {
+        "code": "D124-C198",
+        "page": 22,
+        "variant": "",
+        "source": "data/source-images/wpc/d124-c198.png",
+        "crop": [
+          756,
+          386,
+          1400,
+          1760
+        ],
+        "sourceSha256": "a7b0be91be2fb13bf4064b65bfcc9c317e36344f1fac80fc6e8aa3aefe74bc61"
+      },
+      {
+        "code": "D131-C21",
+        "page": 23,
+        "variant": "",
+        "source": "data/source-images/wpc/d131-c21.png",
+        "crop": [
+          20,
+          390,
+          690,
+          1746
+        ],
+        "sourceSha256": "5d46a9013337ed51dd34a51142a440b96b4208a6aa4c66191d8e1c009d7a9202"
+      },
+      {
+        "code": "D131-C198",
+        "page": 23,
+        "variant": "",
+        "source": "data/source-images/wpc/d131-c198.png",
+        "crop": [
+          756,
+          390,
+          1400,
+          1746
+        ],
+        "sourceSha256": "e65fd4d431bc4814f3de0c26f77385fffe1c38dc68bf0745b55100d2917a1bb4"
+      },
+      {
+        "code": "D132-C091",
+        "page": 24,
+        "variant": "",
+        "source": "data/source-images/wpc/d132-c091.png",
+        "crop": [
+          20,
+          386,
+          690,
+          1750
+        ],
+        "sourceSha256": "db11ad5c68e85125fd2dfa735274c9f9c743278adeb837d0b7c84137bb90923a"
+      },
+      {
+        "code": "D132-C132",
+        "page": 24,
+        "variant": "",
+        "source": "data/source-images/wpc/d132-c132.png",
+        "crop": [
+          756,
+          386,
+          1400,
+          1750
+        ],
+        "sourceSha256": "eea36531af62a073978cc90b2cedc8bdf7f40c91811729de0d6c843cc6ad4e9e"
+      },
+      {
+        "code": "D133-C205",
+        "page": 25,
+        "variant": "",
+        "source": "data/source-images/wpc/d133-c205.png",
+        "crop": [
+          20,
+          388,
+          690,
+          1756
+        ],
+        "sourceSha256": "67fac2e1cea77312dbb067dc14fe87de0604ccad2371bf4b171c5c6a335a6506"
+      },
+      {
+        "code": "D133-C21",
+        "page": 25,
+        "variant": "",
+        "source": "data/source-images/wpc/d133-c21.png",
+        "crop": [
+          756,
+          388,
+          1400,
+          1752
+        ],
+        "sourceSha256": "c55fd7708405f9ca34477b25ec51fc803f2b4a1aa941b0b7736edb2497dcc8a1"
+      },
+      {
+        "code": "D400-C205",
+        "page": 26,
+        "variant": "",
+        "source": "data/source-images/wpc/d400-c205.png",
+        "crop": [
+          20,
+          392,
+          690,
+          1752
+        ],
+        "sourceSha256": "562e2dc17e4bba05c3bd6917ac0c021601361d9d3364ced25ae68bca8dd393c2"
+      },
+      {
+        "code": "D400-C182",
+        "page": 26,
+        "variant": "",
+        "source": "data/source-images/wpc/d400-c182.png",
+        "crop": [
+          756,
+          390,
+          1400,
+          1750
+        ],
+        "sourceSha256": "561984689bccfd101612f33c6161bc3cef10f46a32819557bfdca4962608ee9b"
+      },
+      {
+        "code": "D100-C205",
+        "page": 27,
+        "variant": "",
+        "source": "data/source-images/wpc/d100-c205.png",
+        "crop": [
+          20,
+          394,
+          690,
+          1758
+        ],
+        "sourceSha256": "b13c0d75a6bead3399a18d37d071300733beb9f4b8669ef753e3366059e9ee34"
+      },
+      {
+        "code": "D100-C155",
+        "page": 27,
+        "variant": "",
+        "source": "data/source-images/wpc/d100-c155.png",
+        "crop": [
+          756,
+          392,
+          1400,
+          1758
+        ],
+        "sourceSha256": "6f5c61b1176d1f9579cba525d4be14585f1c4072808b1faf5ba197a6cc32f246"
+      },
+      {
+        "code": "D104-C182",
+        "page": 28,
+        "variant": "",
+        "source": "data/source-images/wpc/d104-c182.png",
+        "crop": [
+          20,
+          384,
+          690,
+          1752
+        ],
+        "sourceSha256": "b36400c29d186e3fcb2cd97dac644b3a967efd473913b08f027ddfffe7fb21ed"
+      },
+      {
+        "code": "D104-C198",
+        "page": 28,
+        "variant": "",
+        "source": "data/source-images/wpc/d104-c198.png",
+        "crop": [
+          756,
+          384,
+          1400,
+          1752
+        ],
+        "sourceSha256": "d3fd1bdfcebc9087bd8eab5914918902ff1429fc36c8b6ef0abbdbd46f02004a"
+      },
+      {
+        "code": "D120-C205",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c205.png",
+        "crop": [
+          84,
+          380,
+          404,
+          1046
+        ],
+        "sourceSha256": "826e743f6ba25f8e06df0820d09d57dd9f9a4343da94e211247cc0d60027ec64"
+      },
+      {
+        "code": "D120-C115",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c115.png",
+        "crop": [
+          546,
+          386,
+          868,
+          1048
+        ],
+        "sourceSha256": "48cd36702ddb5c0a5a7286352f240f68e02b1d9ff515763bf5b7d3af743d57c6"
+      },
+      {
+        "code": "D120-C182",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c182.png",
+        "crop": [
+          998,
+          382,
+          1316,
+          1040
+        ],
+        "sourceSha256": "7213bd0549a732c52e1a42f04a43b0df7fa0d41977981b01271343d4cafd43b2"
+      },
+      {
+        "code": "D120-C091",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c091.png",
+        "crop": [
+          84,
+          1124,
+          404,
+          1786
+        ],
+        "sourceSha256": "6cdf97a3b62964ea0edab354354d442610e5447ea2d03e4afca6f815c9413db6"
+      },
+      {
+        "code": "D120-C021",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c021.png",
+        "crop": [
+          548,
+          1130,
+          870,
+          1792
+        ],
+        "sourceSha256": "f096eda35b14ed5d4952cab22ef2b633de94c5420e984d29832072293afc4cde"
+      },
+      {
+        "code": "D120-C160",
+        "page": 29,
+        "variant": "",
+        "source": "data/source-images/wpc/d120-c160.png",
+        "crop": [
+          998,
+          1136,
+          1320,
+          1792
+        ],
+        "sourceSha256": "8ab189a24b59737d960b310fb5e494d0099844ab8156e3e4699fc9c866f84165"
+      }
+    ]
+  },
+  "provenance": {
+    "sourcePdf": "Untitled design.pdf",
+    "tool": "image_gen",
+    "background": "/backgrounds/cpl-gallery.png",
+    "images": [
+      {
+        "code": "D114-C2-10",
+        "variant": "",
+        "sourcePage": 2,
+        "sourceImage": "data/source-images/wpc/d114-c2-10.png",
+        "image": "/catalog/branded/wpc/d114-c2-10-elmelegi-v1.webp",
+        "sourceSha256": "e7e3623527c24a44d99dabc5dd4bbb4e31e3966e26a28c8288fd75dd61dd3d1d",
+        "prompt": "Elmelegi WPC showroom master: preserve catalogue door, install in warm beige and walnut showroom, gold Elmelegi decorations branding and original product code."
+      },
+      {
+        "code": "D114-C182",
+        "variant": "",
+        "sourcePage": 3,
+        "sourceImage": "data/source-images/wpc/d114-c182.png",
+        "image": "/catalog/branded/wpc/d114-c182-elmelegi-v1.webp",
+        "sourceSha256": "89199b274e88054ff616571b9e629fec65c9c9db56a31f4e181cea024923f1d2",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C182\". Preserve image 1's entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2's exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door's brown finish or silver handle if the source differs. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C132",
+        "variant": "",
+        "sourcePage": 4,
+        "sourceImage": "data/source-images/wpc/d114-c132.png",
+        "image": "/catalog/branded/wpc/d114-c132-elmelegi-v1.webp",
+        "sourceSha256": "ba52535ba480059d176310febcec6a3eb4d09a56196879e4d919964d8d5339d8",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C132. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C132\". Preserve image 1's entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2's exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door's brown finish or silver handle if the source differs. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C021",
+        "variant": "",
+        "sourcePage": 5,
+        "sourceImage": "data/source-images/wpc/d114-c021.png",
+        "image": "/catalog/branded/wpc/d114-c021-elmelegi-v1.webp",
+        "sourceSha256": "d49eb085a6365e08ef1031a4cf58f738a6a9d97093f42c204f5de48a488e18b3",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C021. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C021\". Preserve image 1's entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2's exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door's brown finish or silver handle if the source differs. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C091",
+        "variant": "",
+        "sourcePage": 6,
+        "sourceImage": "data/source-images/wpc/d114-c091.png",
+        "image": "/catalog/branded/wpc/d114-c091-elmelegi-v1.webp",
+        "sourceSha256": "e561bd00910f16405cc0d4419cbd88de7c1fc57b7beb7008ba3b731a1212cf4a",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C091\". Preserve image 1's entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2's exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door's brown finish or silver handle if the source differs. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C173",
+        "variant": "",
+        "sourcePage": 7,
+        "sourceImage": "data/source-images/wpc/d114-c173.png",
+        "image": "/catalog/branded/wpc/d114-c173-elmelegi-v1.webp",
+        "sourceSha256": "5fc9925709f4893f3ecc1686588cc3630d51b502a13eb28978147fec095a1333",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C173. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C173\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C205",
+        "variant": "",
+        "sourcePage": 8,
+        "sourceImage": "data/source-images/wpc/d114-c205.png",
+        "image": "/catalog/branded/wpc/d114-c205-elmelegi-v1.webp",
+        "sourceSha256": "8567e5b80ab6ab8c90b0b905ea3bf72997e32bdf42dab5c4af42980fd49c8617",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C160",
+        "variant": "",
+        "sourcePage": 9,
+        "sourceImage": "data/source-images/wpc/d114-c160.png",
+        "image": "/catalog/branded/wpc/d114-c160-elmelegi-v1.webp",
+        "sourceSha256": "2fddeb538fba91d48141a38473b26d0ca23022cfdcb488b5f83826cb31f957f9",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C160. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C160\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C198",
+        "variant": "",
+        "sourcePage": 10,
+        "sourceImage": "data/source-images/wpc/d114-c198.png",
+        "image": "/catalog/branded/wpc/d114-c198-elmelegi-v1.webp",
+        "sourceSha256": "efce457313c0155597b3e7bbe941ab05f9b4fc645e8bef2d1c29987fb850d70d",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C198. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C198\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C115",
+        "variant": "",
+        "sourcePage": 11,
+        "sourceImage": "data/source-images/wpc/d114-c115.png",
+        "image": "/catalog/branded/wpc/d114-c115-elmelegi-v1.webp",
+        "sourceSha256": "176a560301941a9fa036b7c7eee207ffd5a90344f0683f84bbaf1a66ed79da7c",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C115. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C115\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D114-C8001",
+        "variant": "",
+        "sourcePage": 12,
+        "sourceImage": "data/source-images/wpc/d114-c8001.png",
+        "image": "/catalog/branded/wpc/d114-c8001-elmelegi-v1.webp",
+        "sourceSha256": "604ee52dad85f32ead630c772bf1826ca66bd93faf1ac17894f9a859cb965d03",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D114-C8001. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D114-C8001\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D113-C115",
+        "variant": "-light-wood",
+        "sourcePage": 13,
+        "sourceImage": "data/source-images/wpc/d113-c115-light-wood.png",
+        "image": "/catalog/branded/wpc/d113-c115-light-wood-elmelegi-v1.webp",
+        "sourceSha256": "48615572fe0af1df6b4bb2e070753cb0c56da0feff6b9c69afbad8e6a86f34b2",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D113-C115. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D113-C115\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D113-C115",
+        "variant": "-pale-grey",
+        "sourcePage": 13,
+        "sourceImage": "data/source-images/wpc/d113-c115-pale-grey.png",
+        "image": "/catalog/branded/wpc/d113-c115-pale-grey-elmelegi-v1.webp",
+        "sourceSha256": "4ebf9c2e09f5dc7b3925fbb049def7a8ec643fdda708a189a7939b4b52024f3c",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D113-C115. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D113-C115\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D112-C091",
+        "variant": "",
+        "sourcePage": 14,
+        "sourceImage": "data/source-images/wpc/d112-c091.png",
+        "image": "/catalog/branded/wpc/d112-c091-elmelegi-v1.webp",
+        "sourceSha256": "d57ba95a557a4d5058c9e000aa7716d079a0378b1a2ef255c1cb469fe5159653",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D112-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D112-C091\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D112-C160",
+        "variant": "",
+        "sourcePage": 14,
+        "sourceImage": "data/source-images/wpc/d112-c160.png",
+        "image": "/catalog/branded/wpc/d112-c160-elmelegi-v1.webp",
+        "sourceSha256": "47aee123b247d1e5c0dc85984bfe7a1a4581304475025d4946fc77a8d5ac58a7",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D112-C160. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D112-C160\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D109-C2-10",
+        "variant": "",
+        "sourcePage": 15,
+        "sourceImage": "data/source-images/wpc/d109-c2-10.png",
+        "image": "/catalog/branded/wpc/d109-c2-10-elmelegi-v1.webp",
+        "sourceSha256": "5b538bcc7659f0b8755dcd6f6d18c3592c02356e5a593d64af7b0cda62f1f91d",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D109-C2-10. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D109-C2-10\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D109-C160",
+        "variant": "",
+        "sourcePage": 15,
+        "sourceImage": "data/source-images/wpc/d109-c160.png",
+        "image": "/catalog/branded/wpc/d109-c160-elmelegi-v1.webp",
+        "sourceSha256": "42f4898dc35a2f92de7cee0943b91f929e0c3bbdc82b73a1c75428b16423e8b0",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D109-C160. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D109-C160\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D103-C21",
+        "variant": "",
+        "sourcePage": 16,
+        "sourceImage": "data/source-images/wpc/d103-c21.png",
+        "image": "/catalog/branded/wpc/d103-c21-elmelegi-v1.webp",
+        "sourceSha256": "111feb6a55a5f761f0a39653fe28586cc6486b68131b7388ccbebe2a37228197",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D103-C21. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D103-C21\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D103-C173",
+        "variant": "",
+        "sourcePage": 16,
+        "sourceImage": "data/source-images/wpc/d103-c173.png",
+        "image": "/catalog/branded/wpc/d103-c173-elmelegi-v1.webp",
+        "sourceSha256": "999c1d96b80edd64fdfaac9f1a98b7327b4fa8d3246f9e327464fe4997918bf3",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D103-C173. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D103-C173\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D125-C091",
+        "variant": "",
+        "sourcePage": 17,
+        "sourceImage": "data/source-images/wpc/d125-c091.png",
+        "image": "/catalog/branded/wpc/d125-c091-elmelegi-v1.webp",
+        "sourceSha256": "1adb8cbac3b875599937ab4eab319594ec1ef243d3fa554cd95584815f90c1a4",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D125-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D125-C091\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D125-C132",
+        "variant": "",
+        "sourcePage": 17,
+        "sourceImage": "data/source-images/wpc/d125-c132.png",
+        "image": "/catalog/branded/wpc/d125-c132-elmelegi-v1.webp",
+        "sourceSha256": "63ccf5b71bc02d6f75e37bd6c084b0dfcebec3d087f726066bf5664785fce24f",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D125-C132. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D125-C132\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D130-C182",
+        "variant": "",
+        "sourcePage": 18,
+        "sourceImage": "data/source-images/wpc/d130-c182.png",
+        "image": "/catalog/branded/wpc/d130-c182-elmelegi-v1.webp",
+        "sourceSha256": "59749e1e0896c27f658dc6a04cd3666a03ecd40b2ea13bda1337e9cbaaef8269",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D130-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D130-C182\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D130-C205",
+        "variant": "",
+        "sourcePage": 18,
+        "sourceImage": "data/source-images/wpc/d130-c205.png",
+        "image": "/catalog/branded/wpc/d130-c205-elmelegi-v1.webp",
+        "sourceSha256": "53e67b4dc3b41dc98368c6e61914b9972ebe41c720bacd38f727294bd426556c",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D130-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D130-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D115-C21",
+        "variant": "",
+        "sourcePage": 19,
+        "sourceImage": "data/source-images/wpc/d115-c21.png",
+        "image": "/catalog/branded/wpc/d115-c21-elmelegi-v1.webp",
+        "sourceSha256": "ac0bad9b36fff8a8d4cb7acf5eb6ba33c5eb4bedc2efdd7dc395453ae5c856f5",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D115-C21. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D115-C21\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D115-C091",
+        "variant": "",
+        "sourcePage": 19,
+        "sourceImage": "data/source-images/wpc/d115-c091.png",
+        "image": "/catalog/branded/wpc/d115-c091-elmelegi-v1.webp",
+        "sourceSha256": "89fa4d295bbaebc17d724bc4affab9726cd0a0a99404823f0fa58ae5883e980d",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D115-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D115-C091\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D123-C132",
+        "variant": "",
+        "sourcePage": 20,
+        "sourceImage": "data/source-images/wpc/d123-c132.png",
+        "image": "/catalog/branded/wpc/d123-c132-elmelegi-v1.webp",
+        "sourceSha256": "f5e793f5fa0967481d7e04b0b2aa96172e5be04d79eb1a265b5b9e77c2ef4139",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D123-C132. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D123-C132\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D123-C182",
+        "variant": "",
+        "sourcePage": 20,
+        "sourceImage": "data/source-images/wpc/d123-c182.png",
+        "image": "/catalog/branded/wpc/d123-c182-elmelegi-v1.webp",
+        "sourceSha256": "c19cb7248606d2e52dff467223da604e47807222bec912d0d8aadf141616e921",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D123-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D123-C182\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D124-C115",
+        "variant": "",
+        "sourcePage": 22,
+        "sourceImage": "data/source-images/wpc/d124-c115.png",
+        "image": "/catalog/branded/wpc/d124-c115-elmelegi-v1.webp",
+        "sourceSha256": "a0035bfc3ec8f8c1c6261fcab43d65cad06f10685be1fad4d724934adec55ed7",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D124-C115. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D124-C115\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D124-C198",
+        "variant": "",
+        "sourcePage": 22,
+        "sourceImage": "data/source-images/wpc/d124-c198.png",
+        "image": "/catalog/branded/wpc/d124-c198-elmelegi-v1.webp",
+        "sourceSha256": "a7b0be91be2fb13bf4064b65bfcc9c317e36344f1fac80fc6e8aa3aefe74bc61",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D124-C198. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D124-C198\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D131-C21",
+        "variant": "",
+        "sourcePage": 23,
+        "sourceImage": "data/source-images/wpc/d131-c21.png",
+        "image": "/catalog/branded/wpc/d131-c21-elmelegi-v1.webp",
+        "sourceSha256": "5d46a9013337ed51dd34a51142a440b96b4208a6aa4c66191d8e1c009d7a9202",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D131-C21. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D131-C21\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D131-C198",
+        "variant": "",
+        "sourcePage": 23,
+        "sourceImage": "data/source-images/wpc/d131-c198.png",
+        "image": "/catalog/branded/wpc/d131-c198-elmelegi-v1.webp",
+        "sourceSha256": "e65fd4d431bc4814f3de0c26f77385fffe1c38dc68bf0745b55100d2917a1bb4",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D131-C198. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D131-C198\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D132-C091",
+        "variant": "",
+        "sourcePage": 24,
+        "sourceImage": "data/source-images/wpc/d132-c091.png",
+        "image": "/catalog/branded/wpc/d132-c091-elmelegi-v1.webp",
+        "sourceSha256": "db11ad5c68e85125fd2dfa735274c9f9c743278adeb837d0b7c84137bb90923a",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D132-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D132-C091\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D132-C132",
+        "variant": "",
+        "sourcePage": 24,
+        "sourceImage": "data/source-images/wpc/d132-c132.png",
+        "image": "/catalog/branded/wpc/d132-c132-elmelegi-v1.webp",
+        "sourceSha256": "eea36531af62a073978cc90b2cedc8bdf7f40c91811729de0d6c843cc6ad4e9e",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D132-C132. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D132-C132\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D133-C205",
+        "variant": "",
+        "sourcePage": 25,
+        "sourceImage": "data/source-images/wpc/d133-c205.png",
+        "image": "/catalog/branded/wpc/d133-c205-elmelegi-v1.webp",
+        "sourceSha256": "67fac2e1cea77312dbb067dc14fe87de0604ccad2371bf4b171c5c6a335a6506",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D133-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D133-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D133-C21",
+        "variant": "",
+        "sourcePage": 25,
+        "sourceImage": "data/source-images/wpc/d133-c21.png",
+        "image": "/catalog/branded/wpc/d133-c21-elmelegi-v1.webp",
+        "sourceSha256": "c55fd7708405f9ca34477b25ec51fc803f2b4a1aa941b0b7736edb2497dcc8a1",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D133-C21. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D133-C21\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D400-C205",
+        "variant": "",
+        "sourcePage": 26,
+        "sourceImage": "data/source-images/wpc/d400-c205.png",
+        "image": "/catalog/branded/wpc/d400-c205-elmelegi-v1.webp",
+        "sourceSha256": "562e2dc17e4bba05c3bd6917ac0c021601361d9d3364ced25ae68bca8dd393c2",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D400-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D400-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D400-C182",
+        "variant": "",
+        "sourcePage": 26,
+        "sourceImage": "data/source-images/wpc/d400-c182.png",
+        "image": "/catalog/branded/wpc/d400-c182-elmelegi-v1.webp",
+        "sourceSha256": "561984689bccfd101612f33c6161bc3cef10f46a32819557bfdca4962608ee9b",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D400-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D400-C182\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D100-C205",
+        "variant": "",
+        "sourcePage": 27,
+        "sourceImage": "data/source-images/wpc/d100-c205.png",
+        "image": "/catalog/branded/wpc/d100-c205-elmelegi-v1.webp",
+        "sourceSha256": "b13c0d75a6bead3399a18d37d071300733beb9f4b8669ef753e3366059e9ee34",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D100-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D100-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D100-C155",
+        "variant": "",
+        "sourcePage": 27,
+        "sourceImage": "data/source-images/wpc/d100-c155.png",
+        "image": "/catalog/branded/wpc/d100-c155-elmelegi-v1.webp",
+        "sourceSha256": "6f5c61b1176d1f9579cba525d4be14585f1c4072808b1faf5ba197a6cc32f246",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D100-C155. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D100-C155\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D104-C182",
+        "variant": "",
+        "sourcePage": 28,
+        "sourceImage": "data/source-images/wpc/d104-c182.png",
+        "image": "/catalog/branded/wpc/d104-c182-elmelegi-v1.webp",
+        "sourceSha256": "b36400c29d186e3fcb2cd97dac644b3a967efd473913b08f027ddfffe7fb21ed",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D104-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D104-C182\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D104-C198",
+        "variant": "",
+        "sourcePage": 28,
+        "sourceImage": "data/source-images/wpc/d104-c198.png",
+        "image": "/catalog/branded/wpc/d104-c198-elmelegi-v1.webp",
+        "sourceSha256": "d3fd1bdfcebc9087bd8eab5914918902ff1429fc36c8b6ef0abbdbd46f02004a",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D104-C198. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D104-C198\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C205",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c205.png",
+        "image": "/catalog/branded/wpc/d120-c205-elmelegi-v1.webp",
+        "sourceSha256": "826e743f6ba25f8e06df0820d09d57dd9f9a4343da94e211247cc0d60027ec64",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C205. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C205\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C115",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c115.png",
+        "image": "/catalog/branded/wpc/d120-c115-elmelegi-v1.webp",
+        "sourceSha256": "48cd36702ddb5c0a5a7286352f240f68e02b1d9ff515763bf5b7d3af743d57c6",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C115. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C115\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C182",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c182.png",
+        "image": "/catalog/branded/wpc/d120-c182-elmelegi-v1.webp",
+        "sourceSha256": "7213bd0549a732c52e1a42f04a43b0df7fa0d41977981b01271343d4cafd43b2",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C182. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C182\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C091",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c091.png",
+        "image": "/catalog/branded/wpc/d120-c091-elmelegi-v1.webp",
+        "sourceSha256": "6cdf97a3b62964ea0edab354354d442610e5447ea2d03e4afca6f815c9413db6",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C091. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C091\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C021",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c021.png",
+        "image": "/catalog/branded/wpc/d120-c021-elmelegi-v1.webp",
+        "sourceSha256": "f096eda35b14ed5d4952cab22ef2b633de94c5420e984d29832072293afc4cde",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C021. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C021\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      },
+      {
+        "code": "D120-C160",
+        "variant": "",
+        "sourcePage": 29,
+        "sourceImage": "data/source-images/wpc/d120-c160.png",
+        "image": "/catalog/branded/wpc/d120-c160-elmelegi-v1.webp",
+        "sourceSha256": "8ab189a24b59737d960b310fb5e494d0099844ab8156e3e4699fc9c866f84165",
+        "prompt": "Use case: compositing. Image 1 is the edit target, our approved Elmelegi WPC catalogue master. Image 2 is the exact real door for product D120-C160. Change ONLY the door and its full matching frame in image 1 to the complete door in image 2, and change ONLY the bottom-left product code to \"D120-C160\". Preserve image 1 entire beige plaster showroom background, walnut console, lamp, plant, stone floor, camera, composition, dimensions, daylight, gold logo and correctly spelled \"Elmelegi decorations\" branding exactly. Product identity is critical: preserve image 2 exact colour, wood grain, decorative line design, all grooves, panel count, frame, handle colour and shape, lock, key if present, proportions and orientation. Full closed door front-on, neither cut off nor stretched, installed in the same centred opening, floor-aligned. Do not borrow the master door brown finish or silver handle if the source differs. Ignore any surrounding wall or white margin in source image 2; only its full door and frame are the product. No extra elements or text. One portrait 4:5 catalogue product image."
+      }
+    ]
+  }
+}

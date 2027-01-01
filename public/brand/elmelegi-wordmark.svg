@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760">
+  <g transform="translate(180 60)">
+    <path d="M50 438 L189 116 L297 356 L479 50 L485 236" fill="none" stroke="#B48748" stroke-width="100" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="484" cy="374" r="53" fill="#B48748"/>
+  </g>
+  <text x="450" y="655" fill="#B48748" font-family="Arial, sans-serif" font-size="55" font-weight="700" text-anchor="middle">Elmelegi decorations</text>
+</svg>

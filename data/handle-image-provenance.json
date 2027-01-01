@@ -1,0 +1,295 @@
+{
+  "tool": "image_gen",
+  "sourcePdf": "Door Handle Collection-1.pdf",
+  "master": "public/catalog/branded/handles/302-elmelegi-master-v1.png",
+  "images": [
+    {
+      "code": "302",
+      "page": 2,
+      "finish": "Black",
+      "source": "data/source-images/handles/302.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "889408ed10714e177eb4f8883ee348eb74a0ea03dbda0730188378d07ed8939d",
+      "prompt": "Use case: precise-object-edit. Asset type: Elmelegi website door handle product catalogue, portrait 4:5. Image 1 is the edit target: exact real door handle model 302. Preserve its exact black finish, straight slim rectangular lever extending LEFT, square rose, matching square keyhole plate, keys, geometry, proportions, orientation and spacing. Replace only the brown door background with a clean warm ivory matte painted door surface. Close-up premium studio product photography: handle dominant and crystal clear across about 65% canvas width in upper-middle, keyhole plate and complete keys below; generous margins around full hardware. Soft raking daylight from upper left with crisp realistic hardware edges and restrained shadows, subtle ivory wall texture, no furniture or room clutter. Small muted warm-grey model label \"302\" bottom-left. Image 2 is ONLY branding reference: copy its bottom-right gold rounded angular M monogram and dot logo with exact text \"Elmelegi decorations\" below; do not use its room or whole door. Branding small in bottom-right footer, never covering product. No supplier branding, no extra words, no invented hardware. Product colour must remain black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6d719ecb-8c96-4e84-823f-7ce568f47852.png",
+      "image": "/catalog/branded/handles/302-elmelegi-v1.webp"
+    },
+    {
+      "code": "304",
+      "page": 3,
+      "finish": "Black",
+      "source": "data/source-images/handles/304.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "b34669934b8b65e766869e89cb142b1746e9c41a3751b9b53fe5a19f229c4a67",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 304. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"304\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b1c2a49c-89b3-470c-8a7d-bb8644cdb47a.png",
+      "image": "/catalog/branded/handles/304-elmelegi-v1.webp"
+    },
+    {
+      "code": "305",
+      "page": 4,
+      "finish": "Black",
+      "source": "data/source-images/handles/305.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "1087e362af750c77596a26201b02b87d7a312aab076d9f01d039694f4d2d66de",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 305. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"305\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4acab840-f84c-48da-80c8-67fd028b9d0e.png",
+      "image": "/catalog/branded/handles/305-elmelegi-v1.webp"
+    },
+    {
+      "code": "A-33",
+      "page": 5,
+      "finish": "Black",
+      "source": "data/source-images/handles/a-33.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "460ced504e42d93623c291a4db0d9e150ceab27bf1aaebadcb7f2c0b12ccf465",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model A-33. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"A-33\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e1fe44fa-2d6b-4537-9236-088a58573a30.png",
+      "image": "/catalog/branded/handles/a-33-elmelegi-v1.webp"
+    },
+    {
+      "code": "A-55",
+      "page": 6,
+      "finish": "Black",
+      "source": "data/source-images/handles/a-55.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "a8f02f8d0a81399d1a8424e15d0a367d14c3963a42e28c79edc36afc986f9c3d",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model A-55. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"A-55\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-2e25edfc-cb8d-47c1-a61a-81c4c824fcb4.png",
+      "image": "/catalog/branded/handles/a-55-elmelegi-v1.webp"
+    },
+    {
+      "code": "A-77",
+      "page": 7,
+      "finish": "Black",
+      "source": "data/source-images/handles/a-77.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "a36b722e645b2fc66d5cced2379faabd73d6615c27c0841962aaa3b41eed0898",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model A-77. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"A-77\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-ddc6d38a-e814-4dd9-afde-04505eccce03.png",
+      "image": "/catalog/branded/handles/a-77-elmelegi-v1.webp"
+    },
+    {
+      "code": "701 BLACK",
+      "page": 8,
+      "finish": "Black",
+      "source": "data/source-images/handles/701-black.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "2a421530fb3f011f218f0562af40a39d5f3d0e62b42df99f9dc8c7aa5dd25991",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 701 BLACK. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"701 BLACK\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-131853b9-c52a-4e3b-bb39-8dc14acc93d9.png",
+      "image": "/catalog/branded/handles/701-black-elmelegi-v1.webp"
+    },
+    {
+      "code": "702 BLACK",
+      "page": 9,
+      "finish": "Black",
+      "source": "data/source-images/handles/702-black.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "ed332f0a91d71db7fdd08ce088759fc4b8c94f98299b96158aa152bd3b2cf107",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 702 BLACK. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"702 BLACK\". Preserve source exact Black finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-a3808181-8a9c-439d-be64-536649698b07.png",
+      "image": "/catalog/branded/handles/702-black-elmelegi-v1.webp"
+    },
+    {
+      "code": "701",
+      "page": 10,
+      "finish": "Silver",
+      "source": "data/source-images/handles/701.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "67f1adb799a7ed80ee8b5f014b9ec7eac5b446085b132c33cd5dd65dbc69e01c",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 701. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"701\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-30a16c1c-f876-47b0-b973-a94674591b34.png",
+      "image": "/catalog/branded/handles/701-elmelegi-v1.webp"
+    },
+    {
+      "code": "702",
+      "page": 11,
+      "finish": "Silver",
+      "source": "data/source-images/handles/702.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "fbe9880233faa3fa4a9363a0aa92133ee63fa2092c04e997f7446ec5d88e3342",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 702. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"702\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-794855f9-67d5-4078-a5ed-2cf4eeb14f54.png",
+      "image": "/catalog/branded/handles/702-elmelegi-v1.webp"
+    },
+    {
+      "code": "703",
+      "page": 12,
+      "finish": "Silver",
+      "source": "data/source-images/handles/703.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "c70409c5366bd19fa922cc1a38a2a7e69ecdeeb477deafd547ec5ba8683cb15b",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 703. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"703\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8744725e-fe19-472a-9609-9cdd08bb9789.png",
+      "image": "/catalog/branded/handles/703-elmelegi-v1.webp"
+    },
+    {
+      "code": "701 BRONZE",
+      "page": 13,
+      "finish": "Bronze",
+      "source": "data/source-images/handles/701-bronze.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "19f486dbac1dec48a1a3ce6a966e82cf46f2e3d6370af9bc02c22c6b37a4ff6c",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 701 BRONZE. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"701 BRONZE\". Preserve source exact Bronze finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8422fe6b-d504-4058-a194-d152e77ec431.png",
+      "image": "/catalog/branded/handles/701-bronze-elmelegi-v1.webp"
+    },
+    {
+      "code": "702 BRONZE",
+      "page": 14,
+      "finish": "Bronze",
+      "source": "data/source-images/handles/702-bronze.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "596b834322d13854476250a4a0f8948e7de000d9c72213949dd8ad6e5cba4467",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model 702 BRONZE. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"702 BRONZE\". Preserve source exact Bronze finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6890a52b-444c-4dda-93c6-d6599b765deb.png",
+      "image": "/catalog/branded/handles/702-bronze-elmelegi-v1.webp"
+    },
+    {
+      "code": "BR-50",
+      "page": 15,
+      "finish": "Silver",
+      "source": "data/source-images/handles/br-50.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "7729d7d3d647d85f6f15ba5dbae9f0c32a05d94319bd26ba6278fa52125e75e3",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model BR-50. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"BR-50\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-beb84388-87a5-414f-a249-6cb1018d9db8.png",
+      "image": "/catalog/branded/handles/br-50-elmelegi-v1.webp"
+    },
+    {
+      "code": "BR-60",
+      "page": 16,
+      "finish": "Silver",
+      "source": "data/source-images/handles/br-60.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "7db82e6dd451ca4fa04b332830ca27c89d202528de7aca2cee8bfb713ee0a81d",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model BR-60. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"BR-60\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4566fd4e-9e70-4fc9-a00f-64efc3b5a7f4.png",
+      "image": "/catalog/branded/handles/br-60-elmelegi-v1.webp"
+    },
+    {
+      "code": "BR-70",
+      "page": 17,
+      "finish": "Silver",
+      "source": "data/source-images/handles/br-70.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "800d79b9fcf9c91095f9d4a5fc08afd2c61e48c5d59bf0fd874c4090c7bb1757",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model BR-70. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"BR-70\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8d498862-3149-45e7-9d20-7a460a857652.png",
+      "image": "/catalog/branded/handles/br-70-elmelegi-v1.webp"
+    },
+    {
+      "code": "BR-80",
+      "page": 18,
+      "finish": "Silver",
+      "source": "data/source-images/handles/br-80.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "4035eb2d5866f14845d8b66d5db858cf921251e16a1e7b12778c1b25ee632024",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model BR-80. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"BR-80\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-f2e0f016-86f8-41dd-ba99-c20966f9a257.png",
+      "image": "/catalog/branded/handles/br-80-elmelegi-v1.webp"
+    },
+    {
+      "code": "BR-90",
+      "page": 19,
+      "finish": "Silver",
+      "source": "data/source-images/handles/br-90.png",
+      "crop": [
+        300,
+        650,
+        1220,
+        1810
+      ],
+      "sourceSha256": "d6f9c114a14faac8e0e752346d37632bf08d302fce5290dfb54b7f38b33300e7",
+      "prompt": "Use case: compositing. Image 1 is edit target: approved Elmelegi door handle studio master. Image 2 is exact real model BR-90. Replace ONLY master handle lever and rose and lower keyhole plate with hardware from image 2. Update bottom-left label to \"BR-90\". Preserve source exact Silver finish, shape, curvature, lever thickness, trim, reflectivity, round or square rose and keyhole plate, keys, LEFT-facing orientation and proportions. Match original source hardware exactly; do not borrow the master black handle or square plate when source differs. Keep image 1 ivory painted surface, soft daylight, subtle shadows, camera, scale, portrait 4:5 composition and bottom-right gold M-dot logo and correct \"Elmelegi decorations\" text unchanged. Both complete hardware pieces and all keys remain large, sharp and fully visible with generous margins; no cropping. No supplier branding or additional words, no room furniture. Silver remains silver, bronze remains bronze, black remains black.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-088920ec-6bf0-41e3-bfb6-16684251f1d2.png",
+      "image": "/catalog/branded/handles/br-90-elmelegi-v1.webp"
+    }
+  ]
+}

@@ -1,0 +1,1580 @@
+{
+  "generatedAt": "2026-08-18T23:26:17.081Z",
+  "source": "https://elsalam-decoration.com/en/products/0/12/Wall-panels/0",
+  "discoveredCategories": 3,
+  "discoveredProducts": 83,
+  "duplicateCodeAudit": [
+    {
+      "category": "mdf",
+      "code": "D47",
+      "sourceId": "142"
+    },
+    {
+      "category": "mdf",
+      "code": "D45",
+      "sourceId": "141"
+    }
+  ],
+  "pageAudit": [
+    {
+      "category": "ps",
+      "expectedProducts": 53,
+      "pages": [
+        {
+          "page": 1,
+          "products": 24
+        },
+        {
+          "page": 2,
+          "products": 24
+        },
+        {
+          "page": 3,
+          "products": 5
+        }
+      ]
+    },
+    {
+      "category": "wpc",
+      "expectedProducts": 12,
+      "pages": [
+        {
+          "page": 1,
+          "products": 12
+        }
+      ]
+    },
+    {
+      "category": "mdf",
+      "expectedProducts": 18,
+      "pages": [
+        {
+          "page": 1,
+          "products": 18
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "key": "ps",
+      "depart": "15",
+      "slug": "ps-wall-panels",
+      "en": "PS Wall Panels",
+      "ar": "تجاليد حوائط PS",
+      "url": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS"
+    },
+    {
+      "key": "wpc",
+      "depart": "14",
+      "slug": "wpc-wall-panels",
+      "en": "WPC Wall Panels",
+      "ar": "تجاليد حوائط WPC",
+      "url": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC"
+    },
+    {
+      "key": "mdf",
+      "depart": "13",
+      "slug": "mdf-wall-panels",
+      "en": "MDF Wall Panels",
+      "ar": "تجاليد حوائط MDF",
+      "url": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF"
+    }
+  ],
+  "products": [
+    {
+      "sourceId": "137",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-10",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/137/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/129_68c2b3b298d65_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-10 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-137.webp",
+      "sourceSha256": "686da19cacc98eef12acf58cef2e0eade2f854bccdaa369021957fe9aad4b455",
+      "sourceBytes": 511694
+    },
+    {
+      "sourceId": "136",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-9",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/136/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/128_68c2b37a71c81_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-9 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-136.webp",
+      "sourceSha256": "620167dfce99b8c03c61d39141038044bce7814fcc2e1722d24428ca81226cbf",
+      "sourceBytes": 569404
+    },
+    {
+      "sourceId": "135",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/135/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/127_68c2b33e19a7b_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-8 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-135.webp",
+      "sourceSha256": "7ac44143a8e009d865530f612a27af8c2d3d54f7d26d017c567dcfdae3299046",
+      "sourceBytes": 519486
+    },
+    {
+      "sourceId": "134",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-6",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/134/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/126_68c2b304b1efb_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-6 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-134.webp",
+      "sourceSha256": "43077e096ff67b90b250b1371ce90cfc4270ff56dc1706072f7f83c9f9e119b5",
+      "sourceBytes": 701970
+    },
+    {
+      "sourceId": "133",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-5",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/133/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/125_68c2b2b6ca271_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-5 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-133.webp",
+      "sourceSha256": "fe7e9167eae9e28333211f27227cabdba148f201219305e603025493914bff75",
+      "sourceBytes": 401450
+    },
+    {
+      "sourceId": "132",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-4",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/132/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/124_68c2b27b7f4b9_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-4 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-132.webp",
+      "sourceSha256": "4062bbf3a02303ce26266925319dd21e50c5ac8343355a59764347a4492d78fd",
+      "sourceBytes": 540902
+    },
+    {
+      "sourceId": "131",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-3",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/131/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/123_68c2b2405937f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-3 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-131.webp",
+      "sourceSha256": "bf129a01470683f2faae77e909816ee028c1be2319a82382c39a439899796fb9",
+      "sourceBytes": 525900
+    },
+    {
+      "sourceId": "130",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-2",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/130/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/122_68c2b20364a07_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-2 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-130.webp",
+      "sourceSha256": "d1f65023a8693d7f4dd315966bad9cf12d3274e427aa047bd50e0e3242ab2a35",
+      "sourceBytes": 488210
+    },
+    {
+      "sourceId": "129",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 20cm Wall Panels",
+      "code": "102-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/129/PS-20cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/121_68c2b1cbad468_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 20cm Wall Panels 325 Pound 360 Pound Code : 102-1 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-129.webp",
+      "sourceSha256": "e7ed24b0793873981da30e0e8b911b0995dfed0917a56e4c29fa01411bfed5c2",
+      "sourceBytes": 436082
+    },
+    {
+      "sourceId": "128",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-10",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/128/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/120_68c2b14e643f1_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-10 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-128.webp",
+      "sourceSha256": "b8fb7699fd38ac8a884ac0d8ce7180c2023c6d63318add81ca03d724a77dba55",
+      "sourceBytes": 464166
+    },
+    {
+      "sourceId": "127",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-9",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/127/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/119_68c2b10c572a6_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-9 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-127.webp",
+      "sourceSha256": "8657e23130ba8138d4669b67712c5f9d7c81d841cf925e0771aba8c4f21fa7e2",
+      "sourceBytes": 656976
+    },
+    {
+      "sourceId": "126",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/126/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/118_68c2b0c987199_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-8 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-126.webp",
+      "sourceSha256": "4c64bebc57fbac1f464973b4bfa79665a1abb75e0ebc9f18a5901bbe2b141b7b",
+      "sourceBytes": 371714
+    },
+    {
+      "sourceId": "125",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-7",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/125/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/117_68c2b08c816d4_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-7 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-125.webp",
+      "sourceSha256": "2be4100b51a0641da9fcbf7d9405aae4f82bb1e45f167d9cff4ccdf6892d935c",
+      "sourceBytes": 418238
+    },
+    {
+      "sourceId": "124",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-6",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/124/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/116_68c2b03fbeee8_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-6 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-124.webp",
+      "sourceSha256": "393cef6e26d7677c143fd5fc0998c064632d47284695b734f6cf09372e08b1c2",
+      "sourceBytes": 396202
+    },
+    {
+      "sourceId": "123",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-4",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/123/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/115_68c2affcadb5d_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-4 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-123.webp",
+      "sourceSha256": "c633caa9bd11034ebac50d238c97673e5c69b8685791161127bad8465de25a7b",
+      "sourceBytes": 449720
+    },
+    {
+      "sourceId": "122",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-3",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/122/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/114_68c2af99c8cde_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-3 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-122.webp",
+      "sourceSha256": "978d590ba1985fdaf30e55dd4e909ae544ac36a7559c16b783c3a0c9a5a6dcfc",
+      "sourceBytes": 334474
+    },
+    {
+      "sourceId": "121",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-2",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/121/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/113_68c2af58defcd_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-2 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-121.webp",
+      "sourceSha256": "2fd5af113d3a58598c7d26c691e84aaf19b0238c95f3fa5156634d989a2a2f39",
+      "sourceBytes": 542468
+    },
+    {
+      "sourceId": "120",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 17cm Wall Panels",
+      "code": "101-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/120/PS-17cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/113_68c2af0f9a04c_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 17cm Wall Panels 325 Pound 360 Pound Code : 101-1 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-120.webp",
+      "sourceSha256": "f5a3406b940d83025b909844fd1afcd0135474982edd6f5d9dcac72789db9271",
+      "sourceBytes": 502732
+    },
+    {
+      "sourceId": "119",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels 12cm",
+      "code": "AM 1317-17",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/119/PS-12cm-Wall-panels-12cm",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/119_68c2984b782b8_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 12cm 285 Pound 315 Pound Code : AM 1317-17 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-119.webp",
+      "sourceSha256": "801e69cd61e6eb84cdb570b5644a037ce3150fd35ed14bb36bea236fcf89e4dc",
+      "sourceBytes": 569970
+    },
+    {
+      "sourceId": "118",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "ps 12cm Wall panels",
+      "code": "AM 1212-11",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/118/ps-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/118_68c2981d7a814_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % ps 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-11 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-118.webp",
+      "sourceSha256": "ea2881cb3b585b438405231b808dd8fd832232a2d2d3d181a8cd4b243d3ff024",
+      "sourceBytes": 524986
+    },
+    {
+      "sourceId": "117",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-9",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/117/PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/117_68c297fa93cc6_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-9 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-117.webp",
+      "sourceSha256": "31d2c87eb722c8f58ef8ac046b5946c49fd20c19543d190b96581876e1731610",
+      "sourceBytes": 477952
+    },
+    {
+      "sourceId": "116",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/116/PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/116_68c297d856fe9_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-1 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-116.webp",
+      "sourceSha256": "bd629d125d0c3be8c526775dcdba8d133cc5e6dfc47b5819dce689f3b2555e92",
+      "sourceBytes": 581688
+    },
+    {
+      "sourceId": "115",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1317-31",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/115/PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/115_68c29795ed060_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1317-31 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-115.webp",
+      "sourceSha256": "45ee91294137d87d080e4bce9c3598c1e10553f867403f19ed08f38c91afcf51",
+      "sourceBytes": 519752
+    },
+    {
+      "sourceId": "114",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1317-30",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/114/PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/114_68c2977560cba_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1317-30 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/ps-114.webp",
+      "sourceSha256": "774ec97f19f7f047a053be6a66903ace300ef237b7ec00a95f5867a81af39a24",
+      "sourceBytes": 518076
+    },
+    {
+      "sourceId": "113",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1308-30",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/113/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/113_68c29754b13e5_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1308-30",
+      "originalImage": "data/source-images/wall-panels/ps-113.webp",
+      "sourceSha256": "2513c10a1d432934a2cf54df74df07dd91874ab27e03ffdd187e9b72ba1c645f",
+      "sourceBytes": 463168
+    },
+    {
+      "sourceId": "112",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/112/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/112_68c29733256b9_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-8",
+      "originalImage": "data/source-images/wall-panels/ps-112.webp",
+      "sourceSha256": "bfbf38af4a2f505727bed05889332ff79776a33a13942532aa3e0a058844e33b",
+      "sourceBytes": 598548
+    },
+    {
+      "sourceId": "111",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-7",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/111/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/111_68c29710dde4f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-7",
+      "originalImage": "data/source-images/wall-panels/ps-111.webp",
+      "sourceSha256": "dd8d97fa589bcb836a9ec13f3876808a00abee4dcd1c5d4bf404b0fd7f0e85f9",
+      "sourceBytes": 522888
+    },
+    {
+      "sourceId": "110",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-6",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/110/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/110_68c296f30f78f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-6",
+      "originalImage": "data/source-images/wall-panels/ps-110.webp",
+      "sourceSha256": "03e3be42d9b13ddb565311eb6e8b6adb180b4c6139015644f47dea355d77245b",
+      "sourceBytes": 541842
+    },
+    {
+      "sourceId": "109",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-5",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/109/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/109_68c296d064283_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-5",
+      "originalImage": "data/source-images/wall-panels/ps-109.webp",
+      "sourceSha256": "233014a5109615bab24f22be7ba5cb15611f5147ef091fdfa655e2bed2ccc1ca",
+      "sourceBytes": 580256
+    },
+    {
+      "sourceId": "108",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-4",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/108/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/108_68c296afe2dd2_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-4",
+      "originalImage": "data/source-images/wall-panels/ps-108.webp",
+      "sourceSha256": "1aa65e0f55445853785a5e44d574493c9c23ea73d37a9815bc637946f2c97db6",
+      "sourceBytes": 498830
+    },
+    {
+      "sourceId": "107",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-2",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/107/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/107_68c2968d308cd_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-2",
+      "originalImage": "data/source-images/wall-panels/ps-107.webp",
+      "sourceSha256": "68d472912bcb364be293e40ae13e48f6ba3f1133b5b429b903eb171671a3ce21",
+      "sourceBytes": 504476
+    },
+    {
+      "sourceId": "106",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1325-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/106/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/106_68c2966b73e28_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1325-1",
+      "originalImage": "data/source-images/wall-panels/ps-106.webp",
+      "sourceSha256": "a6449548c4d0c08466aba3f035c38faa0ddc099c6348728dd0fd665b92275422",
+      "sourceBytes": 551938
+    },
+    {
+      "sourceId": "105",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1317-7",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/105/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/105_68c29643693de_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1317-7",
+      "originalImage": "data/source-images/wall-panels/ps-105.webp",
+      "sourceSha256": "19b63a5cffdd6a84b00a9108e4dfeb21c2f90f5b94b7122e783d0e77bab219fa",
+      "sourceBytes": 545298
+    },
+    {
+      "sourceId": "104",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1317-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/104/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/104_68c29612bac8a_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1317-1",
+      "originalImage": "data/source-images/wall-panels/ps-104.webp",
+      "sourceSha256": "29dfd688e8e96e6d1c73df57055ef82eb991d66fbcc7624649ee87c916f4a6fe",
+      "sourceBytes": 515268
+    },
+    {
+      "sourceId": "103",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1308-14",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/103/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/103_68c295f467978_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1308-14",
+      "originalImage": "data/source-images/wall-panels/ps-103.webp",
+      "sourceSha256": "ca1c01d55616d534d98158b84144aa51476f062f8355718e6082c9610363f29a",
+      "sourceBytes": 441632
+    },
+    {
+      "sourceId": "102",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1305-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/102/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/102_68c295cfbcc83_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1305-8",
+      "originalImage": "data/source-images/wall-panels/ps-102.webp",
+      "sourceSha256": "17f91e272b6677e7ce5faa6515b7e1524138a088877e9443ce842d869c00e987",
+      "sourceBytes": 635134
+    },
+    {
+      "sourceId": "101",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1305-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/101/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/101_68c295aacafe6_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1305-1",
+      "originalImage": "data/source-images/wall-panels/ps-101.webp",
+      "sourceSha256": "539b0866d071de13a7a7bf9c08d4dc4f6c88bdda95f38dfd4bd3c0cf898437ff",
+      "sourceBytes": 309214
+    },
+    {
+      "sourceId": "100",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-13",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/100/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/100_68c29581b0b1d_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-13",
+      "originalImage": "data/source-images/wall-panels/ps-100.webp",
+      "sourceSha256": "dbb2df01141dafb1d003ffce1e9f4ae42c67434feb072cd29e51a1f1f5da8480",
+      "sourceBytes": 280202
+    },
+    {
+      "sourceId": "99",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/99/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/99_68c2955fae9c0_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-8",
+      "originalImage": "data/source-images/wall-panels/ps-99.webp",
+      "sourceSha256": "17b3d780748e0564339e2de397ea6bd559362e9839fae7aa4e84b152cffa1e69",
+      "sourceBytes": 482062
+    },
+    {
+      "sourceId": "98",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-4",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/98/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/98_68c2953c1e34f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-4",
+      "originalImage": "data/source-images/wall-panels/ps-98.webp",
+      "sourceSha256": "ba7e9e80758173d8b3d2d1fe83a535f412c8fa4e3c6b6e447a61609f6bcb8f9b",
+      "sourceBytes": 576206
+    },
+    {
+      "sourceId": "97",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-3",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/97/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/97_68c2951d1ec22_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-3",
+      "originalImage": "data/source-images/wall-panels/ps-97.webp",
+      "sourceSha256": "8bd0d278c1305bb9cb95a332892d268920faaf9bca310c88ef106dfeaae4ab09",
+      "sourceBytes": 517510
+    },
+    {
+      "sourceId": "96",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1212-2",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/96/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/96_68c294fe383ef_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1212-2",
+      "originalImage": "data/source-images/wall-panels/ps-96.webp",
+      "sourceSha256": "be87afd6e02cfedbf124a1eaff4ba3354202c04a5f8b3db7b929a81bfc3f13d8",
+      "sourceBytes": 649480
+    },
+    {
+      "sourceId": "95",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-14",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/95/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/95_68c294d7a4dda_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-14",
+      "originalImage": "data/source-images/wall-panels/ps-95.webp",
+      "sourceSha256": "258d6e70a34ea6f633a0e6aed148b847f637b1685c242e44dce45d7c400413e9",
+      "sourceBytes": 518306
+    },
+    {
+      "sourceId": "94",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-8",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/94/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/94_68c294b4e1e3d_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-8",
+      "originalImage": "data/source-images/wall-panels/ps-94.webp",
+      "sourceSha256": "6ecd385e27b5c8904490048db8e9b6f5cf8dabf871adedd8a03d88012b34ce69",
+      "sourceBytes": 539008
+    },
+    {
+      "sourceId": "93",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-4",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/93/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/93_68c294923dd04_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-4",
+      "originalImage": "data/source-images/wall-panels/ps-93.webp",
+      "sourceSha256": "f3c8f54539638475b0a93c6d2e7887da12dd96ec32af8237874f85076d7ee9c5",
+      "sourceBytes": 602192
+    },
+    {
+      "sourceId": "92",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-3",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/92/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/92_68c294696604f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-3",
+      "originalImage": "data/source-images/wall-panels/ps-92.webp",
+      "sourceSha256": "a03cedb9c84df5330cc0017e2c36a8c92a4adaeb132bc567f1f60ae22450ed35",
+      "sourceBytes": 584972
+    },
+    {
+      "sourceId": "91",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-2",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/91/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/91_68c29444c9a69_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-2",
+      "originalImage": "data/source-images/wall-panels/ps-91.webp",
+      "sourceSha256": "109a1a53ac7de2cc8df47ab73b60b98088bc6b6717a6fa9fc09026573d187c0f",
+      "sourceBytes": 518202
+    },
+    {
+      "sourceId": "90",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "AM 1202-1",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/90/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/90_68c294214fd82_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : AM 1202-1",
+      "originalImage": "data/source-images/wall-panels/ps-90.webp",
+      "sourceSha256": "5062c6667377a1d8f86d8d3cc751baced8b26e15e8ced3bf4f06345dd40bc3a7",
+      "sourceBytes": 533378
+    },
+    {
+      "sourceId": "89",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1212-31",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/89/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/89_68c293db36679_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1212-31",
+      "originalImage": "data/source-images/wall-panels/ps-89.webp",
+      "sourceSha256": "922fbbf85c12f2644f5cc894b22e45c047727958004e096e3ee2baa76a5a4def",
+      "sourceBytes": 601020
+    },
+    {
+      "sourceId": "87",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1202-43",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/87/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/87_68c293982d1a4_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1202-43",
+      "originalImage": "data/source-images/wall-panels/ps-87.webp",
+      "sourceSha256": "beed4373ff1afb7bccbda0fe93eaa7699bb9e8705ee192d623953c73cb910542",
+      "sourceBytes": 595740
+    },
+    {
+      "sourceId": "86",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1202-42",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/86/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/86_68c292e356f67_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1202-42",
+      "originalImage": "data/source-images/wall-panels/ps-86.webp",
+      "sourceSha256": "cd2b41ed470facae28d4528546379cfeaab07227c301e5f1e67a603e3e9eb017",
+      "sourceBytes": 580448
+    },
+    {
+      "sourceId": "85",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1202-41",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/85/PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/85_68c292b7659b4_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1202-41",
+      "originalImage": "data/source-images/wall-panels/ps-85.webp",
+      "sourceSha256": "e2bc368999ab21116608af0e10a277cc589283ce4400a974a142ffd4d1a9b022",
+      "sourceBytes": 510166
+    },
+    {
+      "sourceId": "84",
+      "categoryKey": "ps",
+      "category": "ps-wall-panels",
+      "categoryName": {
+        "en": "PS Wall Panels",
+        "ar": "تجاليد حوائط PS"
+      },
+      "name": "PS 12cm Wall panels",
+      "code": "1202-40",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/84/-PS-12cm-Wall-panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/84_68c29285cb67e_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/15/12/Wall-panels/PS",
+      "sourceCardText": "Discount 10 % PS 12cm Wall panels 285 Pound 315 Pound Code : 1202-40",
+      "originalImage": "data/source-images/wall-panels/ps-84.webp",
+      "sourceSha256": "857ae3edcdbdd55803b99a5b191de81e87f280c9687671bf60655a92035a4693",
+      "sourceBytes": 558460
+    },
+    {
+      "sourceId": "236",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "D71-17",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/236/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/228_68c7df3c99868_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : D71-17 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-236.webp",
+      "sourceSha256": "572bf197521160f635a05fecd6de22c69d9f97e27889511f41a6aa5df7441bb6",
+      "sourceBytes": 412844
+    },
+    {
+      "sourceId": "235",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "D47-17",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/235/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/227_68c7defb466da_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : D47-17 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-235.webp",
+      "sourceSha256": "6ff2322273118e5576575816ceab93c6e42688d400eb885d179fb136e5ad63e0",
+      "sourceBytes": 411786
+    },
+    {
+      "sourceId": "234",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "D06-17",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/234/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/226_68c7dec21b05b_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : D06-17 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-234.webp",
+      "sourceSha256": "046ba89e1b53f07d1888f913f15f44bf48b02837eee825edd755a9016ef2451b",
+      "sourceBytes": 272168
+    },
+    {
+      "sourceId": "233",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A20",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/233/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/225_68c7de5faaf61_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A20 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-233.webp",
+      "sourceSha256": "1d68313b46b5c563f0050522964c37406dfb930e2ae6eba38d87f6f96a8248ad",
+      "sourceBytes": 283494
+    },
+    {
+      "sourceId": "232",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A19",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/232/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/224_68c7de31f1d43_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A19 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-232.webp",
+      "sourceSha256": "51527d7f1dbd348f8bdc29ed8b0fb81986ad8317cd9defa36599bd356a15af5a",
+      "sourceBytes": 290964
+    },
+    {
+      "sourceId": "231",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A18",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/231/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/223_68c7de0552105_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A18 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-231.webp",
+      "sourceSha256": "bf5add47e8b86d69a43a788bca93b217313ad82db7a90ba6915983ebaf4afef6",
+      "sourceBytes": 511794
+    },
+    {
+      "sourceId": "230",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A14",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/230/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/222_68c7ddd20d4aa_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A14 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-230.webp",
+      "sourceSha256": "f2c3b2734830bc82f062b9133468b6fb1d1b1d887c8a0c7f68bff61eaeb59834",
+      "sourceBytes": 477554
+    },
+    {
+      "sourceId": "229",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A11",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/229/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/221_68c7dda30fb6e_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A11 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-229.webp",
+      "sourceSha256": "6f58e85e38344cd4df752a1f6fb7da21932d198bdd5dbc4eb05bd2a609a18985",
+      "sourceBytes": 458886
+    },
+    {
+      "sourceId": "228",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A9",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/228/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/220_68c7dd77143a1_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A9 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-228.webp",
+      "sourceSha256": "7d4fec7e21136ff1db214928ca55d046c3d21e3de95e35aaa932e8124ef2b98f",
+      "sourceBytes": 574452
+    },
+    {
+      "sourceId": "227",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "A6",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/227/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/219_68c7dd451bd99_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : A6 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-227.webp",
+      "sourceSha256": "68a5d234b89915c7411f2e22a3008860cd7c0d92a480ee28dc0a1bcc01bd278b",
+      "sourceBytes": 453376
+    },
+    {
+      "sourceId": "226",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "B20",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/226/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/218_68c7dcde0498e_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : B20 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-226.webp",
+      "sourceSha256": "a9ee77794ea6a083ee087df3af412c13db0277f86b9627d4615332ff483fd0b4",
+      "sourceBytes": 300490
+    },
+    {
+      "sourceId": "225",
+      "categoryKey": "wpc",
+      "category": "wpc-wall-panels",
+      "categoryName": {
+        "en": "WPC Wall Panels",
+        "ar": "تجاليد حوائط WPC"
+      },
+      "name": "WPC",
+      "code": "B9",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/225/WPC",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/217_68c7dca5b25d6_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/14/12/Wall-panels/WPC",
+      "sourceCardText": "Discount 15 % WPC 170 Pound 200 Pound Code : B9 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/wpc-225.webp",
+      "sourceSha256": "4bbf80b6e4bed7ad653ca04fda5cfb996611d9996a0fa738cf14105523d6404f",
+      "sourceBytes": 615722
+    },
+    {
+      "sourceId": "155",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Turkish Wall Panels",
+      "code": "T-119",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/155/MDF-12cm-Turkish-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/147_68c2bd907f320_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Turkish Wall Panels 455 Pound 505 Pound Code : T-119 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-155.webp",
+      "sourceSha256": "888620c397d60666d8f6b5cc25ca5ddc2523b09fa226f6990261857fdd64eae9",
+      "sourceBytes": 457664
+    },
+    {
+      "sourceId": "154",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Turkish Wall Panels",
+      "code": "T-31",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/154/MDF-12cm-Turkish-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/146_68c2bd52c8e1a_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Turkish Wall Panels 455 Pound 505 Pound Code : T-31 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-154.webp",
+      "sourceSha256": "ae1fd45616b412be59859c0dbe1235649eb4525ab3e285f77d27389109627253",
+      "sourceBytes": 446722
+    },
+    {
+      "sourceId": "153",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Turkish Wall Panels",
+      "code": "T-19",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/153/MDF-12cm-Turkish-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/145_68c2bcfde13e9_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Turkish Wall Panels 455 Pound 505 Pound Code : T-19 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-153.webp",
+      "sourceSha256": "18727ec8a5c45101b1ad3d5a470540c80a14ce72514ef6381b79c8d96513f43f",
+      "sourceBytes": 569794
+    },
+    {
+      "sourceId": "152",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D227",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/152/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/144_68c2bc277c8ca_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D227 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-152.webp",
+      "sourceSha256": "5fd1c670b2bd2f694899b95bcb9b3d5027a9510c749cffec2091e203bd72d836",
+      "sourceBytes": 495820
+    },
+    {
+      "sourceId": "151",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D58",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/151/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/143_68c2bbe9e1c23_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D58 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-151.webp",
+      "sourceSha256": "cfae3a93eeb31994d8f8864bcae0e252d1689ec2157783e77410555067d8cfdc",
+      "sourceBytes": 529098
+    },
+    {
+      "sourceId": "150",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D47",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/150/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/142_68c2bb9ac86b5_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D47 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-150.webp",
+      "sourceSha256": "fa8cfc9888b3a321843246f59787b40f2f992797cb51668829a4f0c66e35452b",
+      "sourceBytes": 424108
+    },
+    {
+      "sourceId": "149",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D45",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/149/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/141_68c2bb5e07b19_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D45 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-149.webp",
+      "sourceSha256": "a8855fbc31c21ef609de95ee22afcf650783dcffc47399836c31fba178278b4b",
+      "sourceBytes": 438520
+    },
+    {
+      "sourceId": "148",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D21",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/148/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/140_68c2baffe3e40_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D21 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-148.webp",
+      "sourceSha256": "fa7c1acb8f1c9c6676d7d2c2c282dc63ca00a465af9892ea54bc63c5a419c1e3",
+      "sourceBytes": 517734
+    },
+    {
+      "sourceId": "147",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D20",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/147/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/139_68c2bac406c6c_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D20 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-147.webp",
+      "sourceSha256": "bd6a95347fcfc3aaf982236eaead4ac1bcf0e49ab0802a55d8b2e6e0f3c36017",
+      "sourceBytes": 493656
+    },
+    {
+      "sourceId": "146",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 14cm Wall Panels",
+      "code": "D11",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/146/MDF-14cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/138_68c2ba7ea3cff_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 14cm Wall Panels 405 Pound 450 Pound Code : D11 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-146.webp",
+      "sourceSha256": "107f3db41e79b99a271fc488c720f1e779ad3070d1e31c1d7a8712066492162c",
+      "sourceBytes": 487178
+    },
+    {
+      "sourceId": "145",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D71",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/145/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/137_68c2b9b309eb5_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D71 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-145.webp",
+      "sourceSha256": "e0d502462d80a9fc9726febad688f098bbbfe262b218845701f1f412674179fb",
+      "sourceBytes": 477694
+    },
+    {
+      "sourceId": "144",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D70",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/144/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/136_68c2b96c9f3b6_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D70 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-144.webp",
+      "sourceSha256": "1a7902e321b73449b72e6ab08bf2f812355756d111c9e8e2310ace3216ee1fd4",
+      "sourceBytes": 370990
+    },
+    {
+      "sourceId": "143",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D68",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/143/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/135_68c2b92fc569e_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D68 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-143.webp",
+      "sourceSha256": "f210e105ae10a419e1134b1ffa7ade64c6d8ee6983632db75e8b4fccda578c09",
+      "sourceBytes": 602138
+    },
+    {
+      "sourceId": "142",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D47",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/142/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/134_68c2b8f27ebe5_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D47 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-142.webp",
+      "sourceSha256": "2caf5a625ace8dc853e39f7d1b41d30ecde39a31d7f5d83896e930a2c096ec00",
+      "sourceBytes": 453038
+    },
+    {
+      "sourceId": "141",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D45",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/141/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/133_68c2b8b9bff8f_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D45 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-141.webp",
+      "sourceSha256": "323ce05e271c48a3ff4b266ff63fc9c536de6582391f96a17505a7913cc11a41",
+      "sourceBytes": 439086
+    },
+    {
+      "sourceId": "140",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D24",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/140/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/132_68c2b87b80bd8_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D24 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-140.webp",
+      "sourceSha256": "c97318094658e09eee26e662c4aaacf1916020b82e19b2220b0d44f4f569ad57",
+      "sourceBytes": 341728
+    },
+    {
+      "sourceId": "139",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "d08",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/139/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/131_68c2b84068a31_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : d08 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-139.webp",
+      "sourceSha256": "2e4fa1626bd1fa73de03eb547adc332b037c96b8fc374c8189cac7c61aa363d9",
+      "sourceBytes": 507980
+    },
+    {
+      "sourceId": "138",
+      "categoryKey": "mdf",
+      "category": "mdf-wall-panels",
+      "categoryName": {
+        "en": "MDF Wall Panels",
+        "ar": "تجاليد حوائط MDF"
+      },
+      "name": "MDF 12cm Wall Panels",
+      "code": "D06",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/138/MDF-12cm-Wall-Panels",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/131_68c2b7fc99f37_1200.webp",
+      "sourcePage": "https://elsalam-decoration.com/en/products/13/12/Wall-panels/MDF",
+      "sourceCardText": "Discount 10 % MDF 12cm Wall Panels 380 Pound 420 Pound Code : D06 + 1 - Buy",
+      "originalImage": "data/source-images/wall-panels/mdf-138.webp",
+      "sourceSha256": "541560cc464991704e0185ce309668094d1ddfb491e13ac40fd336623086e1c0",
+      "sourceBytes": 282210
+    }
+  ]
+}

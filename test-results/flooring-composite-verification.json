@@ -1,0 +1,968 @@
+{
+  "verifiedAt": "2026-08-19T05:19:37.778Z",
+  "totalFlooringProducts": 96,
+  "exactSamplePixelMatches": 96,
+  "fullyVisibleSamples": 96,
+  "records": [
+    {
+      "id": "83",
+      "code": "912",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/83-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "319258f41f7600c792a685c3eee3a05c37956dc5c0423643f804e6596c0424fe"
+    },
+    {
+      "id": "82",
+      "code": "908",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/82-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "ac706ee524dafa3e77f4f4d5acb2f03559a92f0b5a01a2f71f6c7930172a3b99"
+    },
+    {
+      "id": "81",
+      "code": "906",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/81-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "d9442fabe0a6ba5605d7e5e862e9909f7d174c4444148c3a96b97329b7544e8b"
+    },
+    {
+      "id": "80",
+      "code": "1209",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/80-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "420abbad68d7189618dee5ddc8be8030e1a7f8e310392fd52e69109891014d78"
+    },
+    {
+      "id": "79",
+      "code": "1206",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/79-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "95bcfa959df183534450ebb1e07f9d3edc54cb8a43b7d43f371b4304b7114360"
+    },
+    {
+      "id": "78",
+      "code": "928",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/78-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "1c9b68349d1b68f633988d289581d7d3479446ca4be3e739ebbbb71777b900d7"
+    },
+    {
+      "id": "77",
+      "code": "927",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/77-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "28798f5289d5a6e1d600425803fdf9b056afbacd7548b53fe8f826acd28a4f21"
+    },
+    {
+      "id": "76",
+      "code": "926",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/76-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "548f3d9bc660b6571dfdcb7dc216499f3e0a42477b5763b297aad749e67c6eb4"
+    },
+    {
+      "id": "75",
+      "code": "921",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/75-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "ea61e6c42fbd4a1934c8c3ced481980a0cfa3a26d16650e5ac802d8168cc1fb1"
+    },
+    {
+      "id": "74",
+      "code": "919",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/74-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "14b4569843a6c500fd7cf8e4c4eb5783aeb6a9424db3d22d4bd81e0a3228ace6"
+    },
+    {
+      "id": "72",
+      "code": "914",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/72-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "00d329dcf1493ed311eb299cc4f4b7ac052d52e1e6a054d5700557a5ab75187b"
+    },
+    {
+      "id": "71",
+      "code": "913",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/71-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "105f98b805d6f9a07b486537a231200c32af962c657edcf270e4a8b4c46cc877"
+    },
+    {
+      "id": "70",
+      "code": "912",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/70-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "d8cf8d877b7d2a0bbea5d4769849a4189d4a79132d47a21babe60a5d5edb5a66"
+    },
+    {
+      "id": "69",
+      "code": "911",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/69-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "020879f39769336702c22f5535ee04a96ed3dcc21a518b117b5a256bfd907044"
+    },
+    {
+      "id": "68",
+      "code": "910",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/68-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "a487ec704c84c1673af8aee22a23fbab24c2a997d3479aff2a2f10638cb0c8d2"
+    },
+    {
+      "id": "67",
+      "code": "909",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/67-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "d64cc3267dc92d5bc2de5d11c2aabb1a2b76a438aaa3cc42ee259f3387bf0697"
+    },
+    {
+      "id": "65",
+      "code": "907",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/65-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "320130b4ab236c67c13bf515a95695f5c49e776f88f70d35c7b868b2fb437cb0"
+    },
+    {
+      "id": "64",
+      "code": "906",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/64-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "2e0bc3c662ee5c036c1f92ecabf3bb4693916e01e7577fe15e59c228d3a72cdc"
+    },
+    {
+      "id": "63",
+      "code": "905",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/63-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "a4c068e12bddcc975d4852b2e8b597335a888c86b0c03cb7f48dfbebc2d254c3"
+    },
+    {
+      "id": "62",
+      "code": "904",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/62-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f4dc72dfccdb24bf2219bbe12d4071a6c91491fd369080c10a36352d805b9715"
+    },
+    {
+      "id": "61",
+      "code": "903",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/61-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "ace4aef2aaead33b7bdb342e48d6a0583f98f7d1fcebf6f142d0746476f11d6b"
+    },
+    {
+      "id": "60",
+      "code": "902",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/60-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "311dd98a0acd3c464aa56df0112698d73a5796e86c8c4ac0cbba770c8bb62ec4"
+    },
+    {
+      "id": "59",
+      "code": "901",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/59-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "c0a0450d112fdc5c5c6c213aaae05173c18cdb95b6d23fcaa53b527e1d286938"
+    },
+    {
+      "id": "58",
+      "code": "509",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/58-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "8c7cf60070aee961278f9e5371ea9bf82df388dbf73a5e449d23ce2a00460bfb"
+    },
+    {
+      "id": "57",
+      "code": "508",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/57-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "c3808ca209b1649739d6e2007afe00b722c741f1a8d441b0ab619ee5cadc9da1"
+    },
+    {
+      "id": "56",
+      "code": "504",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/56-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "50edd4dcc23b1d9bff7cc7b7c1d4731565e890cf7aaa72e44cf853927e1f1835"
+    },
+    {
+      "id": "55",
+      "code": "501",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/55-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "6f9a9109c7e02ded6fa87f80c36b37d2dd8bfd4886e581f5e3704bd1cd90be56"
+    },
+    {
+      "id": "54",
+      "code": "230",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/54-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "5f2060fd5bec23b16408e145b8d3b204b8bc755d2c63f77eef679541d694d564"
+    },
+    {
+      "id": "53",
+      "code": "229",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/53-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "dbe88507326fedef8c0bd3ee17187f794482248f10abed68974df15e3df3f925"
+    },
+    {
+      "id": "52",
+      "code": "228",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/52-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "bc6377ecc76a93fe1a6f1621f6b1d85743a0bb63244af04510b1c33bb43b7cc6"
+    },
+    {
+      "id": "51",
+      "code": "214",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/51-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "5f13013e3f1156cbf2e083fa5de8f3bc2e78212fd1e2fffd4bfc52bdb9ae356d"
+    },
+    {
+      "id": "50",
+      "code": "208",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/50-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "50fc18827c89b5f9f63f4111d80c172ffcc07876590ebf40e56a6c948bc3c79f"
+    },
+    {
+      "id": "49",
+      "code": "206",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/49-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "0da67747b727657b06a0870a225eed4efdac9b8e42c739c61bf8fde6ea0cfd98"
+    },
+    {
+      "id": "48",
+      "code": "204",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/48-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "c52544a7048de4643a3d2cbf1e9893844a18cca67340e5490e0804a089311776"
+    },
+    {
+      "id": "47",
+      "code": "200",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/47-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "668894b94f3fbdd07576cb6319635af2124a07fa23b357b930ce76b4477b32d0"
+    },
+    {
+      "id": "46",
+      "code": "109",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/46-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "ff063f3f23c3d05d85a3a1edb13c65970be91aa78fa5f9e9f31285e213d8a082"
+    },
+    {
+      "id": "45",
+      "code": "108",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/45-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f7a980f16a453fcabc3739389ee8a3e641ca8f825a6fc81836ed4fe4a1d865e1"
+    },
+    {
+      "id": "44",
+      "code": "105",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/44-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "0abda32a35d4590706b941865a79cf99d6a7e95d0dd4f751cff5be65f94eb76a"
+    },
+    {
+      "id": "43",
+      "code": "809",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/43-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "5ffe890dcaaf68b29aa6b2ecc3badf2cda2f70c121b07d565868a171e505169c"
+    },
+    {
+      "id": "42",
+      "code": "808",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/42-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "8919363a54b99f30017e48e50ab131e45e0ba60f81bf2609f0eb02aa8fa91622"
+    },
+    {
+      "id": "41",
+      "code": "807",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/41-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "647761762bb25094915b4fdea4458a8460814989c0ce90b41a9bbfc640f5cab4"
+    },
+    {
+      "id": "40",
+      "code": "806",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/40-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "2e6ef3cbeeba626cb8d8d15bcacb4e95474150c932ee57de7b6652949fd2cf8a"
+    },
+    {
+      "id": "39",
+      "code": "805",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/39-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "56ca89e025c9d778c9f95992d535db67cd14cedeb1cc3bb8f730cadcd4241823"
+    },
+    {
+      "id": "38",
+      "code": "804",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/38-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f484d6cb034344de23c4886145b0fffbc604336cca3e46e33d4d79551b524eab"
+    },
+    {
+      "id": "37",
+      "code": "803",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/37-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "240d2dfd6404a6982eb79652e9084ac62ee62967160d0206406f4e9682243299"
+    },
+    {
+      "id": "36",
+      "code": "802",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/36-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "39f0ef855b94c914b1bd26a2a01193577a79546be7841c41aee8efbddf776b66"
+    },
+    {
+      "id": "35",
+      "code": "801",
+      "category": "agt-flooring",
+      "output": "/catalog/branded/35-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "d6b28bb657ddeb08fc2e2a8a874698bb04f7b1adda1b3abf6249025a0c1a7e79"
+    },
+    {
+      "id": "175",
+      "code": "63275",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/175-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "66c90513f07bd218b0af34b997ab75152d2242b08c7bf54aeae623986d265972"
+    },
+    {
+      "id": "174",
+      "code": "63270",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/174-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "1684c41e5d9fdf5e94108882cedaba16e189f922d03d04ef5fad755d973401a7"
+    },
+    {
+      "id": "173",
+      "code": "63268",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/173-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f9ec0349d820e26a896f9c2dd8b054821d7615df6bce817d57a1d73ea83a642d"
+    },
+    {
+      "id": "172",
+      "code": "63267",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/172-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "c7d7a7f4a88157cc6bbca8fceb8a827a4f1dc09d2da94fda6c67ddbebdab75b0"
+    },
+    {
+      "id": "171",
+      "code": "63264",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/171-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "3da8e836cdf2928e8690501638e31e3cd25d482ff7886c1577a0de75a7ea7d1e"
+    },
+    {
+      "id": "170",
+      "code": "63262",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/170-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "15b48c24cfa14c12f1b2b0450ca2b57ea0df68103a4ad779258f7972d00be894"
+    },
+    {
+      "id": "169",
+      "code": "63061",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/169-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "89c737e1eaa12066e2e47f90aa93bf8c6e0b0a5d41d5b3e56b2682c55c22be51"
+    },
+    {
+      "id": "168",
+      "code": "62708",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/168-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "a657cf6eda5cbcab0260d19408bd09f52880de7c60cb4083ce296fae2381a02c"
+    },
+    {
+      "id": "167",
+      "code": "62706",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/167-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "429d06974492ddd2bb082138387b98ef9acc7438aeddeae56bb340873835635d"
+    },
+    {
+      "id": "166",
+      "code": "62705",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/166-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "ba28d0a859c179622e2bc295ae7b4cf3024d6eb94a4d9fc0fde0370428687e05"
+    },
+    {
+      "id": "165",
+      "code": "62704",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/165-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "01eeea63dc4ed7d657dcf213ce651b1e578200f5a99712245cf81d6207ae1a51"
+    },
+    {
+      "id": "164",
+      "code": "62663",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/164-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "cd7dc197db07d42dcc4889a54a91b4a722470e33b455e6340f008940c3053c83"
+    },
+    {
+      "id": "163",
+      "code": "65360",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/163-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "3b3cabfcc2de3e0be8a46642a4e8a1f5664f01259e87b80765fb162f6257eb52"
+    },
+    {
+      "id": "162",
+      "code": "63172",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/162-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "08b25aa820bfc5a6b93e24d7c2e22a1701c6d5f82a46be56fd2a3d130ab7a28d"
+    },
+    {
+      "id": "161",
+      "code": "63169",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/161-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f7d8a975f7e7c39f6d776a23d3791ba96b4b32d05ce1482d35d9190f76de3d11"
+    },
+    {
+      "id": "160",
+      "code": "63167",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/160-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "4a4454820301b3b31e691b38b6d65d2fc2ca4c2f4a4fa9e00b1871748d4db0fb"
+    },
+    {
+      "id": "159",
+      "code": "56691",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/159-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "baf9e69fe2a35b3a99f93698c02dbd115fadf76396de2bf9592e90ddf2724d0c"
+    },
+    {
+      "id": "158",
+      "code": "56580",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/158-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "9b5ff35c71b8a56131767803f379a9f26266dcc4d2f771dbb40f43fb55b1a426"
+    },
+    {
+      "id": "157",
+      "code": "54749",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/157-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "9a9dce96737ed12fffb5177f8871979e7b20d11dd411703363c804939656af30"
+    },
+    {
+      "id": "156",
+      "code": "53689",
+      "category": "classen-flooring",
+      "output": "/catalog/branded/156-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/classen-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "bbb9c24fd5f7979ff1aa815727566a9f23c5fc6510e9b53915df1e747cbb5b01"
+    },
+    {
+      "id": "188",
+      "code": "D087",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/188-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "3279352ab7dca9e0159f405f97e40f4a856cdbdc72ca5efc24612002cf253ae9"
+    },
+    {
+      "id": "187",
+      "code": "A-29",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/187-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "e1dd69cbd99f2c4e8322a5aee9ad3b4d17beedbd8488eae0b97f98f065ec0c8e"
+    },
+    {
+      "id": "186",
+      "code": "A-25",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/186-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f28037222727ff3b7b4f209f126a88cccbd137bb564710445792699e9fbb4644"
+    },
+    {
+      "id": "185",
+      "code": "A-20",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/185-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "edf6bf9b2168a4e5e0b2a632ce815b19dbbe6063bd35cba37f3bad0fccdf7024"
+    },
+    {
+      "id": "184",
+      "code": "741",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/184-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "6e7d61ae9b0778566ae7bfbce7d4f4c2ace8557887ca2b50e44368616768ad63"
+    },
+    {
+      "id": "183",
+      "code": "719",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/183-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "e89786451b5424ad9ed038b30a5ba419695f171cc3a67c6711187567f0dfe5c9"
+    },
+    {
+      "id": "182",
+      "code": "633",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/182-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "5790c9a9db010185263b90af5611ea02e8604deb3fcc2fecfeb4ad13f8c1875e"
+    },
+    {
+      "id": "181",
+      "code": "324",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/181-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "0c2c1cff652582e8a2679eac1d36dd7458a18947f1cfcc13779ebef734adfa7c"
+    },
+    {
+      "id": "180",
+      "code": "S-60",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/180-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "370c59ee1802b4d97ee713efcfe17e278d6559cea3d7b005185b7c349599d1a2"
+    },
+    {
+      "id": "179",
+      "code": "A-34",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/179-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "aa5d937fbd569f4c7ed175ea1c3200aaf660b3556d57e2f29da60cb2e616ef60"
+    },
+    {
+      "id": "178",
+      "code": "A-33",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/178-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "85160ff8915cd9c5c635d3dd6e3132a4b6012881b622a49d12b4568fbcfccdd3"
+    },
+    {
+      "id": "177",
+      "code": "A-32",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/177-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "7e369392d7b98763c4f70b887a1430d1fb9132928d166013163832bc1e744e4e"
+    },
+    {
+      "id": "176",
+      "code": "A-31",
+      "category": "terraclick-flooring",
+      "output": "/catalog/branded/176-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/terraclick-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "7246c87a70d6bd9a9e7edc0799525639a4ae40ecb956988ab3d5050459b767e4"
+    },
+    {
+      "id": "196",
+      "code": "D-04",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/196-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "d89224347edba9a4895efde05489150bdba04feaac0a91334e5a18667af4acd6"
+    },
+    {
+      "id": "195",
+      "code": "D-03",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/195-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "b528699c3b27f41cb7fbaca71ab62001911151c1734f438ad24d921de999b678"
+    },
+    {
+      "id": "194",
+      "code": "C-77",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/194-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "1b4fbfee04e1ded44bc93dbb66a6bbe31e29086c0bb776510509b5f5a4ba6f02"
+    },
+    {
+      "id": "193",
+      "code": "C-73",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/193-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "2519e813bd57316850b234a5df2e3c0630a843e12128ac3207d1ecc959aebbd3"
+    },
+    {
+      "id": "192",
+      "code": "825",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/192-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "0eab2351b65580448f4eb411d047933cc7617ef2ec8cf7d18e98379fcb060824"
+    },
+    {
+      "id": "191",
+      "code": "836",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/191-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "09649971aa06d86d05c1388fed59f07fe14268bc51b6cdca41a2210ed5b3741f"
+    },
+    {
+      "id": "190",
+      "code": "645",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/190-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "4c1de74728f08a927e0ea198605c2646dbcab4e5f54717a2a888c0a07ecdc281"
+    },
+    {
+      "id": "189",
+      "code": "336",
+      "category": "varioclic-flooring",
+      "output": "/catalog/branded/189-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "9d94f9b2d2733612b334f2222855b311ba6fae38c76c4dc138b5fd3a6c8f000d"
+    },
+    {
+      "id": "spc001",
+      "code": "1223-24",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc001-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "8ce404975930b27b4820b871f5decb70b46d557140f11fbb76473a1bac11d0f9"
+    },
+    {
+      "id": "spc002",
+      "code": "1113-37",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc002-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "35f2c861519e654bbc683ce0b5bc3e63ec20d3c54968242899f3198bffbc2d16"
+    },
+    {
+      "id": "spc003",
+      "code": "YSD 1328-3",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc003-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "f11a2803e3884a2bed97de868a8b267e80c082f55822ad978f5b0f86bf80030b"
+    },
+    {
+      "id": "spc004",
+      "code": "10381-15",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc004-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "5cfd08b811824a75311486c919ed0d4b30589e1a692966064cbc8fb1d3684e50"
+    },
+    {
+      "id": "spc005",
+      "code": "3014-8",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc005-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "b631bbc8644f8f7bd077e5bf8db782781a7f47dc7e86c7e845d4787d21493254"
+    },
+    {
+      "id": "spc006",
+      "code": "1359-3",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc006-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "4586f73808210f672e3e1d3ac9d8e5c4f3142fb8bec146194f61bd164ee09eed"
+    },
+    {
+      "id": "spc007",
+      "code": "135",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc007-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/agt-room-b.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "6e2b30b1e22c5a4000a172236fe47455114673826d7d376c860467bd3f33f29a"
+    },
+    {
+      "id": "spc008",
+      "code": "133",
+      "category": "spc-flooring",
+      "output": "/catalog/branded/spc008-elmelegi-v3.webp",
+      "background": "/backgrounds/flooring/varioclic-room-a.png",
+      "exactSamplePixelsPreserved": true,
+      "sampleFullyVisible": true,
+      "samplePixelHash": "7e27609952d09dbbcae07a7ea37d88559e4f8a7a20f412e3861db7a4d33c781c"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "brand": "camsan",
+      "file": "CamsanLaminateFlooring1.pdf",
+      "sha256": "529d641413ddee37bd4de7cb62c817e14dfef180c7b4ac5da8dc734685656781",
+      "products": 43
+    },
+    {
+      "brand": "terra",
+      "file": "Terra.pdf",
+      "sha256": "a51ac396158c7f71300af81f26a3dba0215e4941266ec8b2b5d33ac80127acf3",
+      "products": 13
+    },
+    {
+      "brand": "vario",
+      "file": "Vario.pdf",
+      "sha256": "ab96b415cce850820ed84a5e7c207b329ba8a5822af697afff0db617d696dbcd",
+      "products": 19
+    },
+    {
+      "brand": "krono",
+      "file": "KRONO Turkey modera🇹🇷.pdf",
+      "sha256": "04ca66a5156185403f36194916c6fbbe0e2a346ef60ebfd7c7f261d59dcc7210",
+      "products": 4
+    },
+    {
+      "brand": "classen",
+      "file": "ClassenLaminateFlooring1.pdf",
+      "sha256": "a8a8c9cedd305123adfdc36f3c14862b12ce3f8821d0c38cac7a892d3a960913",
+      "products": 106,
+      "previousEdition": {
+        "file": "ClassenLaminateFlooring.pdf",
+        "sha256": "519de3b13133134b8fb85eda1fd7c9822728e04adf0a94aa14e93bb50c0ce362"
+      }
+    },
+    {
+      "brand": "spc-flooring",
+      "file": "SPC Flooring-1.pdf",
+      "sha256": "80fa9d0fc26ede2c351861bd9a7910cc54f9ed9bd7b06a316f37ff2312fe2000",
+      "products": 7,
+      "notes": "Country unstated. Thickness options 4/5 mm are not assigned to individual finishes. Cover, benefit and technical sheets are not products."
+    }
+  ],
+  "review20261107": {
+    "newModels": [
+      "classen-832-4-64509"
+    ],
+    "duplicateUploadsSkipped": [
+      "camsan",
+      "krono"
+    ],
+    "matchingClassenModels": 93,
+    "removedDuplicateListings": [],
+    "notes": "Keep unique models from the previous Classen edition and distinct Çamsan wear-grade variants. Supplier page headers, profiles and footers excluded from photos; Elmelegi branding is rendered by ProductImageBrand.",
+    "unrelatedProductsSha256": "32023e74c71e8d94126679c752544795576ef3889916158806bf5421b41d9b56"
+  }
+}

@@ -1,0 +1,15 @@
+tmp/
+test-results/
+output/
+.openai/
+data/source-images/
+data/source-images-wall-panels/
+data/source-images/wall-panels-uploaded/
+.git/
+.vercel/
+.next/
+node_modules/
+dist/
+.vinext/
+# Generated during the remote build; avoid uploading thousands of derivatives.
+public/catalog/responsive/

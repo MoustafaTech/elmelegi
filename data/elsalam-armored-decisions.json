@@ -1,0 +1,71 @@
+{
+  "reviewedAt": "2026-08-23",
+  "source": "https://elsalam-decoration.com/en/products/0/13/Armored-Doors/0",
+  "note": "Every armored door elsalam lists (Turkish and Egyptian sections; the site has no Arabic version) compared by eye against all 71 desktop renders, leaf crop to leaf crop. Anything already on the site is skipped; what is added is listed as Turkish regardless of elsalam's section, and named in the T-1xx scheme.",
+  "doors": [
+    {
+      "code": "375",
+      "section": "turkish",
+      "decision": "skip",
+      "matches": [
+        "T-146"
+      ],
+      "reason": "same door: full vertical slats, dark strip with the long handle"
+    },
+    {
+      "code": "1422",
+      "section": "egyptian",
+      "decision": "skip",
+      "matches": [
+        "T-124"
+      ],
+      "reason": "same door, mirror-hinged: arced panel with horizontal grooves, curved bow handle"
+    },
+    {
+      "code": "2412",
+      "section": "egyptian",
+      "decision": "skip",
+      "matches": [
+        "T-150"
+      ],
+      "reason": "same door: two raised panels with waffle-grid insets, bar handle between. Was also present as T-129 (the small 696x556 copy), removed 2026-08-23"
+    },
+    {
+      "code": "324",
+      "section": "turkish",
+      "decision": "skip",
+      "matches": [
+        "T-170"
+      ],
+      "reason": "same door: chevron bands with the chevron-shaped handle; elsalam's is a lighter grey. Was also present as T-121, removed 2026-08-23"
+    },
+    {
+      "code": "610",
+      "section": "turkish",
+      "decision": "add",
+      "matches": [],
+      "reason": "kite-shaped line geometry with a diagonal handle in all-charcoal. T-155 shares the geometry and handle but is a two-tone tan/dark finish, so it is kept as a distinct finish",
+      "related": [
+        "T-155"
+      ],
+      "render": "data/source-images/armored-elsalam/610-room-render.webp",
+      "renderNote": "The site's own room render of this leaf (13-elmelegi-flush-v6.webp, restored from git commit e7d7da5^), used instead of elsalam's photo so the door sits in the same room as the rest of the collection"
+    }
+  ],
+  "internalDuplicatesNoticed": [
+    {
+      "codes": [
+        "T-129",
+        "T-150"
+      ],
+      "note": "same door (elsalam 2412); T-129 removed 2026-08-23"
+    },
+    {
+      "codes": [
+        "T-121",
+        "T-170"
+      ],
+      "note": "same door (elsalam 324); T-121 removed 2026-08-23"
+    }
+  ]
+}

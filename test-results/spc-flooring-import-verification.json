@@ -1,0 +1,93 @@
+{
+  "verifiedAt": "2026-08-19T05:14:15.157Z",
+  "sourcePdfPages": 7,
+  "sourcePdfCoverPages": 1,
+  "sourcePdfProducts": 6,
+  "looseImageProducts": 2,
+  "recoveredFullLooseImages": 1,
+  "recoveredFromVisibleScreenshotSample": 1,
+  "duplicatesSkipped": 0,
+  "totalAdded": 8,
+  "finalSpcProducts": 8,
+  "uniqueCodes": 8,
+  "uniqueExactSampleHashes": 8,
+  "notes": {
+    "pdf": "Egyptian SPC; 100% waterproof; 5 mm; abrasion class 33.",
+    "looseImages": "Turkish SPC; 5 mm; abrasion class 33; 75 × 15 cm; 1.80 m² per box.",
+    "code133Recovery": "The full JPEG was missing. Only the exact visible material strip from the supplied screenshot was used and its provenance is recorded."
+  },
+  "products": [
+    {
+      "id": "spc001",
+      "code": "1223-24",
+      "slug": "spc-flooring-heritage-1223-24",
+      "originalImage": "data/source-images/spc-flooring/spc001-1223-24.png",
+      "sourceSha256": "26568aa9633f94692b91bdda5ea99f82dd9a9d0b6dfda77c1bf0766fc41fbaf5",
+      "sampleHash": "2e015c0ee0ca05b5c1e4dfc38989632c389593f527002fe4629ffa0a1fddc189",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc002",
+      "code": "1113-37",
+      "slug": "spc-flooring-cedar-1113-37",
+      "originalImage": "data/source-images/spc-flooring/spc002-1113-37.png",
+      "sourceSha256": "79532b50f50ee631497f84995613392a4f5e6dbd651d4e3a96f186824363a2ef",
+      "sampleHash": "4494d7d93db212fcdaf6a9eb6a54cb265aea15b70853c2de2b512d82db29d74c",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc003",
+      "code": "YSD 1328-3",
+      "slug": "spc-flooring-earth-ysd-1328-3",
+      "originalImage": "data/source-images/spc-flooring/spc003-ysd-1328-3.png",
+      "sourceSha256": "cd087536e92f674c59a80fe04555e37baf8c5a6293d3605c5ce1bd05d953486a",
+      "sampleHash": "1d8afe701be9457fc0b4a86771b56e6a1f9f5dcbd839474b9b1d5f3ebd08901e",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc004",
+      "code": "10381-15",
+      "slug": "spc-flooring-barkwood-10381-15",
+      "originalImage": "data/source-images/spc-flooring/spc004-10381-15.png",
+      "sourceSha256": "65034ac896db66f7635ed69c0260ebfde859ae6f00c5e0aaa342b15db47921b5",
+      "sampleHash": "b61d286415018260b6ce1f355c758a6d970deb2e6dca878d988e17470af8589b",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc005",
+      "code": "3014-8",
+      "slug": "spc-flooring-barkwood-3014-8",
+      "originalImage": "data/source-images/spc-flooring/spc005-3014-8.png",
+      "sourceSha256": "454cde8c6c48f5c297b1edd69d914c9164694cec28bd1f08a85a633870091d3a",
+      "sampleHash": "d2c8d73e8bdd34453225c7ae5c4e15678b18c5b721a803567ae195ef6fda5bba",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc006",
+      "code": "1359-3",
+      "slug": "spc-flooring-barkwood-1359-3",
+      "originalImage": "data/source-images/spc-flooring/spc006-1359-3.png",
+      "sourceSha256": "3af1c891a4e51deffeac321580ba6e0b47fcf3afe6ede718269a9fa28e13e766",
+      "sampleHash": "d87490f2b5d3c487c69d22d87ef734f55c3bf7e333d82d9f0aa70966b7ea7b70",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc007",
+      "code": "135",
+      "slug": "turkish-spc-herringbone-135",
+      "originalImage": "data/source-images/spc-flooring/spc007-turkish-herringbone-135.jpg",
+      "sourceSha256": "8ee5371db3fae08a1138c8718794511729dcb8581540bd4fbbdef01d072abf95",
+      "sampleHash": "5cf2611287bb75e09fc954d7d090b3596294850b4a48d04b501c9b70abf9d5c6",
+      "sourceRecovery": "full-source-image"
+    },
+    {
+      "id": "spc008",
+      "code": "133",
+      "slug": "turkish-spc-133",
+      "originalImage": "data/source-images/spc-flooring/spc008-turkish-133-recovered.png",
+      "sourceSha256": "92753ffe06704356bbaac35eeb2ac15acb5bbf6546a15469f4fc3ef55e4c71ee",
+      "sampleHash": "1616bc2deae85fbbbc039977e859548c25fb8b721c74b366ef9ca8acad2c5fef",
+      "sourceRecovery": "Exact visible material strip mirrored vertically; no invented product imagery."
+    }
+  ]
+}

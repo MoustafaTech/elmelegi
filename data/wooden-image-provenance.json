@@ -1,0 +1,1879 @@
+{
+  "tool": "image_gen",
+  "sourcePdf": "Ddoors Catalogue-2.pdf",
+  "master": "public/catalog/branded/wpc/d114-c2-10-elmelegi-v1.png",
+  "images": [
+    {
+      "code": "77",
+      "page": 5,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/77.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "ce6c9301e5a1985a0e2a6c7b935a972c23e11611a637c55a7972ca569ef2770c",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 77. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"77\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-21268828-d7a5-46ad-a69d-9b4482ae93c8.png",
+      "image": "/catalog/branded/wooden/77-elmelegi-v1.webp"
+    },
+    {
+      "code": "78",
+      "page": 5,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/78.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "432f06d8dc000b8f4169a7b6bf8ac8cb3ac58428aea6c7c3b54d8b55b9ba1d43",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 78. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"78\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-9e167a29-3373-46a9-bffe-ca54ce7e25a4.png",
+      "image": "/catalog/branded/wooden/78-elmelegi-v1.webp"
+    },
+    {
+      "code": "211",
+      "page": 6,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/211.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "2747fecc2dda74f04f7b6ae8b434c1cd1c1e21893dd9b498b5a12134f529cf9e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 211. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"211\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b4cfb999-16bf-48e2-a44a-16cf633b9633.png",
+      "image": "/catalog/branded/wooden/211-elmelegi-v1.webp"
+    },
+    {
+      "code": "212",
+      "page": 6,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/212.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "9da640f48f2d2fa41e71185a0e0d1ec32ba727d86eb7e2cda1e93a32441e2359",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 212. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"212\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-9e146716-d7c7-4bfe-94a4-3736d4a0ad26.png",
+      "image": "/catalog/branded/wooden/212-elmelegi-v1.webp"
+    },
+    {
+      "code": "221",
+      "page": 7,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/221.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "087de0497f50a0211f1b2eedce41e0f8bbf83770b6c0f0e4cd051b305df15583",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 221. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"221\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-22cfe03f-0f8a-460a-8aa4-5740a449808a.png",
+      "image": "/catalog/branded/wooden/221-elmelegi-v1.webp"
+    },
+    {
+      "code": "222",
+      "page": 7,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/222.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "b2b376ca9229cad83d2638924e87ec39dac47eca38d388c4c39f493fb15d22b4",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 222. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"222\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-38664b49-35da-4472-a759-31f347b355a0.png",
+      "image": "/catalog/branded/wooden/222-elmelegi-v1.webp"
+    },
+    {
+      "code": "213-YL2",
+      "page": 8,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/213-yl2.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "135f268894c6f2af5b8624f75ab0010643464f8c4c853472133938802adaa2e4",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 213-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"213-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-334156f7-a695-4d2c-9b8e-94c835e4bd3a.png",
+      "image": "/catalog/branded/wooden/213-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "213-YL3",
+      "page": 8,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/213-yl3.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "539535b96fd3e1930e7dfd8a4dca8f583e735915587d9f701c954d98362112f4",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 213-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"213-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-45e984be-c254-4c3a-ad86-92bbad16d9e9.png",
+      "image": "/catalog/branded/wooden/213-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "213-YL4",
+      "page": 8,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/213-yl4.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "84d13ffa0b7e56afc67a3407b31162f97d79ebe95d0ce476997999ebdaf79588",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 213-YL4. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"213-YL4\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-335558e9-83cb-43f6-96cc-db8f428c569e.png",
+      "image": "/catalog/branded/wooden/213-yl4-elmelegi-v1.webp"
+    },
+    {
+      "code": "214-YL3",
+      "page": 8,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/214-yl3.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "35d0172f23b1d06e988553f01b199e6327d37b39197c2a6078a7fff9676bb1f5",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 214-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"214-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-221e73d1-d5be-4ac0-8644-50a331a614f5.png",
+      "image": "/catalog/branded/wooden/214-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "214-YL4",
+      "page": 8,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/214-yl4.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "060b206a845409c54e9c175f4c090b275bb10ea5dc05e7cdc12ab8d7113e3cf1",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 214-YL4. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"214-YL4\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-1fd2a6e9-e926-46d7-9dbc-e5190e93dce8.png",
+      "image": "/catalog/branded/wooden/214-yl4-elmelegi-v1.webp"
+    },
+    {
+      "code": "2022-YL2",
+      "page": 9,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2022-yl2.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "2b510c374f2bce6fa8b4c2ee223973271fa33693220484655b2268101eaad461",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2022-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2022-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-bda1989b-4130-4678-8be9-a47d05d3dfdb.png",
+      "image": "/catalog/branded/wooden/2022-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2022-YL3",
+      "page": 9,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2022-yl3.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "0890917fa3bf80f706d83241d78faab7c7e570d0539a8a873d1f4c5bd2135e89",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2022-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2022-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-234ff76d-e9e6-4dfe-ad9b-8ed33ebb1436.png",
+      "image": "/catalog/branded/wooden/2022-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2022-YL7",
+      "page": 9,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2022-yl7.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "960d8415beb499dec4aa2fcf727aabb60627cd0ace803feda7adc4f2be71f152",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2022-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2022-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-53b14524-cd6c-4c2a-8a51-acb5087c4143.png",
+      "image": "/catalog/branded/wooden/2022-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "2023-YL2",
+      "page": 10,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2023-yl2.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "1ad277237a053bc6b895b534a060767bb8356d812c4c2e54ff4c722dd688b10a",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2023-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2023-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6e26e6fa-6a47-4274-a10a-9458cb4609b0.png",
+      "image": "/catalog/branded/wooden/2023-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2023-YL3",
+      "page": 10,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2023-yl3.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "9b4cedc710b473401f6514735f9942e061eba37489561fe20fd9a7fb21c238f2",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2023-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2023-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-243f8cda-ed33-4550-9268-7c817d17568d.png",
+      "image": "/catalog/branded/wooden/2023-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2023-YL5",
+      "page": 10,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2023-yl5.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "36743f9293d1f47ecde8885f2aec232be2663c5beba79310dd8c7bd4daf25164",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2023-YL5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2023-YL5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8f59fa21-c7e5-4471-8b3e-5876eadf3495.png",
+      "image": "/catalog/branded/wooden/2023-yl5-elmelegi-v1.webp"
+    },
+    {
+      "code": "2023-YL7",
+      "page": 10,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2023-yl7.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "c73f0be49efb8c5fca231d3ec9ba789fac3b3468bac18413a75e310180ec3195",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2023-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2023-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-fe3a248b-a3bd-46b8-a9f5-0ebddb0baac1.png",
+      "image": "/catalog/branded/wooden/2023-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "2024-YL2",
+      "page": 11,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2024-yl2.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "0a7a3762696e2e4d4843b8eca44de280187f40499fabe3e12bcb769c9336a1ba",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2024-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2024-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-dfa80136-1eec-464b-94bf-01fc6af5e0b8.png",
+      "image": "/catalog/branded/wooden/2024-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2024-YL3",
+      "page": 11,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2024-yl3.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "56ce5e5fb43ce118d4f5eecf73a7196928556df53f67ecafa0379f821e43d281",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2024-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2024-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-84c9223d-f40f-404b-8e0a-675f09bb9a3a.png",
+      "image": "/catalog/branded/wooden/2024-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2024-YL7",
+      "page": 11,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2024-yl7.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "6202c00fb7440913910b2dc929934910ca53612cfe604900d8d96c15a2f807ec",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2024-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2024-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-a42046b7-c914-4a8d-8c27-2700a33cbc83.png",
+      "image": "/catalog/branded/wooden/2024-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "2025-YL2",
+      "page": 12,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2025-yl2.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "e8aa44ffff13e77bc5ba686d06b451d13ea875731f0996ce566da64ab2ce7740",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2025-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2025-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4a64e56d-39b4-48ea-9d80-d171b6563529.png",
+      "image": "/catalog/branded/wooden/2025-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2025-YL3",
+      "page": 12,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2025-yl3.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "eff3486f66ce8bcbbc3b1c3ebfcc35cf2a35e479409c9ea849f0dd267a8ad9d9",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2025-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2025-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-036d600d-0761-440c-90ad-551c9df3d5c5.png",
+      "image": "/catalog/branded/wooden/2025-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2025-YL7",
+      "page": 12,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2025-yl7.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "a5d1f3f8eeb297abd8169a6e7a70b2a351af6f8dfbc14a49884d4b36ecea34a3",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2025-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2025-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-3058784e-780c-47d1-8e66-979fea299a0f.png",
+      "image": "/catalog/branded/wooden/2025-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "2026-YL2",
+      "page": 13,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2026-yl2.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "ce0fb3b06944a2e478646a7a282b9a14fc155da00183ac1eb7df51142e9fa5f6",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2026-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2026-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-77a4f992-fe0c-4af7-bbd4-cfc41258d613.png",
+      "image": "/catalog/branded/wooden/2026-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2026-YL2-5",
+      "page": 13,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2026-yl2-5.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "344aa14053897825b3f4652e4eec02b781530e80eda1a5363551173b0b57cd9b",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2026-YL2-5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2026-YL2-5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-64709c66-84b7-448c-9492-32d8d76c1638.png",
+      "image": "/catalog/branded/wooden/2026-yl2-5-elmelegi-v1.webp"
+    },
+    {
+      "code": "2026-YL3-5",
+      "page": 13,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2026-yl3-5.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "d40859107d715fc8e47991a92c63d4116357de72d71ad9f5bde07e7b9cfc0c74",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2026-YL3-5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2026-YL3-5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b8bed1de-b36e-428c-b7c7-013f1de4ba88.png",
+      "image": "/catalog/branded/wooden/2026-yl3-5-elmelegi-v1.webp"
+    },
+    {
+      "code": "2026-YL5",
+      "page": 13,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2026-yl5.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "d4663bf04d485de00dad31516f4b5730015c8fe002e8880c5c9259a47c59d367",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2026-YL5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2026-YL5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-73a92283-948e-40e6-93d2-c54ac211c8ae.png",
+      "image": "/catalog/branded/wooden/2026-yl5-elmelegi-v1.webp"
+    },
+    {
+      "code": "2026-YL7",
+      "page": 13,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2026-yl7.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "3c3ca4d60ea922664663c6c8c26db07924344037c273f15d83791b1764bff198",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2026-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2026-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-2220a560-fa5b-45ce-b7a9-4686d62a1e7c.png",
+      "image": "/catalog/branded/wooden/2026-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "2028-YL2",
+      "page": 14,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2028-yl2.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "41cde500527337d569203e61df05e6c0d86d3eea557a34393d0b1e3e735e559e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2028-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2028-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-83b975d1-2817-4aeb-8b7c-daf425e8e7ac.png",
+      "image": "/catalog/branded/wooden/2028-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2028-YL3",
+      "page": 14,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2028-yl3.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "a803d5a3d1f82ca0da2e57cc9ff3edf1c99a4193014c8ec6df3e77c0417e4090",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2028-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2028-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-aabcaf33-35a9-4413-a6d6-ad508750b407.png",
+      "image": "/catalog/branded/wooden/2028-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2131",
+      "page": 15,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2131.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "90633a4b21d45584a701504428d3abea6414dcc95f7131e0b0b24deb823227be",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2131. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2131\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-073d7067-3795-4555-8bb1-6aba308112b5.png",
+      "image": "/catalog/branded/wooden/2131-elmelegi-v1.webp"
+    },
+    {
+      "code": "2131-YL2",
+      "page": 15,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2131-yl2.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "22c44a0e487ec7af9432b3a21568a220da19a208566bb2c374e392ec602c987c",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2131-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2131-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-64d24a93-430a-4aab-97bf-80378dec2ba7.png",
+      "image": "/catalog/branded/wooden/2131-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "2131-YL3",
+      "page": 15,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2131-yl3.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "e6db3612ceb170e0fd4f98ed6a028f4462dcd27be571ae440418b828bf6ac04f",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2131-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2131-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-bfe7da24-1258-49f4-83bb-f61b2db83712.png",
+      "image": "/catalog/branded/wooden/2131-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "2131-YL5",
+      "page": 15,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/2131-yl5.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "7ef2c79e167d92592bb6929bd0ae4ab59b2385c43afb2f98d17af2a90b448d89",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 2131-YL5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"2131-YL5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cf6561f3-8c37-4e73-89d1-d185bb810cfa.png",
+      "image": "/catalog/branded/wooden/2131-yl5-elmelegi-v1.webp"
+    },
+    {
+      "code": "3024-YL2",
+      "page": 16,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3024-yl2.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "37ae6dc58efe9c4f721314598d4977376851770acb881cf13ea2969c2eaf52a5",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3024-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3024-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6b909795-351e-4427-8482-5b3e4ba14122.png",
+      "image": "/catalog/branded/wooden/3024-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "3024-YL3",
+      "page": 16,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3024-yl3.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "0499b755830bf78d67d799e0427d175af8d696fd28a38d27c65e191dcc892828",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3024-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3024-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b10c95c2-f01f-48fd-aac5-1d8c87def35d.png",
+      "image": "/catalog/branded/wooden/3024-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "3024-YL4",
+      "page": 16,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3024-yl4.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "c9ec7aa17a8666e617c78cdbf63187ddeec192aba7437b731a4dd4f79894b29c",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3024-YL4. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3024-YL4\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4222d399-20b0-4567-b7d6-b572befb6a86.png",
+      "image": "/catalog/branded/wooden/3024-yl4-elmelegi-v1.webp"
+    },
+    {
+      "code": "3024-YL7",
+      "page": 16,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3024-yl7.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "a1b7c3feb28c3c3c98ab30e3089ed54192c8766d9e453f629ee5cc882851e3c7",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3024-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3024-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b82f11cb-05e9-4df8-8863-3139ca44f26b.png",
+      "image": "/catalog/branded/wooden/3024-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "3124-YL2",
+      "page": 17,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3124-yl2.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "054247edbc6e9c322d4570cbfbbb47262b441016cac5d483f047f112d692e2c9",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3124-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3124-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-f358b1d8-0c27-4d5f-bbd5-919a26d5c73e.png",
+      "image": "/catalog/branded/wooden/3124-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "3124-YL3",
+      "page": 17,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3124-yl3.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "4707977ce7a5d00c1a5de0ea8ffa9b33050fd5f22a7bc5d710f37385fdff8e80",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3124-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3124-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-ce979ed3-e441-439d-8627-70b2d3123cf9.png",
+      "image": "/catalog/branded/wooden/3124-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "3224-YL2",
+      "page": 17,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3224-yl2.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "835e2bc9ca68c800ef7b838bd554c1ce39465c1d110fe097c0129e0bcf4b22da",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3224-YL2. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3224-YL2\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-69358259-92cd-41ab-a598-eaaeda162869.png",
+      "image": "/catalog/branded/wooden/3224-yl2-elmelegi-v1.webp"
+    },
+    {
+      "code": "3224-YL3",
+      "page": 17,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/3224-yl3.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "6b31f61b2228b904c5feece426ac170aeca8fdc07725ce8e8d33fc2c6ffebd7e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3224-YL3. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3224-YL3\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e664d652-046c-4921-9a61-920b4b45e6bb.png",
+      "image": "/catalog/branded/wooden/3224-yl3-elmelegi-v1.webp"
+    },
+    {
+      "code": "8059-YL2-5",
+      "page": 18,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/8059-yl2-5.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "c1247f3a40f625245465d61239ac749079c1e004a4b6481b9cfd6abf7d73f43a",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 8059-YL2-5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"8059-YL2-5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-db560a71-061f-4d6c-9ca6-139036a2d27b.png",
+      "image": "/catalog/branded/wooden/8059-yl2-5-elmelegi-v1.webp"
+    },
+    {
+      "code": "8059-YL3-5",
+      "page": 18,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/8059-yl3-5.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "4e918307115b95f14ef145cab3905d647ee1247eb6a984a11e1e91db7e346e8f",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 8059-YL3-5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"8059-YL3-5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cf3cf32a-1d28-4eac-97ec-da83c73a06de.png",
+      "image": "/catalog/branded/wooden/8059-yl3-5-elmelegi-v1.webp"
+    },
+    {
+      "code": "8059-YL5",
+      "page": 18,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/8059-yl5.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "abebb537f5183812be2c98fdcccb5237805a2dd3ec452f377247e93e02a1c5c7",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 8059-YL5. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"8059-YL5\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-82bb96a8-dfcc-4f70-850d-e45280716d24.png",
+      "image": "/catalog/branded/wooden/8059-yl5-elmelegi-v1.webp"
+    },
+    {
+      "code": "8059-YL7",
+      "page": 18,
+      "finish": "CPL",
+      "source": "data/source-images/wooden/8059-yl7.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "b793f9b56fa3490b4a866c152928c85f29f707817acbf1c82074b64071add889",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 8059-YL7. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"8059-YL7\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-62157e20-5a3c-40f5-8b77-bf54217bcb56.png",
+      "image": "/catalog/branded/wooden/8059-yl7-elmelegi-v1.webp"
+    },
+    {
+      "code": "08",
+      "page": 20,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/08.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "72ba1441895c3b0e52d1aa6a6f3388301cc9857657abdb1c1f716cf1429d494c",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 08. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"08\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-33d4bbe7-537a-4876-97fd-10556b57f89a.png",
+      "image": "/catalog/branded/wooden/08-elmelegi-v1.webp"
+    },
+    {
+      "code": "425",
+      "page": 20,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/425.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "65804d24da90e44ae7553de511f6451352a3592d40dbf38e97daa8791e2c7a3a",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 425. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"425\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b1c0699a-42d5-4362-905c-42029c7037d6.png",
+      "image": "/catalog/branded/wooden/425-elmelegi-v1.webp"
+    },
+    {
+      "code": "07",
+      "page": 21,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/07.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "8d61886ea93790ba3ed449fda2a4ca3d735baeed6a71dae105dc4f6d5963c6fe",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 07. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"07\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8cc0048f-9087-4928-acdc-81dcbcd0c0ee.png",
+      "image": "/catalog/branded/wooden/07-elmelegi-v1.webp"
+    },
+    {
+      "code": "A-31",
+      "page": 21,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/a-31.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "b0ef79e07f76d336617690fc7009512529515246b89c22216b55f639ab9eb17a",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model A-31. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"A-31\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8ae682de-2c06-4715-853c-61a9f90a4a4f.png",
+      "image": "/catalog/branded/wooden/a-31-elmelegi-v1.webp"
+    },
+    {
+      "code": "406",
+      "page": 22,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/406.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "33f0a942144f76b8fc60030274a9938af6fc7f7ef38e879a6873d6e91b85a4ef",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 406. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"406\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4e7b6a39-7732-45e2-b9d7-507b7329c22b.png",
+      "image": "/catalog/branded/wooden/406-elmelegi-v1.webp"
+    },
+    {
+      "code": "ND-11",
+      "page": 22,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/nd-11.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "0d52b8fc4fe364a8706d7cc0d45deb1a157e65688083ee1bbc7fe76f7ac02164",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model ND-11. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"ND-11\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-2e18e391-d193-4e72-915d-f6e22d9665f1.png",
+      "image": "/catalog/branded/wooden/nd-11-elmelegi-v1.webp"
+    },
+    {
+      "code": "31",
+      "page": 23,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/31.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "c4e8b5fd829f4645ab04fbcd8ca752bc1ce5075d074cfbcd98a24ce6a7cbb444",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 31. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"31\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4091dd9c-be9b-4c1b-b684-942d867e13fa.png",
+      "image": "/catalog/branded/wooden/31-elmelegi-v1.webp"
+    },
+    {
+      "code": "73",
+      "page": 23,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/73.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "c28745a86189a908f47fbee43542539d462d267e76cb4239f1dff8e0b69549bd",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 73. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"73\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-1e656fcf-e4d3-45aa-a898-1abf226a08dd.png",
+      "image": "/catalog/branded/wooden/73-elmelegi-v1.webp"
+    },
+    {
+      "code": "244",
+      "page": 23,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/244.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "182550f29c0de4d42cf3077e26dead33464168371b6077b93fe53cceec2f8820",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 244. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"244\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-92a1e5a0-3ef1-45b4-85d7-cccc81f2f635.png",
+      "image": "/catalog/branded/wooden/244-elmelegi-v1.webp"
+    },
+    {
+      "code": "358",
+      "page": 23,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/358.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "727e6cfe1dfb50ec7eb10756f8fbd3c138968f5d104defaa9e93b539cd2f991d",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 358. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"358\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-3d2fb3b5-165c-47fe-a7e3-0044e68f6e18.png",
+      "image": "/catalog/branded/wooden/358-elmelegi-v1.webp"
+    },
+    {
+      "code": "D-31",
+      "page": 23,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/d-31.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "440055bb547dc4dfc0baebd23e65826c119f16b1c1e65873fe3546313a428d08",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model D-31. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"D-31\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-5ece7257-e311-4f02-bf4c-286b7b1e6e2d.png",
+      "image": "/catalog/branded/wooden/d-31-elmelegi-v1.webp"
+    },
+    {
+      "code": "35",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/35.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "e5784d93257b77999264bbbc55201389b0ca51390fa639c3131a97ce2b57a435",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 35. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"35\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-268ddcdc-6a66-42ae-aa35-fb566e2fe031.png",
+      "image": "/catalog/branded/wooden/35-elmelegi-v1.webp"
+    },
+    {
+      "code": "69",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/69.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "d5dba8266fc3b4a8d5dbe399d6a3b4368441d58b2045f1460d88c80ee4ec4516",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 69. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"69\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cf2b25c0-86aa-4a52-bd52-52a255454023.png",
+      "image": "/catalog/branded/wooden/69-elmelegi-v1.webp"
+    },
+    {
+      "code": "72",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/72.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "389bf6a2a80ca355a433c74dbf8b75fd057f8b464f2de98c8f02154761ec1479",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 72. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"72\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-c5b67388-f2df-4ffb-ba80-48dbe2280229.png",
+      "image": "/catalog/branded/wooden/72-elmelegi-v1.webp"
+    },
+    {
+      "code": "362",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/362.png",
+      "crop": [
+        129,
+        1507,
+        563,
+        2397
+      ],
+      "sourceSha256": "c87e3583e036cc36c5f56b5e260c23761e4c63017e18d461493507b20731c1d4",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 362. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"362\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-20d380cd-b6cc-4bed-a668-a1775e5b73f8.png",
+      "image": "/catalog/branded/wooden/362-elmelegi-v1.webp"
+    },
+    {
+      "code": "412",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/412.png",
+      "crop": [
+        706,
+        1507,
+        1131,
+        2397
+      ],
+      "sourceSha256": "1e747065a6cdc4682afe91bb2dbb6680003ce9bead821fff1677baa49a6165fa",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 412. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"412\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-dd54ccff-fa49-40fa-856a-c1b715a65cdd.png",
+      "image": "/catalog/branded/wooden/412-elmelegi-v1.webp"
+    },
+    {
+      "code": "419",
+      "page": 24,
+      "finish": "Melamine",
+      "source": "data/source-images/wooden/419.png",
+      "crop": [
+        1269,
+        1507,
+        1694,
+        2397
+      ],
+      "sourceSha256": "d688fc80498dd81f665f1f3051da4743b132827ae8471e36efbeee0b6dc9c7b9",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 419. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"419\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-17068020-590b-416d-860d-9ae23ea9536c.png",
+      "image": "/catalog/branded/wooden/419-elmelegi-v1.webp"
+    },
+    {
+      "code": "915",
+      "page": 26,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/915.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "e34d00332337ba8d16fe1ba942dda208502808996687d54809a0728fe21a1f72",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 915. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"915\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-47d4943e-fd22-46d6-931d-94189c1ffdbd.png",
+      "image": "/catalog/branded/wooden/915-elmelegi-v1.webp"
+    },
+    {
+      "code": "915-47",
+      "page": 26,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/915-47.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "9f87976100ab3735fe9de696642430b80e1d06c8ff0ba5c1ae5a22532331e8df",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 915-47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"915-47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8e0795b7-4b61-4601-ae35-9273c83c8ebb.png",
+      "image": "/catalog/branded/wooden/915-47-elmelegi-v1.webp"
+    },
+    {
+      "code": "915-167",
+      "page": 26,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/915-167.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "86ac5cf4554ffe72d915fd960d9dd821fd746da782327a7e663993c2ed179147",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 915-167. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"915-167\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-281499a6-8c41-4f4a-81aa-3bbf2520e20a.png",
+      "image": "/catalog/branded/wooden/915-167-elmelegi-v1.webp"
+    },
+    {
+      "code": "915-170",
+      "page": 26,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/915-170.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "42692f02ebf2fb8a86fc54c181a22d1dbf35a4771f0fa62c25c32e64bb1f2efc",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 915-170. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"915-170\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-50856b34-4321-4beb-8f94-75b6488341c2.png",
+      "image": "/catalog/branded/wooden/915-170-elmelegi-v1.webp"
+    },
+    {
+      "code": "916",
+      "page": 27,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/916.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "1ab8fcb283278b3e3e82672c147ab32a1d2139a3552ca17453a8d0f2c25e359c",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 916. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"916\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-d042f077-9319-4fe5-98fa-c1837cf7f07b.png",
+      "image": "/catalog/branded/wooden/916-elmelegi-v1.webp"
+    },
+    {
+      "code": "916-47",
+      "page": 27,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/916-47.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "4f2ada1e19e8be26007908faa1157d3c8947f48703c9b10e0d8850ecf66b4782",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 916-47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"916-47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-922c5fe2-2a07-4ece-9dc5-6ec1b382bbc2.png",
+      "image": "/catalog/branded/wooden/916-47-elmelegi-v1.webp"
+    },
+    {
+      "code": "916-167",
+      "page": 27,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/916-167.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "111f29f1ecb0e181422ebd1215440850533abcb4588534d261aae34541d61ac8",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 916-167. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"916-167\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-00da1214-b63a-4f24-a35f-af0e87b6e18a.png",
+      "image": "/catalog/branded/wooden/916-167-elmelegi-v1.webp"
+    },
+    {
+      "code": "916-170",
+      "page": 27,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/916-170.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "fa850ec7cd2771e3c9330c62093caaff73024923ac4f85753e1fea4399234ed7",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 916-170. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"916-170\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-7be3f734-3468-4241-9911-604cc49fafd1.png",
+      "image": "/catalog/branded/wooden/916-170-elmelegi-v1.webp"
+    },
+    {
+      "code": "913",
+      "page": 28,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/913.png",
+      "crop": [
+        328,
+        456,
+        757,
+        1346
+      ],
+      "sourceSha256": "db9505ba6d94a2bdf1ace3343474b1ff11752772d70ce0bfb4147924f9bcd491",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 913. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"913\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6edd0dcf-7c77-4aa1-806b-b82f1a8dc13a.png",
+      "image": "/catalog/branded/wooden/913-elmelegi-v1.webp"
+    },
+    {
+      "code": "913-47",
+      "page": 28,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/913-47.png",
+      "crop": [
+        1126,
+        456,
+        1555,
+        1346
+      ],
+      "sourceSha256": "b94d0861fc9f09104339f0ea5f6870205a929da1c5e125a16c8fa5e2b5bf83ed",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 913-47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"913-47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-9b8c1a2f-149c-4024-9210-63aa35ef19ef.png",
+      "image": "/catalog/branded/wooden/913-47-elmelegi-v1.webp"
+    },
+    {
+      "code": "913-167",
+      "page": 28,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/913-167.png",
+      "crop": [
+        328,
+        1507,
+        757,
+        2397
+      ],
+      "sourceSha256": "25edb451f9abeeec660533fea23d6809891cc82a3325ccb44270cb735fd8a917",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 913-167. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"913-167\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-72a6e8ae-2a7e-4266-83e1-826b8e0b4c52.png",
+      "image": "/catalog/branded/wooden/913-167-elmelegi-v1.webp"
+    },
+    {
+      "code": "913-170",
+      "page": 28,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/913-170.png",
+      "crop": [
+        1126,
+        1507,
+        1555,
+        2397
+      ],
+      "sourceSha256": "fa850ec7cd2771e3c9330c62093caaff73024923ac4f85753e1fea4399234ed7",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 913-170. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"913-170\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-17d926cc-9eb1-4b1c-96f4-2a5420e276c8.png",
+      "image": "/catalog/branded/wooden/913-170-elmelegi-v1.webp"
+    },
+    {
+      "code": "1006",
+      "page": 29,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/1006.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "6b68a8aa07de6c425c69033b5112e5e476a42c8c6b67044296b62bcf3c264115",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 1006. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"1006\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cc72a25d-557a-4926-8157-ae55290102fd.png",
+      "image": "/catalog/branded/wooden/1006-elmelegi-v1.webp"
+    },
+    {
+      "code": "1047",
+      "page": 29,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/1047.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "3a2547b2ec012aada7c2c26452f1f67073d88c4176a4307afb19c75c4431b1cb",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 1047. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"1047\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e3310392-9f82-48b8-adca-edc4a3619fdb.png",
+      "image": "/catalog/branded/wooden/1047-elmelegi-v1.webp"
+    },
+    {
+      "code": "1071-37",
+      "page": 29,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/1071-37.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "100fcfa7a88464d190910ab0278dc46c998591f8f63a194670e4b8b8b40d2461",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 1071-37. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"1071-37\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-5a9de117-c0c3-466a-af5e-6bcba5eb64d6.png",
+      "image": "/catalog/branded/wooden/1071-37-elmelegi-v1.webp"
+    },
+    {
+      "code": "1071-38",
+      "page": 29,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/1071-38.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "9437b6fef3f1e46bfe0a5313331198d53aaa9b5ba405f41a287dcfde9ba3f35b",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 1071-38. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"1071-38\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-43778c82-c185-4e1c-acd1-7b6238b374af.png",
+      "image": "/catalog/branded/wooden/1071-38-elmelegi-v1.webp"
+    },
+    {
+      "code": "D47",
+      "page": 29,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/d47.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "e607828859b43c11882c747f6ea6d10c95941a110a1d1ae061b8a705da33927b",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model D47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"D47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b2fdadfa-4a3c-4c93-a218-62221e703040.png",
+      "image": "/catalog/branded/wooden/d47-elmelegi-v1.webp"
+    },
+    {
+      "code": "407",
+      "page": 30,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/407.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "487431302319e2a16e2fe23af7fd03a581010086e934dee294c6f5255a9bf20e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 407. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"407\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-ee0c8c9e-baf0-4bd2-ba74-294a668cbf93.png",
+      "image": "/catalog/branded/wooden/407-elmelegi-v1.webp"
+    },
+    {
+      "code": "588",
+      "page": 30,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/588.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "d558acbea74d76e60457d6553ea565fafb27c2de40fab3ac3558933a60a59a52",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 588. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"588\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-fa1c4113-4779-4b4f-b971-15e309b9eec4.png",
+      "image": "/catalog/branded/wooden/588-elmelegi-v1.webp"
+    },
+    {
+      "code": "588-47",
+      "page": 30,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/588-47.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "42678ec6d86417d238ea5cc01d8a37bf2e8f89644cfe2c7649e528994d48fa30",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 588-47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"588-47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cc31acb6-ceaa-48c7-bf7f-78b2095b4978.png",
+      "image": "/catalog/branded/wooden/588-47-elmelegi-v1.webp"
+    },
+    {
+      "code": "700",
+      "page": 30,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/700.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "9fa6777f58b5a18155578e1bfe9136229f1c304c31ca2aec0a790b767177428e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 700. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"700\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-d81fa42f-abfa-4db3-934c-fe331b43406c.png",
+      "image": "/catalog/branded/wooden/700-elmelegi-v1.webp"
+    },
+    {
+      "code": "701",
+      "page": 30,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/701.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "3a2f749e18596a0b61b4d09550f19ff9d44ce0f6f02bbfbb983cc0396bb16f42",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 701. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"701\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-46173598-e257-432d-a889-0dcfbb76c6a4.png",
+      "image": "/catalog/branded/wooden/701-elmelegi-v1.webp"
+    },
+    {
+      "code": "06",
+      "page": 31,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/06.png",
+      "crop": [
+        129,
+        456,
+        563,
+        1346
+      ],
+      "sourceSha256": "872bbe483d7c21c725437494e7eb2394b2661a654019424bf8b387b0cdb4818e",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 06. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"06\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8de0865c-e6c5-4eac-a5c4-828083ac86bc.png",
+      "image": "/catalog/branded/wooden/06-elmelegi-v1.webp"
+    },
+    {
+      "code": "11",
+      "page": 31,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/11.png",
+      "crop": [
+        706,
+        456,
+        1131,
+        1346
+      ],
+      "sourceSha256": "3d01d26f25e671429c8430d65f88ab12aabc4a0ddc4e80ae1f686f6c06871b25",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 11. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"11\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-dffe8873-318b-4645-9b13-16b0de10477b.png",
+      "image": "/catalog/branded/wooden/11-elmelegi-v1.webp"
+    },
+    {
+      "code": "11E",
+      "page": 31,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/11e.png",
+      "crop": [
+        1269,
+        456,
+        1694,
+        1346
+      ],
+      "sourceSha256": "4b8e6021a2db21e1c5db066b53840b1cab9ba17c8c36e3d1bbf36a21b578a042",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 11E. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"11E\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-3421ace4-2b28-47eb-8ce1-fe63408e4616.png",
+      "image": "/catalog/branded/wooden/11e-elmelegi-v1.webp"
+    },
+    {
+      "code": "403",
+      "page": 31,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/403.png",
+      "crop": [
+        383,
+        1507,
+        817,
+        2397
+      ],
+      "sourceSha256": "b127a6b6ecef920ae2203b5b368ffe7e623f11abc5e20a8b0556bea6cf15d777",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 403. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"403\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-7f8bed99-cc1d-4389-879c-45e7c02c57a4.png",
+      "image": "/catalog/branded/wooden/403-elmelegi-v1.webp"
+    },
+    {
+      "code": "3047-Dark",
+      "page": 31,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/3047-dark.png",
+      "crop": [
+        1011,
+        1507,
+        1445,
+        2397
+      ],
+      "sourceSha256": "e2c8fad85880b1ce9fe89da334fb69f4a1d1a260df54bd689f5c02b219b0e9c5",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 3047-Dark. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"3047-Dark\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-fb82590b-7be5-4766-ab47-ebf6414e999e.png",
+      "image": "/catalog/branded/wooden/3047-dark-elmelegi-v1.webp"
+    },
+    {
+      "code": "06-EM",
+      "page": 32,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/06-em.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "4e5ee274315bead5a715d125c0e2221766e22ff9276c4fac23b1b3d22f0f9653",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 06-EM. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"06-EM\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8b936dcb-a45e-4bdc-90eb-4d7b8ab1a225.png",
+      "image": "/catalog/branded/wooden/06-em-elmelegi-v1.webp"
+    },
+    {
+      "code": "752-47",
+      "page": 32,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/752-47.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "5c40b8b8bd16aecf60dadfcad11360de5c47beddbb8f78bbc63bb7ee69d1b214",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 752-47. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"752-47\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-f32f86e2-cc62-4059-a870-f5282f3e292b.png",
+      "image": "/catalog/branded/wooden/752-47-elmelegi-v1.webp"
+    },
+    {
+      "code": "752",
+      "page": 32,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/752.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "72d8d1019a35e402b920dfee510bb2dfe3bc80d2a95e9f1ef89ba717e8558f0d",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 752. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"752\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-d56ff9dc-17ba-4f3d-84af-d80cab51bfb9.png",
+      "image": "/catalog/branded/wooden/752-elmelegi-v1.webp"
+    },
+    {
+      "code": "800",
+      "page": 33,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/800.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "5a84db8015b834c0516a9bd2eaaa550916fd11365c23389c2086c3d50ca27c68",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 800. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"800\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-43efb9f9-19ab-4a41-816d-10f7f41f2f8e.png",
+      "image": "/catalog/branded/wooden/800-elmelegi-v1.webp"
+    },
+    {
+      "code": "900",
+      "page": 33,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/900.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "ba0cd5858b2c19836ff35afd95a527e0e9e6cebfa7365338a2adfdf6845df71f",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 900. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"900\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-7fb92d17-4f81-4750-889a-7e99b4a5ed66.png",
+      "image": "/catalog/branded/wooden/900-elmelegi-v1.webp"
+    },
+    {
+      "code": "902",
+      "page": 33,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/902.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "d3f9586897b3b7655340014e5fcb61bd48d9ad6a375993587d2c02ccae3681a3",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 902. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"902\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-12535a1e-5bab-4884-89f8-c59123289c89.png",
+      "image": "/catalog/branded/wooden/902-elmelegi-v1.webp"
+    },
+    {
+      "code": "911",
+      "page": 34,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/911.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "82d734854e5df14052909cc3aacc1ccc8c7b72529fa19a5fa203749830da11a9",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 911. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"911\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-51e75fd0-4694-4067-ab76-69563781ca23.png",
+      "image": "/catalog/branded/wooden/911-elmelegi-v1.webp"
+    },
+    {
+      "code": "912",
+      "page": 34,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/912.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "e8aa4204aa962d896a6f89d48695746d04ff0ac13d9fa5f276727c739a16e3d0",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 912. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"912\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-9e8b267e-1054-403d-87a5-73e68f18dc3c.png",
+      "image": "/catalog/branded/wooden/912-elmelegi-v1.webp"
+    },
+    {
+      "code": "ND-402",
+      "page": 34,
+      "finish": "PVC",
+      "source": "data/source-images/wooden/nd-402.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "af490bce4836672a62cb75b3f5b09c1394ef5f8bc9068f1389d3c4c123e0e2da",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model ND-402. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"ND-402\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-8da11ece-d14e-446d-b721-c2b249fb6c9b.png",
+      "image": "/catalog/branded/wooden/nd-402-elmelegi-v1.webp"
+    },
+    {
+      "code": "82",
+      "page": 36,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/82.png",
+      "crop": [
+        134,
+        599,
+        775,
+        1909
+      ],
+      "sourceSha256": "e8c4252e46a234ce49fddac5a281555ba29256dc8e87d5e4ff6731dde9a56295",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 82. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"82\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e884f1aa-c2cd-48eb-ba8c-27687e9fa40b.png",
+      "image": "/catalog/branded/wooden/82-elmelegi-v1.webp"
+    },
+    {
+      "code": "8247",
+      "page": 36,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/8247.png",
+      "crop": [
+        1057,
+        599,
+        1685,
+        1909
+      ],
+      "sourceSha256": "3db63a214fa18f4bf3d72a403924c158f30665fd10869a9727a3ce4542a726e2",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 8247. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"8247\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e1c4b366-d4ec-46d3-bead-2619f77bc119.png",
+      "image": "/catalog/branded/wooden/8247-elmelegi-v1.webp"
+    },
+    {
+      "code": "134",
+      "page": 37,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/134.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "009b18f7942204be6d31e6a07a6feae1141b3ef6185e565c9149637c1dda33d8",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 134. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"134\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-850b8e37-1101-4f85-bbf8-14fa709d160f.png",
+      "image": "/catalog/branded/wooden/134-elmelegi-v1.webp"
+    },
+    {
+      "code": "144",
+      "page": 37,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/144.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "2655a51730edf1461c725adaaa750125217de270ae1d3213db97476007215a12",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 144. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"144\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-a28f0c00-33c3-438b-b43c-37fa8a3ebe9a.png",
+      "image": "/catalog/branded/wooden/144-elmelegi-v1.webp"
+    },
+    {
+      "code": "6344",
+      "page": 37,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/6344.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "a1de68230b60cdc9f065630c16674425efc329e2dc737473d927c45bba611168",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 6344. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"6344\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-a982cce1-3b09-4734-8bbf-ae56051fb6d8.png",
+      "image": "/catalog/branded/wooden/6344-elmelegi-v1.webp"
+    },
+    {
+      "code": "132",
+      "page": 38,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/132.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "f82a71c6adb5dcaa1ee0894f72007725bea5b39b8644bb63da407b03a4305e09",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 132. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"132\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4e2489d9-ea54-43c2-b4b1-1fd90f6debf7.png",
+      "image": "/catalog/branded/wooden/132-elmelegi-v1.webp"
+    },
+    {
+      "code": "142",
+      "page": 38,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/142.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "613af10340d7563f0dd8ce489b17aa3b8944785979d130b5f2d0b33851fcb8b9",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 142. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"142\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-2881c239-107e-4a49-9166-44e0feb5364f.png",
+      "image": "/catalog/branded/wooden/142-elmelegi-v1.webp"
+    },
+    {
+      "code": "7344",
+      "page": 38,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/7344.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "9e5e9adc68568cc60d7491b04e7b9fa241a48b82efdbb6ef878b2594adbb1f9b",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 7344. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"7344\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-c0cb64b7-95bc-4df1-9959-cc3711b5ae93.png",
+      "image": "/catalog/branded/wooden/7344-elmelegi-v1.webp"
+    },
+    {
+      "code": "629-15",
+      "page": 39,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/629-15.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "052c5857d832831a46cb04bb8e31cb82cb8066b7d8f3f00b26257678ec432ceb",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 629-15. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"629-15\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-cba9f67f-a039-437a-aa69-9dfcbe0d712c.png",
+      "image": "/catalog/branded/wooden/629-15-elmelegi-v1.webp"
+    },
+    {
+      "code": "629-16",
+      "page": 39,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/629-16.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "53b10794ab376a0a09bd9207eb10bbfb18e618dad2c8ad63a06a2b69e0870ab0",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 629-16. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"629-16\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-6b3809c0-2b6a-41de-a2a8-23e1e856c2f6.png",
+      "image": "/catalog/branded/wooden/629-16-elmelegi-v1.webp"
+    },
+    {
+      "code": "941-19",
+      "page": 39,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/941-19.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "894b0752e99e7b2e98a57bf24cafbabca65e02311696124d2bf2e5e4574e9e79",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 941-19. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"941-19\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-d8a06e04-22d8-4977-84bf-85abe1c0ca08.png",
+      "image": "/catalog/branded/wooden/941-19-elmelegi-v1.webp"
+    },
+    {
+      "code": "129",
+      "page": 40,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/129.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "5e6e2e5388c73ccd84973a960c8628865975b338890c5e3d2b667ab7c81480e6",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 129. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"129\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-2a103c21-1521-44f3-ae81-df312adfe2b0.png",
+      "image": "/catalog/branded/wooden/129-elmelegi-v1.webp"
+    },
+    {
+      "code": "145",
+      "page": 40,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/145.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "18bc55c177eb18fd07ea0c3523744486b82983aa1cb6bc224f6abc3ae0d29749",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 145. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"145\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-fc5a8fa4-32fc-422f-be98-710e0aaf5989.png",
+      "image": "/catalog/branded/wooden/145-elmelegi-v1.webp"
+    },
+    {
+      "code": "147",
+      "page": 40,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/147.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "7af4424436ecd9f8181712dab5869211c190eef1f4727358b16988cdd44d965b",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 147. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"147\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-e1502e40-f43c-41d2-9974-06a4aa694378.png",
+      "image": "/catalog/branded/wooden/147-elmelegi-v1.webp"
+    },
+    {
+      "code": "143",
+      "page": 41,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/143.png",
+      "crop": [
+        120,
+        728,
+        582,
+        1687
+      ],
+      "sourceSha256": "fa3ed096db88fcabff08ee963c9875df24dd660b8c3b25aaadc3fd2357101911",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 143. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"143\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-4f0996dd-e5fe-4cbb-a0c7-db19ebd77b55.png",
+      "image": "/catalog/branded/wooden/143-elmelegi-v1.webp"
+    },
+    {
+      "code": "344",
+      "page": 41,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/344.png",
+      "crop": [
+        692,
+        728,
+        1140,
+        1687
+      ],
+      "sourceSha256": "10b218dbf7f24ca82f9d788ac3fc4ce8165307f5cd3660c3e870fac26dd3fb87",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 344. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"344\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-eda8f0c9-2d61-4af7-af91-01aa1910d1f1.png",
+      "image": "/catalog/branded/wooden/344-elmelegi-v1.webp"
+    },
+    {
+      "code": "133",
+      "page": 41,
+      "finish": "PVC UKR",
+      "source": "data/source-images/wooden/133.png",
+      "crop": [
+        1251,
+        728,
+        1712,
+        1687
+      ],
+      "sourceSha256": "aa8d9ae39be4bd0d84eaaa563ac6b501d34f1221b1e9a4751f540b8147c34737",
+      "prompt": "Use case: compositing. Image 1 is the edit target: approved Elmelegi door catalogue showroom master. Image 2 is the exact real wooden interior door model 133. Replace ONLY the full door leaf and matching complete frame in image 1 with the door from image 2. Update ONLY bottom-left model label to \"133\". Keep the whole beige plaster showroom, walnut console, black lamp, plant, stone floor, daylight, camera, framing, composition, gold monogram logo and correctly spelled \"Elmelegi decorations\" brand exactly as image 1. Preserve source image 2 precise finish colour, grain, all panels, grooves, line count, inlays, glass, handle style and colour, locks, key when present, orientation and proportions. Do not borrow the master brown door or silver handle. Full closed door installed front-on floor-aligned in same opening. Ignore any source white margin and supplier page decorations. No supplier logo, no extra text or elements. One portrait 4:5 catalogue image.",
+      "generatedPath": "/Users/work/.codex/generated_images/01a106e4-ad03-7343-b7f0-8785ccb9d691/exec-b93ed3e9-ff26-41f5-984a-7e2a9959dbd0.png",
+      "image": "/catalog/branded/wooden/133-elmelegi-v1.webp"
+    }
+  ]
+}

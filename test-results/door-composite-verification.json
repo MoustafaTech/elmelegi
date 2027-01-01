@@ -1,0 +1,232 @@
+{
+  "verifiedAt": "2026-08-18T06:49:52.240Z",
+  "totalDoors": 25,
+  "exactDoorPixelMatches": 25,
+  "records": [
+    {
+      "id": "13",
+      "code": "610",
+      "category": "turkish-armored-doors",
+      "output": "/catalog/branded/13-elmelegi-v2.webp",
+      "background": "/backgrounds/armored-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "8fb3ef4dbdee23cd1431b87a6dae50d239bc8d362399e80d4c87b186dfd809cb"
+    },
+    {
+      "id": "12",
+      "code": "375",
+      "category": "turkish-armored-doors",
+      "output": "/catalog/branded/12-elmelegi-v2.webp",
+      "background": "/backgrounds/armored-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "34ff1029b5f170e2fd60bade4631d1cee38df6ffe291b103d531a8ab1695503e"
+    },
+    {
+      "id": "11",
+      "code": "324",
+      "category": "turkish-armored-doors",
+      "output": "/catalog/branded/11-elmelegi-v2.webp",
+      "background": "/backgrounds/armored-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "cf9ae4ccbd4aef7c3a81fd44a2e3c455b4f16d1ffee98ced116d61325538ced0"
+    },
+    {
+      "id": "14",
+      "code": "2412",
+      "category": "egyptian-armored-doors",
+      "output": "/catalog/branded/14-elmelegi-v2.webp",
+      "background": "/backgrounds/egyptian-armored-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "795d1afd5658c821ebdfb0512ca0423a2a688a25447449fc77b8e291bb7b01bf"
+    },
+    {
+      "id": "10",
+      "code": "1422",
+      "category": "egyptian-armored-doors",
+      "output": "/catalog/branded/10-elmelegi-v2.webp",
+      "background": "/backgrounds/egyptian-armored-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "5213eb8c416a1f209c3186f3cea2bb987b78a200b6528fce6b71e17207a2f9c0"
+    },
+    {
+      "id": "21",
+      "code": "3024-YL7",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/21-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "984c77c458d63a84fb78498198433931d23eda357e4cd22c59e9b3890bb71577"
+    },
+    {
+      "id": "20",
+      "code": "3024-YL4",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/20-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "0e0125f7e9d2242bc82100294161fdb25b39000379e63f0e7971dd340ec292ea"
+    },
+    {
+      "id": "19",
+      "code": "2025-YL2",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/19-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "8771e1ef4aba57bcc4611b213be7787f72857d1b48a3489d793461a142ab3807"
+    },
+    {
+      "id": "18",
+      "code": "YL2-2023",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/18-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "3427cd278dcdb397bc55b1a418e7d865a433605c578c4fc1fe947d76fdf526d1"
+    },
+    {
+      "id": "17",
+      "code": "2022-YL7",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/17-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "8099bf87391cfc01d6e727d1aae28d58820cb53ba6914f8e66eaab2577e05e9f"
+    },
+    {
+      "id": "16",
+      "code": "222",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/16-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "77337ad4a5e00267f77b84bc2832ed1c698261af5df2d7981db7c89a884da15e"
+    },
+    {
+      "id": "15",
+      "code": "212",
+      "category": "cpl-interior-doors",
+      "output": "/catalog/branded/15-elmelegi-v2.webp",
+      "background": "/backgrounds/cpl-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "3913821e288c448758d5ea91f0e4b078c7dc86be8e01ea83525dd79d3dd1f12f"
+    },
+    {
+      "id": "25",
+      "code": "358",
+      "category": "melamine-interior-doors",
+      "output": "/catalog/branded/25-elmelegi-v2.webp",
+      "background": "/backgrounds/melamine-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "b2966a46a1936705aa58dd3e1c474e561147229a9330b47c30679fd39c46705d"
+    },
+    {
+      "id": "24",
+      "code": "244",
+      "category": "melamine-interior-doors",
+      "output": "/catalog/branded/24-elmelegi-v2.webp",
+      "background": "/backgrounds/melamine-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "d40af801f0cb64a7c606608d7a8b98cf64fef74aff2309d5826c0b613d31a4ed"
+    },
+    {
+      "id": "23",
+      "code": "73",
+      "category": "melamine-interior-doors",
+      "output": "/catalog/branded/23-elmelegi-v2.webp",
+      "background": "/backgrounds/melamine-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "15d4154e61364000ef2eccfdcab476b6ea20ad502575913944fa555fbc52f876"
+    },
+    {
+      "id": "22",
+      "code": "69",
+      "category": "melamine-interior-doors",
+      "output": "/catalog/branded/22-elmelegi-v2.webp",
+      "background": "/backgrounds/melamine-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "b609285d4feaa48409ac6c93074ba891556e93fae9faff0c84bd7930ce311c16"
+    },
+    {
+      "id": "34",
+      "code": "1006",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/34-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "b909b8556a95577c9eefa766eefa5441871d3781f980135acbe3c44f398f93e1"
+    },
+    {
+      "id": "33",
+      "code": "902",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/33-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "a29e4b3b0d77aae8944e8fc86c6551b0ae74ab4bd90aba1286c727c8f7d54f05"
+    },
+    {
+      "id": "32",
+      "code": "752w",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/32-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "f95d2ec857fa0208b47f377b46a45a29883fab50473c0cac874581aa8e2eb74e"
+    },
+    {
+      "id": "31",
+      "code": "752-47",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/31-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "c9903031edb3b68ed351dc236222b55b58db2414f1567813d7685968b8839be7"
+    },
+    {
+      "id": "30",
+      "code": "701",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/30-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "0ddf3acdfcfac4c33e30d1ab5d19d3dfcdf2d0fe26f438c9b910034b7d82d443"
+    },
+    {
+      "id": "29",
+      "code": "700",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/29-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "7ddf511aee9387edeb88324eaa98e7139af2a981347d55aa705374f6441aed3e"
+    },
+    {
+      "id": "28",
+      "code": "403",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/28-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "d9195041d5430cdf67f7325a4540a03a0756eeb222bb451cf2e1d019b3f0e08e"
+    },
+    {
+      "id": "27",
+      "code": "11",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/27-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "de73d20540a29c8d1f38aa3df48c4eb48d27554a7a7a813d92c449d3a5da21b3"
+    },
+    {
+      "id": "26",
+      "code": "06E",
+      "category": "pvc-interior-doors",
+      "output": "/catalog/branded/26-elmelegi-v2.webp",
+      "background": "/backgrounds/pvc-gallery.png",
+      "exactDoorPixelsPreserved": true,
+      "doorPixelHash": "f427b834b534b8034f44670e6b999c0d17d72569d6fa85f4d9e0038fed6156c1"
+    }
+  ]
+}

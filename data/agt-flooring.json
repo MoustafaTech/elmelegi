@@ -1,0 +1,280 @@
+{
+  "sourcePdf": "/Users/work/Downloads/AGTLaminateFlooringCollection.pdf",
+  "sourceSha256": "fbe98e35568dec093cd785e25e9f2c796da2b5973253eb9a5210e24692c99717",
+  "collections": [
+    {
+      "slug": "agt-bella-neo",
+      "name": {
+        "en": "Bella Neo",
+        "ar": "بيلا نيو"
+      },
+      "overview": 3,
+      "sheets": [
+        4
+      ],
+      "thickness": 8,
+      "rating": "AC3 / 31",
+      "surface": {
+        "en": "Viva Wood",
+        "ar": "فيفا وود"
+      },
+      "jointed": false,
+      "width": 191,
+      "length": 1200,
+      "pack": 10,
+      "area": "2.292",
+      "weight": "16.50",
+      "pallet": 48,
+      "palletArea": "110.016",
+      "warranty": 15,
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-corvina",
+      "name": {
+        "en": "Corvina",
+        "ar": "كورفينا"
+      },
+      "overview": 13,
+      "sheets": [
+        14
+      ],
+      "thickness": 7.5,
+      "rating": "AC3 / 31",
+      "surface": {
+        "en": "Oiled Oak",
+        "ar": "بلوط زيتي"
+      },
+      "jointed": false,
+      "width": 191,
+      "length": 1200,
+      "pack": 10,
+      "area": "2.292",
+      "weight": "14.038",
+      "pallet": 52,
+      "palletArea": "119.184",
+      "warranty": 15,
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-effect",
+      "name": {
+        "en": "Effect",
+        "ar": "إيفكت"
+      },
+      "overview": 24,
+      "sheets": [
+        25,
+        26,
+        27
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Register Emboss",
+        "ar": "ملمس متزامن مع عروق الخشب"
+      },
+      "jointed": true,
+      "width": 191,
+      "length": 1200,
+      "pack": 8,
+      "area": "1.8336",
+      "weight": "13.20",
+      "pallet": 60,
+      "palletArea": "110.016",
+      "warranty": "20–25",
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-marco-polo",
+      "name": {
+        "en": "Marco Polo",
+        "ar": "ماركو بولو"
+      },
+      "overview": 43,
+      "sheets": [
+        44,
+        45
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Register Emboss",
+        "ar": "ملمس متزامن مع عروق الخشب"
+      },
+      "jointed": true,
+      "width": 191,
+      "length": 1200,
+      "pack": 8,
+      "area": "1.8336",
+      "weight": "13.20",
+      "pallet": 60,
+      "palletArea": "110.016",
+      "warranty": "20–25",
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-natura-line",
+      "name": {
+        "en": "Natura Line",
+        "ar": "ناتورا لاين"
+      },
+      "overview": 52,
+      "sheets": [
+        53
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Natura",
+        "ar": "ناتورا"
+      },
+      "jointed": true,
+      "width": 191,
+      "length": 1200,
+      "pack": 8,
+      "area": "1.8336",
+      "weight": "13.20",
+      "pallet": 60,
+      "palletArea": "110.016",
+      "warranty": 20,
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-natura-select",
+      "name": {
+        "en": "Natura Select",
+        "ar": "ناتورا سيليكت"
+      },
+      "overview": 61,
+      "sheets": [
+        62
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Natura",
+        "ar": "ناتورا"
+      },
+      "jointed": false,
+      "width": 191,
+      "length": 1200,
+      "pack": 8,
+      "area": "1.8336",
+      "weight": "13.20",
+      "pallet": 60,
+      "palletArea": "110.016",
+      "warranty": 20,
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-pera",
+      "name": {
+        "en": "Pera",
+        "ar": "بيرا"
+      },
+      "overview": 72,
+      "sheets": [
+        73
+      ],
+      "thickness": 10,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Register Emboss",
+        "ar": "ملمس متزامن مع عروق الخشب"
+      },
+      "jointed": true,
+      "width": 193,
+      "length": 1375,
+      "pack": 6,
+      "area": "1.5923",
+      "weight": "14.35",
+      "pallet": 60,
+      "palletArea": "95.535",
+      "warranty": 25,
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    },
+    {
+      "slug": "agt-pruva",
+      "name": {
+        "en": "Pruva XLarge",
+        "ar": "بروفا إكس لارج"
+      },
+      "overview": 85,
+      "sheets": [
+        86
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Natura",
+        "ar": "ناتورا"
+      },
+      "jointed": false,
+      "width": 327,
+      "length": 1200,
+      "pack": 6,
+      "area": "2.3544",
+      "weight": "16.8",
+      "pallet": 54,
+      "palletArea": "127.1379",
+      "warranty": 20,
+      "pattern": {
+        "en": "Chevron design",
+        "ar": "تصميم شيفرون"
+      }
+    },
+    {
+      "slug": "agt-yoga",
+      "name": {
+        "en": "Yoga",
+        "ar": "يوغا"
+      },
+      "overview": 92,
+      "sheets": [
+        93,
+        94
+      ],
+      "thickness": 8,
+      "rating": "AC4 / 32",
+      "surface": {
+        "en": "Register Emboss",
+        "ar": "ملمس متزامن مع عروق الخشب"
+      },
+      "jointed": true,
+      "width": 191,
+      "length": 1200,
+      "pack": 8,
+      "area": "1.8336",
+      "weight": "13.20",
+      "pallet": 60,
+      "palletArea": "110.016",
+      "warranty": "20–25",
+      "pattern": {
+        "en": "Wood",
+        "ar": "خشبي"
+      }
+    }
+  ]
+}

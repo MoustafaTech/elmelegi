@@ -1,0 +1,1657 @@
+{
+  "categories": [
+    {
+      "family": "interior",
+      "slug": "cpl-interior-doors",
+      "source": "/en/products/10/10/Interior-Doors/CPL",
+      "en": "CPL Interior Doors",
+      "ar": "أبواب داخلية CPL"
+    },
+    {
+      "family": "interior",
+      "slug": "melamine-interior-doors",
+      "source": "/en/products/11/10/Interior-Doors/Melamine",
+      "en": "Melamine Interior Doors",
+      "ar": "أبواب داخلية ميلامين"
+    },
+    {
+      "family": "interior",
+      "slug": "pvc-interior-doors",
+      "source": "/en/products/12/10/Interior-Doors/PVC",
+      "en": "PVC Interior Doors",
+      "ar": "أبواب داخلية PVC"
+    },
+    {
+      "family": "interior",
+      "slug": "pvc-ukr-interior-doors",
+      "source": "customer-upload://2026-08-18-interior-doors",
+      "en": "PVC UKR Interior Doors",
+      "ar": "أبواب داخلية PVC أوكراني"
+    }
+  ],
+  "products": [
+    {
+      "id": "21",
+      "slug": "cpl-interior-doors-3024-yl7-21",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "3024-YL7",
+        "en": "3024-YL7"
+      },
+      "code": "3024-YL7",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/21-elmelegi-v3.webp",
+      "originalImage": "data/source-images/21.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/21/3024-YL7",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/13_68b80a316d74e_1200.webp",
+      "sourceSha256": "a0cc5ecfb5692534a534153afaaccfbe373e3b8ce9afdcf7dfb857b36dad9881",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1080
+        },
+        "placement": {
+          "left": 291,
+          "top": 160,
+          "width": 618,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "984c77c458d63a84fb78498198433931d23eda357e4cd22c59e9b3890bb71577"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "20",
+      "slug": "cpl-interior-doors-3024-yl4-20",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "3024-YL4",
+        "en": "3024-YL4"
+      },
+      "code": "3024-YL4",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/20-elmelegi-v3.webp",
+      "originalImage": "data/source-images/20.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/20/3024-YL4",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/12_68b809f07ad9f_1200.webp",
+      "sourceSha256": "888aadd24cd816bf25caaf4b03e30542a863f7922c335d281f34f7d5255f8620",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "0e0125f7e9d2242bc82100294161fdb25b39000379e63f0e7971dd340ec292ea"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "19",
+      "slug": "cpl-interior-doors-2025-yl2-19",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2025-YL2",
+        "en": "2025-YL2"
+      },
+      "code": "2025-YL2",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/19-elmelegi-v3.webp",
+      "originalImage": "data/source-images/19.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/19/2025-YL2",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/11_68b809ab1c88a_1200.webp",
+      "sourceSha256": "c72998576f50f64e1e6a05c54470078f268fbe68fe9a924e90fb5d3764e2b7bb",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "8771e1ef4aba57bcc4611b213be7787f72857d1b48a3489d793461a142ab3807"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "18",
+      "slug": "cpl-interior-doors-yl2-2023-18",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "YL2-2023",
+        "en": "YL2-2023"
+      },
+      "code": "YL2-2023",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/18-elmelegi-v3.webp",
+      "originalImage": "data/source-images/18.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/18/YL2-2023",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/10_68b8095ecb417_1200.webp",
+      "sourceSha256": "cb6fd639ad33d4d3bb6e83ee2ca22f169aca218faa45e80a93661e037569bc42",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "3427cd278dcdb397bc55b1a418e7d865a433605c578c4fc1fe947d76fdf526d1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "17",
+      "slug": "cpl-interior-doors-2022-yl7-17",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2022-YL7",
+        "en": "2022-YL7"
+      },
+      "code": "2022-YL7",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/17-elmelegi-v3.webp",
+      "originalImage": "data/source-images/17.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/17/2022-YL7",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/9_68b808d348936_1200.webp",
+      "sourceSha256": "0a59706f750677d2f8e385f2236de09f646883a93699314d0799121bbbc5b791",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "8099bf87391cfc01d6e727d1aae28d58820cb53ba6914f8e66eaab2577e05e9f"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "16",
+      "slug": "cpl-interior-doors-222-16",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "222",
+        "en": "222"
+      },
+      "code": "222",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/16-elmelegi-v3.webp",
+      "originalImage": "data/source-images/16.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/16/222",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/9_68b8085e2940e_1200.webp",
+      "sourceSha256": "36d269bed00c762fc49f472a00d352e2b423f570afdffa35922d07bd9f8109cc",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "77337ad4a5e00267f77b84bc2832ed1c698261af5df2d7981db7c89a884da15e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "15",
+      "slug": "cpl-interior-doors-212-15",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "212",
+        "en": "212"
+      },
+      "code": "212",
+      "description": {
+        "ar": "أبواب داخلية CPL",
+        "en": "Doors specifications :- Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm. Inner filling : Honeycomb 3.2 cm. Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant. Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof. Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/15-elmelegi-v3.webp",
+      "originalImage": "data/source-images/15.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/15/212",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/8_68b7fa53b78b5_1200.webp",
+      "sourceSha256": "e4809b507fd4fc657cc84b3f4ab290fc2d7ee9ef683eedf657e0cbdc4ab752ed",
+      "composite": {
+        "background": "/backgrounds/cpl-gallery.png",
+        "crop": {
+          "left": 455,
+          "top": 45,
+          "width": 607,
+          "height": 1235
+        },
+        "placement": {
+          "left": 330,
+          "top": 160,
+          "width": 541,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "3913821e288c448758d5ea91f0e4b078c7dc86be8e01ea83525dd79d3dd1f12f"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "25",
+      "slug": "melamine-interior-doors-358-25",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "358",
+        "en": "358"
+      },
+      "code": "358",
+      "description": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/25-elmelegi-v3.webp",
+      "originalImage": "data/source-images/25.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/25/358",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/17_68b80c9f5b976_1200.webp",
+      "sourceSha256": "a9a3c76776c7252a57c8dd43cda4ea5cbcc9892858d208322713fd8fcd3c56ec",
+      "composite": {
+        "background": "/backgrounds/melamine-gallery.png",
+        "crop": {
+          "left": 305,
+          "top": 85,
+          "width": 530,
+          "height": 1185
+        },
+        "placement": {
+          "left": 359,
+          "top": 140,
+          "width": 483,
+          "height": 1080
+        },
+        "exactDoorPixelHash": "b2966a46a1936705aa58dd3e1c474e561147229a9330b47c30679fd39c46705d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "24",
+      "slug": "melamine-interior-doors-244-24",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "244",
+        "en": "244"
+      },
+      "code": "244",
+      "description": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/24-elmelegi-v3.webp",
+      "originalImage": "data/source-images/24.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/24/244",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/16_68b80c59e004b_1200.webp",
+      "sourceSha256": "786c2bbcc4f66c9a6ed4820d1d61b7f3550d2a4b6a5a06b2c35f8ab6bae1b65c",
+      "composite": {
+        "background": "/backgrounds/melamine-gallery.png",
+        "crop": {
+          "left": 305,
+          "top": 85,
+          "width": 530,
+          "height": 1185
+        },
+        "placement": {
+          "left": 359,
+          "top": 140,
+          "width": 483,
+          "height": 1080
+        },
+        "exactDoorPixelHash": "d40af801f0cb64a7c606608d7a8b98cf64fef74aff2309d5826c0b613d31a4ed"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "23",
+      "slug": "melamine-interior-doors-73-23",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "73",
+        "en": "73"
+      },
+      "code": "73",
+      "description": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/23-elmelegi-v3.webp",
+      "originalImage": "data/source-images/23.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/23/73",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/15_68b80bd73f3bb_1200.webp",
+      "sourceSha256": "657d1f6b22f773a52dbb29581fce802e8b3a5e02805978db8f990ea45730dbdc",
+      "composite": {
+        "background": "/backgrounds/melamine-gallery.png",
+        "crop": {
+          "left": 305,
+          "top": 85,
+          "width": 530,
+          "height": 1185
+        },
+        "placement": {
+          "left": 359,
+          "top": 140,
+          "width": 483,
+          "height": 1080
+        },
+        "exactDoorPixelHash": "15d4154e61364000ef2eccfdcab476b6ea20ad502575913944fa555fbc52f876"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "22",
+      "slug": "melamine-interior-doors-69-22",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "69",
+        "en": "69"
+      },
+      "code": "69",
+      "description": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : - Cylinder Lock with (3) Keys. Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/22-elmelegi-v3.webp",
+      "originalImage": "data/source-images/22.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/22/69",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/14_68b80b0c8b213_1200.webp",
+      "sourceSha256": "00a68c5b4ffd79d2adda3cdfcb239c3b2ff7ba789139a5a3676b0332945267a5",
+      "composite": {
+        "background": "/backgrounds/melamine-gallery.png",
+        "crop": {
+          "left": 305,
+          "top": 85,
+          "width": 530,
+          "height": 1185
+        },
+        "placement": {
+          "left": 359,
+          "top": 140,
+          "width": 483,
+          "height": 1080
+        },
+        "exactDoorPixelHash": "b609285d4feaa48409ac6c93074ba891556e93fae9faff0c84bd7930ce311c16"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "34",
+      "slug": "pvc-interior-doors-1006-34",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "1006",
+        "en": "1006"
+      },
+      "code": "1006",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/34-elmelegi-v3.webp",
+      "originalImage": "data/source-images/34.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/34/1006",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/26_68b81a2ac3816_1200.webp",
+      "sourceSha256": "4bc2d1bc95ccd0288097ddc065cd4ccb5dbcb852170ec436da69c43b97373cd4",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "b909b8556a95577c9eefa766eefa5441871d3781f980135acbe3c44f398f93e1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "33",
+      "slug": "pvc-interior-doors-902-33",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "902",
+        "en": "902"
+      },
+      "code": "902",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/33-elmelegi-v3.webp",
+      "originalImage": "data/source-images/33.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/33/902",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/25_68b819d254d40_1200.webp",
+      "sourceSha256": "438f425f0b163eeca649091aa5d4f7251944a639f771db965ceb56705ed02e50",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "a29e4b3b0d77aae8944e8fc86c6551b0ae74ab4bd90aba1286c727c8f7d54f05"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "32",
+      "slug": "pvc-interior-doors-752w-32",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "752w",
+        "en": "752w"
+      },
+      "code": "752w",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/32-elmelegi-v3.webp",
+      "originalImage": "data/source-images/32.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/32/752w",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/24_68b819864a61c_1200.webp",
+      "sourceSha256": "af878080c79e668bc76eebc0355e3e18b3ae947003be10ed61afd7bc2f216d14",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "f95d2ec857fa0208b47f377b46a45a29883fab50473c0cac874581aa8e2eb74e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "31",
+      "slug": "pvc-interior-doors-752-47-31",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "752-47",
+        "en": "752-47"
+      },
+      "code": "752-47",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges.Door handle."
+      },
+      "image": "/catalog/branded/31-elmelegi-v3.webp",
+      "originalImage": "data/source-images/31.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/31/752-47",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/23_68b81937af43e_1200.webp",
+      "sourceSha256": "92859d36226447d8b3eba6e93332cdfa8e06d26d0c75130021997de00dcdffc7",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "c9903031edb3b68ed351dc236222b55b58db2414f1567813d7685968b8839be7"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "30",
+      "slug": "pvc-interior-doors-701-30",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "701",
+        "en": "701"
+      },
+      "code": "701",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges.Door handle."
+      },
+      "image": "/catalog/branded/30-elmelegi-v3.webp",
+      "originalImage": "data/source-images/30.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/30/701",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/22_68b818aad09fb_1200.webp",
+      "sourceSha256": "bd6c230528d908ade50c82eab2674c17f9547a313f212bff3272c8271b42710a",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "0ddf3acdfcfac4c33e30d1ab5d19d3dfcdf2d0fe26f438c9b910034b7d82d443"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "29",
+      "slug": "pvc-interior-doors-700-29",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "700",
+        "en": "700"
+      },
+      "code": "700",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm.Inner filling : Honeycomb 3.2 cm.Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) Water resistant.Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) totally waterproof.Accessories set El Ahram : -Cylinder Lock with (3) Keys.Butterfly hinges. Door handle."
+      },
+      "image": "/catalog/branded/29-elmelegi-v3.webp",
+      "originalImage": "data/source-images/29.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/29/700",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/21_68b8186d14bab_1200.webp",
+      "sourceSha256": "7158bd9ff9801df274872f0374ea177a025e1a803eb0576fccdf57847aa815c6",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "7ddf511aee9387edeb88324eaa98e7139af2a981347d55aa705374f6441aed3e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "28",
+      "slug": "pvc-interior-doors-403-28",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "403",
+        "en": "403"
+      },
+      "code": "403",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm .Inner filling : Honeycomb 3.2 cm .Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) . (Water resistant)Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) . totally waterproof.Accessories set El Ahram : -•Cylinder Lock with (3) Keys.•Butterfly hinges .• Door handle ."
+      },
+      "image": "/catalog/branded/28-elmelegi-v3.webp",
+      "originalImage": "data/source-images/28.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/28/403",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/21_68b817c730049_1200.webp",
+      "sourceSha256": "51c5cc0605f09aaa1e4026f20e92e1c745e7a91eca6bf34a6733083a771ba3a4",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "d9195041d5430cdf67f7325a4540a03a0756eeb222bb451cf2e1d019b3f0e08e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "27",
+      "slug": "pvc-interior-doors-11-27",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "11",
+        "en": "11"
+      },
+      "code": "11",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm .Inner filling : Honeycomb 3.2 cm .Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) . (Water resistant)Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) . totally waterproof.Accessories set El Ahram : -•Cylinder Lock with (3) Keys.•Butterfly hinges .•Door handle ."
+      },
+      "image": "/catalog/branded/27-elmelegi-v3.webp",
+      "originalImage": "data/source-images/27.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/27/11",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/19_68b80dd9c3601_1200.webp",
+      "sourceSha256": "73717f4a8ccadb3cd9fff499808087248a3106a5b5f3f8004d06f8c1f843349f",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "de73d20540a29c8d1f38aa3df48c4eb48d27554a7a7a813d92c449d3a5da21b3"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "26",
+      "slug": "pvc-interior-doors-06e-26",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "06E",
+        "en": "06E"
+      },
+      "code": "06E",
+      "description": {
+        "ar": "أبواب داخلية PVC",
+        "en": "Doors specifications :-Fram : Pine wood (3.2*7) cm with middle head (3.2*7) cm .Inner filling : Honeycomb 3.2 cm .Surface : M.D.F 4.5 mm with layer ( Melamine , P.V.C , C.P.L , H.P.L ) . (Water resistant)Architrave : U.P.V.C ( Unplasticized Polyvinyl Chloride ) . totally waterproof.Accessories set El Ahram : -•Cylinder Lock with (3) Keys.•Butterfly hinges .•Door handle ."
+      },
+      "image": "/catalog/branded/26-elmelegi-v3.webp",
+      "originalImage": "data/source-images/26.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/26/06E",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/18_68b80d67ed8e6_1200.webp",
+      "sourceSha256": "d7bb63bea02b4a85f45b544adc6cab68ccf13599d279e09a85d96a53271c6648",
+      "composite": {
+        "background": "/backgrounds/pvc-gallery.png",
+        "crop": {
+          "left": 340,
+          "top": 100,
+          "width": 520,
+          "height": 1100
+        },
+        "placement": {
+          "left": 340,
+          "top": 160,
+          "width": 520,
+          "height": 1100
+        },
+        "exactDoorPixelHash": "f427b834b534b8034f44670e6b999c0d17d72569d6fa85f4d9e0038fed6156c1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u001",
+      "slug": "melamine-interior-doors-425-u001",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "425",
+        "en": "425"
+      },
+      "code": "425",
+      "description": {
+        "ar": "باب داخلي ميلامين",
+        "en": "Melamine Interior Door"
+      },
+      "image": "/catalog/branded/u001-425-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u001-425.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%206.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%206.jpg",
+      "sourceSha256": "202562552a9b53f4ed9e5e5b62fc65d104047429031653b06e7b248707057b96",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u002",
+      "slug": "pvc-ukr-interior-doors-133-u002",
+      "family": "interior",
+      "category": "pvc-ukr-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC أوكراني",
+        "en": "PVC UKR Interior Doors"
+      },
+      "name": {
+        "ar": "133",
+        "en": "133"
+      },
+      "code": "133",
+      "description": {
+        "ar": "باب داخلي PVC أوكراني",
+        "en": "PVC UKR Interior Door"
+      },
+      "image": "/catalog/branded/u002-133-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u002-133.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%202.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%202.jpg",
+      "sourceSha256": "e4664a23659235a6e70626065ab87527ef84a298d98176bb8fde99b36ec1335a",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u003",
+      "slug": "pvc-interior-doors-912-u003",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "912",
+        "en": "912"
+      },
+      "code": "912",
+      "description": {
+        "ar": "باب داخلي PVC",
+        "en": "PVC Interior Door"
+      },
+      "image": "/catalog/branded/u003-912-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u003-912.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%206.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%206.jpg",
+      "sourceSha256": "77916d28fc3f53f46b7b8129d8a3c87a13ace0eb6a23d43bfcea49b95c991693",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u004",
+      "slug": "pvc-ukr-interior-doors-142-u004",
+      "family": "interior",
+      "category": "pvc-ukr-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC أوكراني",
+        "en": "PVC UKR Interior Doors"
+      },
+      "name": {
+        "ar": "142",
+        "en": "142"
+      },
+      "code": "142",
+      "description": {
+        "ar": "باب داخلي PVC أوكراني",
+        "en": "PVC UKR Interior Door"
+      },
+      "image": "/catalog/branded/u004-142-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u004-142.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%203.jpg",
+      "sourceSha256": "c206031329c0929b0d9213323bed5adb5b89bd01f244fc18b23bdffcb9338f7d",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u005",
+      "slug": "pvc-ukr-interior-doors-144-u005",
+      "family": "interior",
+      "category": "pvc-ukr-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC أوكراني",
+        "en": "PVC UKR Interior Doors"
+      },
+      "name": {
+        "ar": "144",
+        "en": "144"
+      },
+      "code": "144",
+      "description": {
+        "ar": "باب داخلي PVC أوكراني",
+        "en": "PVC UKR Interior Door"
+      },
+      "image": "/catalog/branded/u005-144-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u005-144.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%205.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%205.jpg",
+      "sourceSha256": "73aebdc1ec4241652ff9941b25f20743ce96e93b40914e8c38e53a425f8e0f25",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u006",
+      "slug": "cpl-interior-doors-2028-yl3-u006",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2028-YL3",
+        "en": "2028-YL3"
+      },
+      "code": "2028-YL3",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u006-2028-yl3-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u006-2028-yl3.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%202.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%202.jpg",
+      "sourceSha256": "e40955e95f203dff914e0501ae0da57243384ab50182e21d07a46a217685be10",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u007",
+      "slug": "pvc-ukr-interior-doors-641-19-u007",
+      "family": "interior",
+      "category": "pvc-ukr-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC أوكراني",
+        "en": "PVC UKR Interior Doors"
+      },
+      "name": {
+        "ar": "641-19",
+        "en": "641-19"
+      },
+      "code": "641-19",
+      "description": {
+        "ar": "باب داخلي PVC أوكراني",
+        "en": "PVC UKR Interior Door"
+      },
+      "image": "/catalog/branded/u007-641-19-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u007-641-19.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%206.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%206.jpg",
+      "sourceSha256": "176ef3c04d4b758b66c85474c50202955ca2d998953903fd722dba37e5cff689",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u008",
+      "slug": "cpl-interior-doors-2024-yl7-u008",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2024-YL7",
+        "en": "2024-YL7"
+      },
+      "code": "2024-YL7",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u008-2024-yl7-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u008-2024-yl7.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%206.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%206.jpg",
+      "sourceSha256": "0beeb9d7165421d9481b80f5c617f01b8c9c66d9b4cf6a8d456aaad163a44554",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u009",
+      "slug": "cpl-interior-doors-8059-yl2-5-u009",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "8059-YL2-5",
+        "en": "8059-YL2-5"
+      },
+      "code": "8059-YL2-5",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u009-8059-yl2-5-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u009-8059-yl2-5.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-41.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-41.jpg",
+      "sourceSha256": "11424507f914fbc0ded111212a0ad1e0bd28b7b375ff1fa99a02c5d32d59f8e1",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u010",
+      "slug": "cpl-interior-doors-3024-yl3-u010",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "3024-YL3",
+        "en": "3024-YL3"
+      },
+      "code": "3024-YL3",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u010-3024-yl3-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u010-3024-yl3.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%203.jpg",
+      "sourceSha256": "ce0207cfa01780118a49b5789ff38d59ef400f52fb581b707162b0f416cecba4",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u011",
+      "slug": "pvc-ukr-interior-doors-129-u011",
+      "family": "interior",
+      "category": "pvc-ukr-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC أوكراني",
+        "en": "PVC UKR Interior Doors"
+      },
+      "name": {
+        "ar": "129",
+        "en": "129"
+      },
+      "code": "129",
+      "description": {
+        "ar": "باب داخلي PVC أوكراني",
+        "en": "PVC UKR Interior Door"
+      },
+      "image": "/catalog/branded/u011-129-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u011-129.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40.jpg",
+      "sourceSha256": "ddfbf6ddfd41d806e2eb253117c697e8bed2fbd25aac96ddcca02f7c013843b1",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u012",
+      "slug": "melamine-interior-doors-08-u012",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "08",
+        "en": "08"
+      },
+      "code": "08",
+      "description": {
+        "ar": "باب داخلي ميلامين",
+        "en": "Melamine Interior Door"
+      },
+      "image": "/catalog/branded/u012-08-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u012-08.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-38.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-38.jpg",
+      "sourceSha256": "00da57d3215328b913e2d986d011eabfe4bb385bb5dce8ecc9493b43f785bf67",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u013",
+      "slug": "cpl-interior-doors-2026-yl7-u013",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2026-YL7",
+        "en": "2026-YL7"
+      },
+      "code": "2026-YL7",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u013-2026-yl7-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u013-2026-yl7.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-37.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-37.jpg",
+      "sourceSha256": "434fbf0c74019395ea727d79753721de577a23f5236af65c57a543dc8beea70a",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u014",
+      "slug": "cpl-interior-doors-2023-yl7-u014",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "2023-YL7",
+        "en": "2023-YL7"
+      },
+      "code": "2023-YL7",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u014-2023-yl7-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u014-2023-yl7.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%205.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%205.jpg",
+      "sourceSha256": "09013c37dcd022869f8710c6fbc936291342679d603e013c86aa78ef73fadff7",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u015",
+      "slug": "cpl-interior-doors-8059-yl5-u015",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "8059-YL5",
+        "en": "8059-YL5"
+      },
+      "code": "8059-YL5",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u015-8059-yl5-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u015-8059-yl5.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-34.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-34.jpg",
+      "sourceSha256": "28ae0f49f96be84df2a6e3926dd1dda74cadb40e6391e5cc2619973a2a03a353",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u016",
+      "slug": "melamine-interior-doors-412-u016",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "412",
+        "en": "412"
+      },
+      "code": "412",
+      "description": {
+        "ar": "باب داخلي ميلامين",
+        "en": "Melamine Interior Door"
+      },
+      "image": "/catalog/branded/u016-412-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u016-412.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%204.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%204.jpg",
+      "sourceSha256": "bc0efc64750a56f9484bddf8066e7042df374abe3268af17c7d14aa43f493a5d",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u017",
+      "slug": "cpl-interior-doors-213-yl3-u017",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "213-YL3",
+        "en": "213-YL3"
+      },
+      "code": "213-YL3",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u017-213-yl3-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u017-213-yl3.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%203.jpg",
+      "sourceSha256": "32621123a06c0173de7f0c382ca86dfbd6472bcf662d440da4b44c114c00cca1",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u018",
+      "slug": "cpl-interior-doors-214-yl3-u018",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "214-YL3",
+        "en": "214-YL3"
+      },
+      "code": "214-YL3",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u018-214-yl3-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u018-214-yl3.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-36.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-36.jpg",
+      "sourceSha256": "cef8ed2c2a3d7ffcedb3fe1a52183df08b43e79116170268ef7224ea678a630f",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u019",
+      "slug": "cpl-interior-doors-211-u019",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "211",
+        "en": "211"
+      },
+      "code": "211",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u019-211-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u019-211.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%204.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%204.jpg",
+      "sourceSha256": "30c4bd92f4f651f470cc4444595c548fc8f084d29e9ef4822daaa5ca66aefebd",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u020",
+      "slug": "cpl-interior-doors-213-yl2-u020",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "213-YL2",
+        "en": "213-YL2"
+      },
+      "code": "213-YL2",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u020-213-yl2-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u020-213-yl2.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%202.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%202.jpg",
+      "sourceSha256": "a17ed2bc2f5ee0b88b72584897155f76bc09da23a57a85d218746b68843924f9",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u021",
+      "slug": "cpl-interior-doors-221-u021",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "221",
+        "en": "221"
+      },
+      "code": "221",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u021-221-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u021-221.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%203.jpg",
+      "sourceSha256": "4658de359bbdfd7455e8932842fb91b8f31685113e0f781ef5c6b00a7f9fcf01",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u022",
+      "slug": "cpl-interior-doors-214-yl4-u022",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "214-YL4",
+        "en": "214-YL4"
+      },
+      "code": "214-YL4",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u022-214-yl4-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u022-214-yl4.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%202.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-36%202.jpg",
+      "sourceSha256": "27e4de74956d411a6807e2f49865a4783473508656af02eab16aeec20eda6b3c",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u023",
+      "slug": "cpl-interior-doors-213-yl4-u023",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "213-YL4",
+        "en": "213-YL4"
+      },
+      "code": "213-YL4",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u023-213-yl4-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u023-213-yl4.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%204.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-35%204.jpg",
+      "sourceSha256": "15234e6a8d965b5e7ce9b7046bbde1c36266513510a5ca52b489bf80f225d936",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u024",
+      "slug": "melamine-interior-doors-362-u024",
+      "family": "interior",
+      "category": "melamine-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية ميلامين",
+        "en": "Melamine Interior Doors"
+      },
+      "name": {
+        "ar": "362",
+        "en": "362"
+      },
+      "code": "362",
+      "description": {
+        "ar": "باب داخلي ميلامين",
+        "en": "Melamine Interior Door"
+      },
+      "image": "/catalog/branded/u024-362-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u024-362.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%203.jpg",
+      "sourceSha256": "e756b92417fa2ef54fa4ab6436a26e5ff7a29d0a1e8b02a0f92d954cfbb3f199",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u025",
+      "slug": "pvc-interior-doors-911-u025",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "911",
+        "en": "911"
+      },
+      "code": "911",
+      "description": {
+        "ar": "باب داخلي PVC",
+        "en": "PVC Interior Door"
+      },
+      "image": "/catalog/branded/u025-911-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u025-911.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%205.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-38%205.jpg",
+      "sourceSha256": "a9de065ce75052c2fa79be06fe367a7d672a0d844d0ace9a2ddb93d93184fd13",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u026",
+      "slug": "pvc-interior-doors-800-u026",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "800",
+        "en": "800"
+      },
+      "code": "800",
+      "description": {
+        "ar": "باب داخلي PVC",
+        "en": "PVC Interior Door"
+      },
+      "image": "/catalog/branded/u026-800-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u026-800.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%203.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%203.jpg",
+      "sourceSha256": "001c3cf3ccb6968924348f5e0c5e358ade402137b8a0dcf4595a00dccd37e0fa",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u027",
+      "slug": "pvc-interior-doors-900-u027",
+      "family": "interior",
+      "category": "pvc-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية PVC",
+        "en": "PVC Interior Doors"
+      },
+      "name": {
+        "ar": "900",
+        "en": "900"
+      },
+      "code": "900",
+      "description": {
+        "ar": "باب داخلي PVC",
+        "en": "PVC Interior Door"
+      },
+      "image": "/catalog/branded/u027-900-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u027-900.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%204.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-39%204.jpg",
+      "sourceSha256": "b6e9c407ffd254cb8ed3d41270202e3d6f720ce17f5b071298dc0fae273855cc",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u028",
+      "slug": "cpl-interior-doors-8059-yl7-u028",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "8059-YL7",
+        "en": "8059-YL7"
+      },
+      "code": "8059-YL7",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u028-8059-yl7-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u028-8059-yl7.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%207.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-40%207.jpg",
+      "sourceSha256": "6fc64668d3ac2a724afedff01de7c5d931fdc71295c7fc8e488a7fa07baad90c",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "u029",
+      "slug": "cpl-interior-doors-3124-yl3-u029",
+      "family": "interior",
+      "category": "cpl-interior-doors",
+      "categoryName": {
+        "ar": "أبواب داخلية CPL",
+        "en": "CPL Interior Doors"
+      },
+      "name": {
+        "ar": "3124-YL3",
+        "en": "3124-YL3"
+      },
+      "code": "3124-YL3",
+      "description": {
+        "ar": "باب داخلي CPL",
+        "en": "CPL Interior Door"
+      },
+      "image": "/catalog/branded/u029-3124-yl3-elmelegi-v1.webp",
+      "originalImage": "data/source-images/u029-3124-yl3.jpg",
+      "sourceUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%205.jpg",
+      "sourceImageUrl": "customer-upload://PHOTO-2026-08-18-20-22-37%205.jpg",
+      "sourceSha256": "0a08841ea78929b00eda6b517ca393f81db8b7c13bbd7c8d5acd5c5d484987a3",
+      "uploadBatch": "2026-08-18-interior-doors",
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    }
+  ]
+}

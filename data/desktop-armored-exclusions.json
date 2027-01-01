@@ -1,0 +1,32 @@
+{
+  "note": "Files in the desktop folders that are deliberately not imported. The code number a file would have taken is still consumed, so every other door keeps the T-1xx it already has on the site. An entry with `replacedBy` hands its code to that file instead, which is then pinned to it wherever it sorts in the folder.",
+  "excluded": [
+    {
+      "file": "door_5_classic_walnut.png",
+      "folder": "left",
+      "sourceSha256": "3add4bc7cf7b",
+      "wouldHaveBeen": "T-129",
+      "reason": "Same door as T-150 (elsalam 2412): two raised panels with waffle-grid insets. This is the 696x556 copy; T-150 is the full-size one. Removed 2026-08-23.",
+      "redirectTo": "collection"
+    },
+    {
+      "file": "Codex Image 22 Aug 2026, 04_01_19.png",
+      "folder": "left",
+      "sourceSha256": "c1dc92d2f86b",
+      "wouldHaveBeen": "T-121",
+      "reason": "Same door as T-170 (elsalam 324): chevron bands with the chevron-shaped handle. Removed 2026-08-23.",
+      "redirectTo": "collection"
+    },
+    {
+      "file": "door_4_stone_triangles.png",
+      "folder": "left",
+      "sourceSha256": "650689cc60fc",
+      "wouldHaveBeen": "T-128",
+      "reason": "697x556 landscape copy of the triangle door; the only render where the canvas fill showed. Replaced 2026-08-23 by a full-size portrait render of the same door.",
+      "replacedBy": {
+        "file": "Codex Image 23 Aug 2026, 04_35_38.png",
+        "sourceSha256": "a504bf0e252e"
+      }
+    }
+  ]
+}

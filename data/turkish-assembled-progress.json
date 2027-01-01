@@ -1,0 +1,82 @@
+{
+  "prompt": "Use case: precise-object-edit. Create a realistic installed-door product photograph. Image 1 is the edit target: preserve its exact door leaf, color, woodgrain, decorative pattern, proportions, handle and lock positions and matching frame. Image 2 is ONLY a room styling reference; do NOT copy its door or hardware. Replace all background, surrounding advertising text, labels, ribbons and icons with a coherent upscale contemporary foyer inspired by Image 2: warm beige wall, subtle ceiling cove lighting, dark wood slats at left, slim console and small plant at right, gray stone tile floor. Full complete door and its matching original-color frame visible, straight frontal perspective, mounted naturally into wall, frame flush against wall with subtle real shadow, no projecting box, no duplicate outer border, bottom meets floor naturally. Preserve the product design with utmost fidelity; do not add knocker, pull bar, extra locks or new decoration. No text or logos. Crisp coherent full-width 4:5 portrait photograph without blurred side panels. Door occupies about 75 percent of image height, natural margins around frame.",
+  "files": [
+    {
+      "index": 1,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.43.59 (1).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-52f11055-3eea-449b-8924-98d184935409.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-001.png"
+    },
+    {
+      "index": 2,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.43.59 (2).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-349b02a0-d19c-4a40-a612-04ff91adb288.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-002.png"
+    },
+    {
+      "index": 3,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.43.59.png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-55dcf50f-a275-47a1-b901-e7e5103fb7d8.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-003.png"
+    },
+    {
+      "index": 4,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.00 (1).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-4abb864f-c17e-42e0-a39e-c260c948b871.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-004.png"
+    },
+    {
+      "index": 5,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.00 (2).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-f396bfa1-0998-4e91-a27f-87bdd52b7be4.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-005.png"
+    },
+    {
+      "index": 6,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.00 (3).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-7af11a6a-438a-4dac-9a12-745bb45367f4.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-006.png"
+    },
+    {
+      "index": 7,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.00.png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-1010284d-c3f5-4971-904c-d4bcd6679473.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-007.png"
+    },
+    {
+      "index": 8,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.01 (1).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-b057a4f0-4a53-4a29-96d2-367d23cbe644.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-008.png"
+    },
+    {
+      "index": 9,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.01 (2).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-31609b77-c5a8-4ca3-8059-32e0ad976594.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-009.png"
+    },
+    {
+      "index": 10,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.01 (3).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-6eb1b4ca-02d9-4118-ba7c-28a551a3adb0.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-010.png"
+    },
+    {
+      "index": 11,
+      "source": "/Users/work/Desktop/logo removed 2/WhatsApp Image 2026-09-21 at 02.44.01 (4).png",
+      "generated": "/Users/work/.codex/generated_images/01a0c2bb-2501-7cc0-bb8c-68189d997641/exec-891cb057-66e3-495c-86e1-b695e5d9e8b4.png",
+      "review": "passed",
+      "asset": "data/source-images/turkish-assembled/TT-011.png"
+    }
+  ]
+}

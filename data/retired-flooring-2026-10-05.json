@@ -1,0 +1,4247 @@
+{
+  "categories": [
+    {
+      "family": "flooring",
+      "slug": "agt-flooring",
+      "source": "/en/products/18/11/Laminate-flooring/AGT",
+      "en": "AGT Flooring",
+      "ar": "أرضيات AGT"
+    },
+    {
+      "family": "flooring",
+      "slug": "classen-flooring",
+      "source": "/en/products/19/11/Laminate-flooring/CLASSEN",
+      "en": "CLASSEN Flooring",
+      "ar": "أرضيات CLASSEN"
+    },
+    {
+      "family": "flooring",
+      "slug": "camsan-flooring",
+      "source": "/en/products/20/11/Laminate-flooring/Camsan",
+      "en": "Camsan Flooring",
+      "ar": "أرضيات Camsan"
+    },
+    {
+      "family": "flooring",
+      "slug": "terraclick-flooring",
+      "source": "/en/products/21/11/Laminate-flooring/TerraClick",
+      "en": "TerraClick Flooring",
+      "ar": "أرضيات TerraClick"
+    },
+    {
+      "family": "flooring",
+      "slug": "varioclic-flooring",
+      "source": "/en/products/22/11/Laminate-flooring/VarioClic",
+      "en": "VarioClic Flooring",
+      "ar": "أرضيات VarioClic"
+    },
+    {
+      "family": "flooring",
+      "slug": "spc-flooring",
+      "source": "customer-upload://2026-08-19-spc-flooring",
+      "en": "SPC Flooring",
+      "ar": "أرضيات SPC"
+    }
+  ],
+  "products": [
+    {
+      "id": "83",
+      "slug": "agt-flooring-solaro-83",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Solaro",
+        "en": "Solaro"
+      },
+      "code": "912",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF12mmAC5 / C33Box : 1.3551m"
+      },
+      "image": "/catalog/branded/83-elmelegi-v3.webp",
+      "originalImage": "data/source-images/83.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/83/Solaro",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/75_68c180035e887_1200.webp",
+      "sourceSha256": "4fc8cd21010f2baea4373332d867bde4644fe3f813ef6503163249723ca09ca8",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "319258f41f7600c792a685c3eee3a05c37956dc5c0423643f804e6596c0424fe"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "82",
+      "slug": "agt-flooring-altay-82",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Altay",
+        "en": "Altay"
+      },
+      "code": "908",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF12mmAC5 / C33Box : 1.3551m"
+      },
+      "image": "/catalog/branded/82-elmelegi-v3.webp",
+      "originalImage": "data/source-images/82.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/82/Altay",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/74_68c17fcae0c6e_1200.webp",
+      "sourceSha256": "49832933f6380c45f8ada228f4aafa262a73608b99256f373ed9d2e44c6f7c94",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "ac706ee524dafa3e77f4f4d5acb2f03559a92f0b5a01a2f71f6c7930172a3b99"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "81",
+      "slug": "agt-flooring-pamir-81",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Pamir",
+        "en": "Pamir"
+      },
+      "code": "906",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF12mmAC5 / C33Box : 1.3551m"
+      },
+      "image": "/catalog/branded/81-elmelegi-v3.webp",
+      "originalImage": "data/source-images/81.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/81/Pamir",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/73_68c17f859c507_1200.webp",
+      "sourceSha256": "0c5c4d4a4fa3ddc7e0504bcb087fe89a48c22dc89bffad569551b72d606872c7",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "d9442fabe0a6ba5605d7e5e862e9909f7d174c4444148c3a96b97329b7544e8b"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "80",
+      "slug": "agt-flooring-pelemir-80",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Pelemir",
+        "en": "Pelemir"
+      },
+      "code": "1209",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF10mmAC4 / C32Box : 1.5923m"
+      },
+      "image": "/catalog/branded/80-elmelegi-v3.webp",
+      "originalImage": "data/source-images/80.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/80/Pelemir",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/72_68c17eca7586a_1200.webp",
+      "sourceSha256": "88f2d44d5233f181f5f75c75e00eb872d3a99c3b226a6455bb72400047423a95",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "420abbad68d7189618dee5ddc8be8030e1a7f8e310392fd52e69109891014d78"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "79",
+      "slug": "agt-flooring-mimoza-79",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Mimoza",
+        "en": "Mimoza"
+      },
+      "code": "1206",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF10mmAC4 / C32Box : 1.5923m"
+      },
+      "image": "/catalog/branded/79-elmelegi-v3.webp",
+      "originalImage": "data/source-images/79.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/79/Mimoza",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/71_68c17e880648b_1200.webp",
+      "sourceSha256": "96496c12549d8aacf378feeae7831cb7135783d940c90a1dcadc0aa4051cd8ce",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "95bcfa959df183534450ebb1e07f9d3edc54cb8a43b7d43f371b4304b7114360"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "78",
+      "slug": "agt-flooring-prana-78",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Prana",
+        "en": "Prana"
+      },
+      "code": "928",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/78-elmelegi-v3.webp",
+      "originalImage": "data/source-images/78.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/78/Prana",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/70_68c17e0a830d3_1200.webp",
+      "sourceSha256": "aa6d0bf4287598f034057cfc9a03cabde2adf07c8281c27d65959f406c622f41",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "1c9b68349d1b68f633988d289581d7d3479446ca4be3e739ebbbb71777b900d7"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "77",
+      "slug": "agt-flooring-mantra-77",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Mantra",
+        "en": "Mantra"
+      },
+      "code": "927",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/77-elmelegi-v3.webp",
+      "originalImage": "data/source-images/77.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/77/Mantra",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/69_68c17dd399f38_1200.webp",
+      "sourceSha256": "500f26380e309066254b31fae63f5844a723f8c135ead9f5386858534a36f4ae",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "28798f5289d5a6e1d600425803fdf9b056afbacd7548b53fe8f826acd28a4f21"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "76",
+      "slug": "agt-flooring-karma-76",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Karma",
+        "en": "Karma"
+      },
+      "code": "926",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/76-elmelegi-v3.webp",
+      "originalImage": "data/source-images/76.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/76/Karma",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/68_68c17d971a6b9_1200.webp",
+      "sourceSha256": "fed54e2feb38ef0f24d6818de16fc3a61b723e7c2f814b85dd0b61593bb1bf4a",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "548f3d9bc660b6571dfdcb7dc216499f3e0a42477b5763b297aad749e67c6eb4"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "75",
+      "slug": "agt-flooring-kaledony-75",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Kaledony",
+        "en": "Kaledony"
+      },
+      "code": "921",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/75-elmelegi-v3.webp",
+      "originalImage": "data/source-images/75.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/75/Kaledony",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/67_68c17d3fa9e3e_1200.webp",
+      "sourceSha256": "262901db9f5c9e408075b919ff16a7d6bd5418d0a2e8fe98ae185d4a159aa5c0",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "ea61e6c42fbd4a1934c8c3ced481980a0cfa3a26d16650e5ac802d8168cc1fb1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "74",
+      "slug": "agt-flooring-colorado-74",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Colorado",
+        "en": "Colorado"
+      },
+      "code": "919",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/74-elmelegi-v3.webp",
+      "originalImage": "data/source-images/74.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/74/Colorado",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/66_68c17cf580074_1200.webp",
+      "sourceSha256": "016ea58159dfcabe5403b8215494e8940675f58891d91922907d2300bd1370c3",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "14b4569843a6c500fd7cf8e4c4eb5783aeb6a9424db3d22d4bd81e0a3228ace6"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "72",
+      "slug": "agt-flooring-logan-72",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Logan",
+        "en": "Logan"
+      },
+      "code": "914",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/72-elmelegi-v3.webp",
+      "originalImage": "data/source-images/72.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/72/Logan",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/64_68c17c19ae40d_1200.webp",
+      "sourceSha256": "45a7cfc5c4c71f0c1063176bf6989cad9377d5589ff649e247b89224961d955a",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "00d329dcf1493ed311eb299cc4f4b7ac052d52e1e6a054d5700557a5ab75187b"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "71",
+      "slug": "agt-flooring-atlas-71",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Atlas",
+        "en": "Atlas"
+      },
+      "code": "913",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/71-elmelegi-v3.webp",
+      "originalImage": "data/source-images/71.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/71/Atlas",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/63_68c17bde0884b_1200.webp",
+      "sourceSha256": "2d9778b2c521f605428fa42caa3423f480a72893fb8d63dc99dab1b3bf8c5947",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "105f98b805d6f9a07b486537a231200c32af962c657edcf270e4a8b4c46cc877"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "70",
+      "slug": "agt-flooring-solaro-70",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Solaro",
+        "en": "Solaro"
+      },
+      "code": "912",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/70-elmelegi-v3.webp",
+      "originalImage": "data/source-images/70.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/70/Solaro",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/62_68c17bad25168_1200.webp",
+      "sourceSha256": "100c274dca716eee595bc176e57642c25a852c4e5baf3e32fee32cfe1df7fae8",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "d8cf8d877b7d2a0bbea5d4769849a4189d4a79132d47a21babe60a5d5edb5a66"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "69",
+      "slug": "agt-flooring-elpruz-69",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Elpruz",
+        "en": "Elpruz"
+      },
+      "code": "911",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/69-elmelegi-v3.webp",
+      "originalImage": "data/source-images/69.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/69/Elpruz",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/61_68c17b7578140_1200.webp",
+      "sourceSha256": "4abfd8398e36a1b13883c676553ae72a99cb80b61b65993cf6f1625984137f6c",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "020879f39769336702c22f5535ee04a96ed3dcc21a518b117b5a256bfd907044"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "68",
+      "slug": "agt-flooring-nirvana-68",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Nirvana",
+        "en": "Nirvana"
+      },
+      "code": "910",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/68-elmelegi-v3.webp",
+      "originalImage": "data/source-images/68.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/68/Nirvana",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/60_68c17b16e86f1_1200.webp",
+      "sourceSha256": "d12558dc56c1a2c839e51c3d8edad1faadc7d1105fa36e98e223c4ce0d955d7a",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "a487ec704c84c1673af8aee22a23fbab24c2a997d3479aff2a2f10638cb0c8d2"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "67",
+      "slug": "agt-flooring-rosso-67",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Rosso",
+        "en": "Rosso"
+      },
+      "code": "909",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/67-elmelegi-v3.webp",
+      "originalImage": "data/source-images/67.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/67/Rosso",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/59_68c17adf2089f_1200.webp",
+      "sourceSha256": "50c14ba524cf2983a9d64c1b514a373107bdd80bc2f3831a8a3aa3e0510b74fd",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "d64cc3267dc92d5bc2de5d11c2aabb1a2b76a438aaa3cc42ee259f3387bf0697"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "65",
+      "slug": "agt-flooring-ural-65",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Ural",
+        "en": "Ural"
+      },
+      "code": "907",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/65-elmelegi-v3.webp",
+      "originalImage": "data/source-images/65.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/65/Ural",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/57_68c179f9d25fe_1200.webp",
+      "sourceSha256": "1429520f8df0b51c53a90cc905cbf67e28b0611d64446771cc6d93e67c440abd",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "320130b4ab236c67c13bf515a95695f5c49e776f88f70d35c7b868b2fb437cb0"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "64",
+      "slug": "agt-flooring-pamir-64",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Pamir",
+        "en": "Pamir"
+      },
+      "code": "906",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/64-elmelegi-v3.webp",
+      "originalImage": "data/source-images/64.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/64/Pamir",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/56_68c179b87dd58_1200.webp",
+      "sourceSha256": "df9428950b7a8f41b97b0f3c560208d5897bc5058ebb09eb8afa875d6e7ad2ee",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "2e0bc3c662ee5c036c1f92ecabf3bb4693916e01e7577fe15e59c228d3a72cdc"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "63",
+      "slug": "agt-flooring-905-63",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "905",
+        "en": "905"
+      },
+      "code": "905",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/63-elmelegi-v3.webp",
+      "originalImage": "data/source-images/63.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/63/905",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/55_68c1797f438e8_1200.webp",
+      "sourceSha256": "5bf3ff32ecf15356511644a9c3017cffd6bdfb0c6a45569a17e76f89993c9740",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "a4c068e12bddcc975d4852b2e8b597335a888c86b0c03cb7f48dfbebc2d254c3"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "62",
+      "slug": "agt-flooring-alp-62",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Alp",
+        "en": "Alp"
+      },
+      "code": "904",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/62-elmelegi-v3.webp",
+      "originalImage": "data/source-images/62.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/62/Alp",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/54_68c1794b17eaa_1200.webp",
+      "sourceSha256": "4605d35f6365df7ee6670eef6ad8d9ec75bffa5b7d889a14fe1b75bf143116d8",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f4dc72dfccdb24bf2219bbe12d4071a6c91491fd369080c10a36352d805b9715"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "61",
+      "slug": "agt-flooring-everest-61",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Everest",
+        "en": "Everest"
+      },
+      "code": "903",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/61-elmelegi-v3.webp",
+      "originalImage": "data/source-images/61.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/61/Everest",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/53_68c17910a7266_1200.webp",
+      "sourceSha256": "fc04b6ff40f3a7898e3590ab1e96ac68795204376e089d3537fb076d9ce0b983",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "ace4aef2aaead33b7bdb342e48d6a0583f98f7d1fcebf6f142d0746476f11d6b"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "60",
+      "slug": "agt-flooring-tibet-60",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Tibet",
+        "en": "Tibet"
+      },
+      "code": "902",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/60-elmelegi-v3.webp",
+      "originalImage": "data/source-images/60.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/60/Tibet",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/52_68c178d31f234_1200.webp",
+      "sourceSha256": "b9e83e02e685504ed86bcc32cc67f24681bfffff3890c398c21d3c8563535130",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "311dd98a0acd3c464aa56df0112698d73a5796e86c8c4ac0cbba770c8bb62ec4"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "59",
+      "slug": "agt-flooring-toros-59",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Toros",
+        "en": "Toros"
+      },
+      "code": "901",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/59-elmelegi-v3.webp",
+      "originalImage": "data/source-images/59.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/59/Toros",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/51_68c17898c557a_1200.webp",
+      "sourceSha256": "fd66319557cc9013d7764bf32235396a087a023692d96da68a480fc84d9741d2",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "c0a0450d112fdc5c5c6c213aaae05173c18cdb95b6d23fcaa53b527e1d286938"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "58",
+      "slug": "agt-flooring-rodos-58",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Rodos",
+        "en": "Rodos"
+      },
+      "code": "509",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/58-elmelegi-v3.webp",
+      "originalImage": "data/source-images/58.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/58/Rodos",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/50_68c176f000cd2_1200.webp",
+      "sourceSha256": "49a48ff773a4fd15da0281e8fa453cf9aa152e4a074a46822f861f6696a13bce",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "8c7cf60070aee961278f9e5371ea9bf82df388dbf73a5e449d23ce2a00460bfb"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "57",
+      "slug": "agt-flooring-talya-57",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Talya",
+        "en": "Talya"
+      },
+      "code": "508",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/57-elmelegi-v3.webp",
+      "originalImage": "data/source-images/57.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/57/-Talya",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/49_68c176b8f127a_1200.webp",
+      "sourceSha256": "1f5aa942ac9b7540e48cf7265afcc0fc619d5d3e5fe7beff74efce0463ba053a",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "c3808ca209b1649739d6e2007afe00b722c741f1a8d441b0ab619ee5cadc9da1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "56",
+      "slug": "agt-flooring-selge-56",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Selge",
+        "en": "Selge"
+      },
+      "code": "504",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/56-elmelegi-v3.webp",
+      "originalImage": "data/source-images/56.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/56/-Selge",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/48_68c1767bba3c2_1200.webp",
+      "sourceSha256": "79b6f6292efc972c14d1bacf8d21c05778580c87bf9e26e35cbe35473d825460",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "50edd4dcc23b1d9bff7cc7b7c1d4731565e890cf7aaa72e44cf853927e1f1835"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "55",
+      "slug": "agt-flooring-trend-oak-55",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Trend oak",
+        "en": "Trend oak"
+      },
+      "code": "501",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/55-elmelegi-v3.webp",
+      "originalImage": "data/source-images/55.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/55/-Trend-oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/47_68c1763d3260f_1200.webp",
+      "sourceSha256": "7ce605b09a3afb78170dc02fb968f83d2bc366f8c68766eba11f788060eb9c04",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "6f9a9109c7e02ded6fa87f80c36b37d2dd8bfd4886e581f5e3704bd1cd90be56"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "54",
+      "slug": "agt-flooring-teos-54",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Teos",
+        "en": "Teos"
+      },
+      "code": "230",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/54-elmelegi-v3.webp",
+      "originalImage": "data/source-images/54.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/54/-Teos",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/46_68c175ba12642_1200.webp",
+      "sourceSha256": "394f0416fef4b141a409abbb59fab30db1676473f1a390d6c478770932fa3b03",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "5f2060fd5bec23b16408e145b8d3b204b8bc755d2c63f77eef679541d694d564"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "53",
+      "slug": "agt-flooring-termessos-53",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Termessos",
+        "en": "Termessos"
+      },
+      "code": "229",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/53-elmelegi-v3.webp",
+      "originalImage": "data/source-images/53.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/53/-Termessos",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/45_68c1757bc4f94_1200.webp",
+      "sourceSha256": "fa4d1fa1dacb77954be981fdd720ece8e12e3dd1a780e64ea535a63590116ce2",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "dbe88507326fedef8c0bd3ee17187f794482248f10abed68974df15e3df3f925"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "52",
+      "slug": "agt-flooring-patrica-52",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Patrica",
+        "en": "Patrica"
+      },
+      "code": "228",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/52-elmelegi-v3.webp",
+      "originalImage": "data/source-images/52.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/52/-Patrica",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/44_68c175350b510_1200.webp",
+      "sourceSha256": "e745c50b8ea22f2462d7394e0a3f64485b543d021e5118f5221a4a7e2f505d72",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "bc6377ecc76a93fe1a6f1621f6b1d85743a0bb63244af04510b1c33bb43b7cc6"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "51",
+      "slug": "agt-flooring-patara-51",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Patara",
+        "en": "Patara"
+      },
+      "code": "214",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/51-elmelegi-v3.webp",
+      "originalImage": "data/source-images/51.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/51/-Patara",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/43_68c174f6f014e_1200.webp",
+      "sourceSha256": "fcac418c2e0e8d1b6fdf4dd1ef8dc6e4f635e96c75003a254305e94d296e9e4e",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "5f13013e3f1156cbf2e083fa5de8f3bc2e78212fd1e2fffd4bfc52bdb9ae356d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "50",
+      "slug": "agt-flooring-limppos-oak-50",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Limppos oak",
+        "en": "Limppos oak"
+      },
+      "code": "208",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/50-elmelegi-v3.webp",
+      "originalImage": "data/source-images/50.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/50/-Limppos-oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/42_68c174bc34ce6_1200.webp",
+      "sourceSha256": "fd440d733696524e14a0f38664646b37ab9a9348aaf9586478b17dde94fdc288",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "50fc18827c89b5f9f63f4111d80c172ffcc07876590ebf40e56a6c948bc3c79f"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "49",
+      "slug": "agt-flooring-silyon-oak-49",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Silyon oak",
+        "en": "Silyon oak"
+      },
+      "code": "206",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/49-elmelegi-v3.webp",
+      "originalImage": "data/source-images/49.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/49/-Silyon-oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/41_68c1746ee0518_1200.webp",
+      "sourceSha256": "e6504c0c05fb891f7a0f263b5291ae675c24db52de6fede715a35eb05953c58e",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "0da67747b727657b06a0870a225eed4efdac9b8e42c739c61bf8fde6ea0cfd98"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "48",
+      "slug": "agt-flooring-natura-oak-48",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Natura oak",
+        "en": "Natura oak"
+      },
+      "code": "204",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32Box : 1.8336m"
+      },
+      "image": "/catalog/branded/48-elmelegi-v3.webp",
+      "originalImage": "data/source-images/48.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/48/-Natura-oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/40_68c1741d62ef2_1200.webp",
+      "sourceSha256": "a02e5b3970f88e765e93e3326516b06c156ace315bd66e3751597dbb31141c16",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "c52544a7048de4643a3d2cbf1e9893844a18cca67340e5490e0804a089311776"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "47",
+      "slug": "agt-flooring-siraz-oak-47",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Siraz oak",
+        "en": "Siraz oak"
+      },
+      "code": "200",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC4 / C32 Box : 1.8336m"
+      },
+      "image": "/catalog/branded/47-elmelegi-v3.webp",
+      "originalImage": "data/source-images/47.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/47/-Siraz-oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/39_68c173cf77e16_1200.webp",
+      "sourceSha256": "c1453004bdca0ca1c669fddd48a404dd3a72953f217bc8950f483808d8f9deed",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "668894b94f3fbdd07576cb6319635af2124a07fa23b357b930ce76b4477b32d0"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "46",
+      "slug": "agt-flooring-gardenia-46",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Gardenia",
+        "en": "Gardenia"
+      },
+      "code": "109",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/46-elmelegi-v3.webp",
+      "originalImage": "data/source-images/46.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/46/-Gardenia",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/38_68c172806739e_1200.webp",
+      "sourceSha256": "f50b89091fdb830043ff1a78df576f91943fea5015288acbe745626c6ee4a51d",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "ff063f3f23c3d05d85a3a1edb13c65970be91aa78fa5f9e9f31285e213d8a082"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "45",
+      "slug": "agt-flooring-daphne-45",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Daphne",
+        "en": "Daphne"
+      },
+      "code": "108",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/45-elmelegi-v3.webp",
+      "originalImage": "data/source-images/45.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/45/-Daphne",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/37_68c1723434827_1200.webp",
+      "sourceSha256": "9ffbd740a8df350d9525efccb902a0323268b7820f087c39a825a9d37273f551",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f7a980f16a453fcabc3739389ee8a3e641ca8f825a6fc81836ed4fe4a1d865e1"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "44",
+      "slug": "agt-flooring-frezya-44",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Frezya",
+        "en": "Frezya"
+      },
+      "code": "105",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF8mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/44-elmelegi-v3.webp",
+      "originalImage": "data/source-images/44.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/44/-Frezya",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/36_68c171a8b1db5_1200.webp",
+      "sourceSha256": "cf81e7a97bf21772f7c0ba33ac1163e7d96b0a6c76cf4c7c45411c86c74f48bd",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "0abda32a35d4590706b941865a79cf99d6a7e95d0dd4f751cff5be65f94eb76a"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "43",
+      "slug": "agt-flooring-faba-43",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Faba",
+        "en": "Faba"
+      },
+      "code": "809",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/43-elmelegi-v3.webp",
+      "originalImage": "data/source-images/43.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/43/-Faba",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/35_68c170a306fab_1200.webp",
+      "sourceSha256": "db097f67d1da045e1ff6a0e13510df08d3d27ff6f54a30991bbd4465e7790d3c",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "5ffe890dcaaf68b29aa6b2ecc3badf2cda2f70c121b07d565868a171e505169c"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "42",
+      "slug": "agt-flooring-vega-42",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Vega",
+        "en": "Vega"
+      },
+      "code": "808",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/42-elmelegi-v3.webp",
+      "originalImage": "data/source-images/42.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/42/-Vega",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/34_68c17067c854f_1200.webp",
+      "sourceSha256": "3718a63b1cf8466d2b887d241ea93c6933f4f95deb254d9094b5fc8070bdbc5d",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "8919363a54b99f30017e48e50ab131e45e0ba60f81bf2609f0eb02aa8fa91622"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "41",
+      "slug": "agt-flooring-astera-41",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Astera",
+        "en": "Astera"
+      },
+      "code": "807",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31 Box : 2.292m"
+      },
+      "image": "/catalog/branded/41-elmelegi-v3.webp",
+      "originalImage": "data/source-images/41.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/41/-Astera",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/33_68c16fcd01be7_1200.webp",
+      "sourceSha256": "8c71409cff1d323a994ad9ad96d570f1a837233b78f07e41d0112f668a456317",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "647761762bb25094915b4fdea4458a8460814989c0ce90b41a9bbfc640f5cab4"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "40",
+      "slug": "agt-flooring-perle-40",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Perle",
+        "en": "Perle"
+      },
+      "code": "806",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31 Box : 2.292m"
+      },
+      "image": "/catalog/branded/40-elmelegi-v3.webp",
+      "originalImage": "data/source-images/40.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/40/-Perle",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/32_68c16f83af5fb_1200.webp",
+      "sourceSha256": "43a1408bd6f522ec75441d633d3c70a7559320aa3efff3a959f0dd80cf4ccbdf",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "2e6ef3cbeeba626cb8d8d15bcacb4e95474150c932ee57de7b6652949fd2cf8a"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "39",
+      "slug": "agt-flooring-molette-39",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Molette",
+        "en": "Molette"
+      },
+      "code": "805",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/39-elmelegi-v3.webp",
+      "originalImage": "data/source-images/39.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/39/--Molette",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/31_68c16f4682e82_1200.webp",
+      "sourceSha256": "4f64b484ac1f35d8a8abd79d3b5ecda94c263497c0557f4eb112d44b16a2d09c",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "56ca89e025c9d778c9f95992d535db67cd14cedeb1cc3bb8f730cadcd4241823"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "38",
+      "slug": "agt-flooring-albana-38",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "Albana",
+        "en": "Albana"
+      },
+      "code": "804",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31 Box : 2.292m"
+      },
+      "image": "/catalog/branded/38-elmelegi-v3.webp",
+      "originalImage": "data/source-images/38.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/38/-Albana",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/30_68c16f06a40bb_1200.webp",
+      "sourceSha256": "1b39939ed7c275d2a3109cf4cf0a53dd107b967b9c7836a545474767a84fd0f1",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f484d6cb034344de23c4886145b0fffbc604336cca3e46e33d4d79551b524eab"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "37",
+      "slug": "agt-flooring-pigato-37",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "pigato",
+        "en": "pigato"
+      },
+      "code": "803",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/37-elmelegi-v3.webp",
+      "originalImage": "data/source-images/37.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/37/pigato",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/29_68c16eb7c82e9_1200.webp",
+      "sourceSha256": "8d4b85ef25f20b9c06fca2154a126d5374af05c8bcf30e749011d6c1e8d7fa91",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "240d2dfd6404a6982eb79652e9084ac62ee62967160d0206406f4e9682243299"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "36",
+      "slug": "agt-flooring-kaleo-36",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "kaleo",
+        "en": "kaleo"
+      },
+      "code": "802",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31Box : 2.292m"
+      },
+      "image": "/catalog/branded/36-elmelegi-v3.webp",
+      "originalImage": "data/source-images/36.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/36/-kaleo",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/28_68c16e7cc145a_1200.webp",
+      "sourceSha256": "0102269b36ccce6b7ef4874206d2008718f39790ff9990a47346c505b1ca232a",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "39f0ef855b94c914b1bd26a2a01193577a79546be7841c41aee8efbddf776b66"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "35",
+      "slug": "agt-flooring-anita-35",
+      "family": "flooring",
+      "category": "agt-flooring",
+      "categoryName": {
+        "ar": "أرضيات AGT",
+        "en": "AGT Flooring"
+      },
+      "name": {
+        "ar": "anita",
+        "en": "anita"
+      },
+      "code": "801",
+      "description": {
+        "ar": "أرضيات AGT",
+        "en": "HDF7.5mmAC3 / C31 Box : 2.292m"
+      },
+      "image": "/catalog/branded/35-elmelegi-v3.webp",
+      "originalImage": "data/source-images/35.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/35/-anita",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/28_68c16dc13671e_1200.webp",
+      "sourceSha256": "23ea7f0196bc08ad168eaa81658e046a2b5f849a10b77e08492c0ff5f36eaf62",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-a.png",
+        "floorStart": 620,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "d6b28bb657ddeb08fc2e2a8a874698bb04f7b1adda1b3abf6249025a0c1a7e79"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "175",
+      "slug": "classen-flooring-classen-175",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63275",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/175-elmelegi-v3.webp",
+      "originalImage": "data/source-images/175.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/175/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/167_68c6a30571904_1200.webp",
+      "sourceSha256": "c885188dcc0d20f5a61c2e4636523b26763224139a0168fe460e54e81fe69f09",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "66c90513f07bd218b0af34b997ab75152d2242b08c7bf54aeae623986d265972"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "174",
+      "slug": "classen-flooring-classen-174",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63270",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/174-elmelegi-v3.webp",
+      "originalImage": "data/source-images/174.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/174/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/166_68c6a2cb9942f_1200.webp",
+      "sourceSha256": "6a846bbfc22188de7f218bb065fe7945f3808f340f11c2a3de8059173fc1d070",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "1684c41e5d9fdf5e94108882cedaba16e189f922d03d04ef5fad755d973401a7"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "173",
+      "slug": "classen-flooring-classen-173",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63268",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/173-elmelegi-v3.webp",
+      "originalImage": "data/source-images/173.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/173/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/165_68c6a29683ed9_1200.webp",
+      "sourceSha256": "e7474dbf45656223d1d9750653d3802b61815fb050d4c1c9b49273fca6fa506d",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f9ec0349d820e26a896f9c2dd8b054821d7615df6bce817d57a1d73ea83a642d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "172",
+      "slug": "classen-flooring-classen-172",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63267",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33 Box : 1.179m"
+      },
+      "image": "/catalog/branded/172-elmelegi-v3.webp",
+      "originalImage": "data/source-images/172.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/172/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/164_68c6a2622277c_1200.webp",
+      "sourceSha256": "e6d8aa33a1bc2a14388dad55079d5fd267ccf00d1bb4ead12a37e4ddb8221a03",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "c7d7a7f4a88157cc6bbca8fceb8a827a4f1dc09d2da94fda6c67ddbebdab75b0"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "171",
+      "slug": "classen-flooring-classen-171",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63264",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/171-elmelegi-v3.webp",
+      "originalImage": "data/source-images/171.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/171/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/163_68c6a22d2e183_1200.webp",
+      "sourceSha256": "557839e884c160de6d934891343996cb7071a7d1d28b3ecc629fde8dc62e8910",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "3da8e836cdf2928e8690501638e31e3cd25d482ff7886c1577a0de75a7ea7d1e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "170",
+      "slug": "classen-flooring-classen-170",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63262",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/170-elmelegi-v3.webp",
+      "originalImage": "data/source-images/170.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/170/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/162_68c6a1ecbeb4d_1200.webp",
+      "sourceSha256": "99472d3bab0fb7f7c3a92f6e77fb0a2fbbe5963f80005a52eda59247402ae396",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "15b48c24cfa14c12f1b2b0450ca2b57ea0df68103a4ad779258f7972d00be894"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "169",
+      "slug": "classen-flooring-classen-169",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63061",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/169-elmelegi-v3.webp",
+      "originalImage": "data/source-images/169.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/169/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/161_68c6a1b3e278b_1200.webp",
+      "sourceSha256": "45cb5d5a8ea3c532dd5891d76899507bacc3dc7f6e71e3c31c95419de923966c",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "89c737e1eaa12066e2e47f90aa93bf8c6e0b0a5d41d5b3e56b2682c55c22be51"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "168",
+      "slug": "classen-flooring-classen-168",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "62708",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33 Box : 1.179m"
+      },
+      "image": "/catalog/branded/168-elmelegi-v3.webp",
+      "originalImage": "data/source-images/168.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/168/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/160_68c6a178285d5_1200.webp",
+      "sourceSha256": "0a4ac13b0b16c1a8746b6dc5c8d8651a1f58e25cb47a69bda248865f6428a68b",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "a657cf6eda5cbcab0260d19408bd09f52880de7c60cb4083ce296fae2381a02c"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "167",
+      "slug": "classen-flooring-classen-167",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "62706",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/167-elmelegi-v3.webp",
+      "originalImage": "data/source-images/167.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/167/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/159_68c6a14076286_1200.webp",
+      "sourceSha256": "44e7a3fa009b933538ac12045470ced9458ce2797ed5f43e818cb4be48813127",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "429d06974492ddd2bb082138387b98ef9acc7438aeddeae56bb340873835635d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "166",
+      "slug": "classen-flooring-classen-166",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "62705",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/166-elmelegi-v3.webp",
+      "originalImage": "data/source-images/166.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/166/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/158_68c6a078ee10c_1200.webp",
+      "sourceSha256": "67079ca37c76de69caeb1a24f1ddab7393630e119258184b7be0f3745ae993ae",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "ba28d0a859c179622e2bc295ae7b4cf3024d6eb94a4d9fc0fde0370428687e05"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "165",
+      "slug": "classen-flooring-classen-165",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "62704",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.179m"
+      },
+      "image": "/catalog/branded/165-elmelegi-v3.webp",
+      "originalImage": "data/source-images/165.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/165/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/157_68c6a03990de6_1200.webp",
+      "sourceSha256": "846603976d1d91914515d601571bc6f5492f6e9b62ca7f3707accc7c29ff6cc2",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "01eeea63dc4ed7d657dcf213ce651b1e578200f5a99712245cf81d6207ae1a51"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "164",
+      "slug": "classen-flooring-classen-164",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "62663",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33 Box : 1.179m"
+      },
+      "image": "/catalog/branded/164-elmelegi-v3.webp",
+      "originalImage": "data/source-images/164.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/164/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/156_68c69ffe67deb_1200.webp",
+      "sourceSha256": "be8693bb8297544d2d8f41e800b4da5ef676768e2418e98bb2e727e44c95c696",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "cd7dc197db07d42dcc4889a54a91b4a722470e33b455e6340f008940c3053c83"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "163",
+      "slug": "classen-flooring-classen-163",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "65360",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF10mmAC4 / C32Box : 1.973m"
+      },
+      "image": "/catalog/branded/163-elmelegi-v3.webp",
+      "originalImage": "data/source-images/163.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/163/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/155_68c69cf94370f_1200.webp",
+      "sourceSha256": "967e7f66d038a0114217c05383715cdb1703e5f5a4495ab5ee1d2352c3c243f0",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "3b3cabfcc2de3e0be8a46642a4e8a1f5664f01259e87b80765fb162f6257eb52"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "162",
+      "slug": "classen-flooring-classen-162",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63172",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF12mmAC5 / C33Box : 1.48m"
+      },
+      "image": "/catalog/branded/162-elmelegi-v3.webp",
+      "originalImage": "data/source-images/162.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/162/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/154_68c69ba102286_1200.webp",
+      "sourceSha256": "aa1795f5a0fdabc4c0f844b2ca30db49572d52033ad74c0f925c1237491503ed",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "08b25aa820bfc5a6b93e24d7c2e22a1701c6d5f82a46be56fd2a3d130ab7a28d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "161",
+      "slug": "classen-flooring-classen-161",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63169",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF12mmAC5 / C33Box : 1.48m"
+      },
+      "image": "/catalog/branded/161-elmelegi-v3.webp",
+      "originalImage": "data/source-images/161.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/161/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/153_68c69b508d272_1200.webp",
+      "sourceSha256": "29f31508bbb54e67e764cc452145116bf0088318ab6f827a6817b793e063bcfe",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f7d8a975f7e7c39f6d776a23d3791ba96b4b32d05ce1482d35d9190f76de3d11"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "160",
+      "slug": "classen-flooring-classen-160",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "63167",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF12mmAC5 / C33Box : 1.48m"
+      },
+      "image": "/catalog/branded/160-elmelegi-v3.webp",
+      "originalImage": "data/source-images/160.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/160/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/159_68c69ae403327_1200.webp",
+      "sourceSha256": "935d39503a695b7dcfbe201f93b123bad662028331e3c168c873833afdb8e53e",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "4a4454820301b3b31e691b38b6d65d2fc2ca4c2f4a4fa9e00b1871748d4db0fb"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "159",
+      "slug": "classen-flooring-classen-159",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "56691",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF8mmAC5 / C33Box : 1.973m"
+      },
+      "image": "/catalog/branded/159-elmelegi-v3.webp",
+      "originalImage": "data/source-images/159.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/159/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/151_68c699f8b7fe6_1200.webp",
+      "sourceSha256": "56a2ea45c27c3bd064b6ad0e1351176d47fb26fcd0e1c5c84775d1d1e9f510b7",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "baf9e69fe2a35b3a99f93698c02dbd115fadf76396de2bf9592e90ddf2724d0c"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "158",
+      "slug": "classen-flooring-classen-158",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "56580",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF10mmAC5 / C33Box : 1.624m"
+      },
+      "image": "/catalog/branded/158-elmelegi-v3.webp",
+      "originalImage": "data/source-images/158.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/158/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/150_68c69970d3e37_1200.webp",
+      "sourceSha256": "3491eca3ba85a60992b4aa49c5a898723b3b1c97094f0fed648e2997337c6ec0",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "9b5ff35c71b8a56131767803f379a9f26266dcc4d2f771dbb40f43fb55b1a426"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "157",
+      "slug": "classen-flooring-classen-157",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "54749",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF 12mm AC5 / C33Box : 1.624m"
+      },
+      "image": "/catalog/branded/157-elmelegi-v3.webp",
+      "originalImage": "data/source-images/157.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/157/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/150_68c69903d96a3_1200.webp",
+      "sourceSha256": "ae20a41f4944353488baab5f1469396ac0de004d12dc48f4278f860f353259fe",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-a.png",
+        "floorStart": 660,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "9a9dce96737ed12fffb5177f8871979e7b20d11dd411703363c804939656af30"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "156",
+      "slug": "classen-flooring-classen-156",
+      "family": "flooring",
+      "category": "classen-flooring",
+      "categoryName": {
+        "ar": "أرضيات CLASSEN",
+        "en": "CLASSEN Flooring"
+      },
+      "name": {
+        "ar": "Classen",
+        "en": "Classen"
+      },
+      "code": "53689",
+      "description": {
+        "ar": "أرضيات CLASSEN",
+        "en": "HDF10mmAC5 / C33Box : 1.624m"
+      },
+      "image": "/catalog/branded/156-elmelegi-v3.webp",
+      "originalImage": "data/source-images/156.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/156/Classen",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/149_68c69223e3635_1200.webp",
+      "sourceSha256": "76f298adb53d29101b219eb9c2a222d1160ddd6939cd35b40c46be37c6c0b6cb",
+      "composite": {
+        "background": "/backgrounds/flooring/classen-room-b.png",
+        "floorStart": 690,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "bbb9c24fd5f7979ff1aa815727566a9f23c5fc6510e9b53915df1e747cbb5b01"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "188",
+      "slug": "terraclick-flooring-sole-188",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Sole",
+        "en": "Sole"
+      },
+      "code": "D087",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/188-elmelegi-v3.webp",
+      "originalImage": "data/source-images/188.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/188/Sole",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/180_68c6afead109e_1200.webp",
+      "sourceSha256": "decc5175f1d381e6d9e69f28021a6e886757e9bed29fc0580485385d186f4039",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "3279352ab7dca9e0159f405f97e40f4a856cdbdc72ca5efc24612002cf253ae9"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "187",
+      "slug": "terraclick-flooring-lima-187",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Lima",
+        "en": "Lima"
+      },
+      "code": "A-29",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/187-elmelegi-v3.webp",
+      "originalImage": "data/source-images/187.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/187/Lima",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/179_68c6af864e849_1200.webp",
+      "sourceSha256": "2860733d21e9a39cae3ef1d44b5ff57e126f6134a05d05f55902ca9ef19f2c23",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "e1dd69cbd99f2c4e8322a5aee9ad3b4d17beedbd8488eae0b97f98f065ec0c8e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "186",
+      "slug": "terraclick-flooring-santorini-186",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Santorini",
+        "en": "Santorini"
+      },
+      "code": "A-25",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/186-elmelegi-v3.webp",
+      "originalImage": "data/source-images/186.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/186/Santorini",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/178_68c6af4758a62_1200.webp",
+      "sourceSha256": "553b134b81cbe386e8fca31b0838d0146ad3a1ad08a980e159fdcb8519a6c5da",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f28037222727ff3b7b4f209f126a88cccbd137bb564710445792699e9fbb4644"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "185",
+      "slug": "terraclick-flooring-sevilla-185",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Sevilla",
+        "en": "Sevilla"
+      },
+      "code": "A-20",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/185-elmelegi-v3.webp",
+      "originalImage": "data/source-images/185.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/185/Sevilla",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/177_68c6af0410558_1200.webp",
+      "sourceSha256": "2c390f734e338868f6119480b976eaa01bef6d164f1b3553472bc4b0ca8be5a9",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "edf6bf9b2168a4e5e0b2a632ce815b19dbbe6063bd35cba37f3bad0fccdf7024"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "184",
+      "slug": "terraclick-flooring-lara-184",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Lara",
+        "en": "Lara"
+      },
+      "code": "741",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/184-elmelegi-v3.webp",
+      "originalImage": "data/source-images/184.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/184/Lara",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/176_68c6ae182a75a_1200.webp",
+      "sourceSha256": "33c801666d91e960277bea6a1bc5249d66bb6011bbfcd77cb096f0dd847e3de2",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "6e7d61ae9b0778566ae7bfbce7d4f4c2ace8557887ca2b50e44368616768ad63"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "183",
+      "slug": "terraclick-flooring-truva-183",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Truva",
+        "en": "Truva"
+      },
+      "code": "719",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/183-elmelegi-v3.webp",
+      "originalImage": "data/source-images/183.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/183/Truva",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/181_68c6addf92b5a_1200.webp",
+      "sourceSha256": "9b5868ed1c7fef28cb50d31a842a447d3704e42c743cf50d3e36aa86834ba824",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "e89786451b5424ad9ed038b30a5ba419695f171cc3a67c6711187567f0dfe5c9"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "182",
+      "slug": "terraclick-flooring-roma-182",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Roma",
+        "en": "Roma"
+      },
+      "code": "633",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31Box : 2.3237m"
+      },
+      "image": "/catalog/branded/182-elmelegi-v3.webp",
+      "originalImage": "data/source-images/182.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/182/Roma",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/174_68c6ad75ae14c_1200.webp",
+      "sourceSha256": "d8c31ba1f394a26fa0065d4129d555608f0ad40d9f5ab6268e200844d0193f07",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "5790c9a9db010185263b90af5611ea02e8604deb3fcc2fecfeb4ad13f8c1875e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "181",
+      "slug": "terraclick-flooring-bayez-mese-181",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Bayez Mese",
+        "en": "Bayez Mese"
+      },
+      "code": "324",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF8mmAC3 / C31 Box : 2.3237m"
+      },
+      "image": "/catalog/branded/181-elmelegi-v3.webp",
+      "originalImage": "data/source-images/181.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/181/Bayez-Mese",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/173_68c6ad357799c_1200.webp",
+      "sourceSha256": "12cf6f093404fe18294b3bc71855f41e335f49a13b2cdcb1662ae252d39ae154",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "0c2c1cff652582e8a2679eac1d36dd7458a18947f1cfcc13779ebef734adfa7c"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "180",
+      "slug": "terraclick-flooring-amber-mese-180",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Amber Mese",
+        "en": "Amber Mese"
+      },
+      "code": "S-60",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF7mmAC3 / C31 Box : 2.7873m"
+      },
+      "image": "/catalog/branded/180-elmelegi-v3.webp",
+      "originalImage": "data/source-images/180.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/180/Amber-Mese",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/172_68c6a6ad1edf3_1200.webp",
+      "sourceSha256": "a1949a09026326edecc040434496c0a4634b66dc850ce2de35fbf8c9d3a4b518",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "370c59ee1802b4d97ee713efcfe17e278d6559cea3d7b005185b7c349599d1a2"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "179",
+      "slug": "terraclick-flooring-kristal-mese-179",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "` Kristal Mese",
+        "en": "` Kristal Mese"
+      },
+      "code": "A-34",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF7mmAC3 / C31 Box : 2.7873m"
+      },
+      "image": "/catalog/branded/179-elmelegi-v3.webp",
+      "originalImage": "data/source-images/179.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/179/`-Kristal-Mese",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/171_68c6a6731f889_1200.webp",
+      "sourceSha256": "24fb404417be36dea2ddef4eac4869cb33cdb57e2f07ebc27b1253bbb13b55fc",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "aa5d937fbd569f4c7ed175ea1c3200aaf660b3556d57e2f29da60cb2e616ef60"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "178",
+      "slug": "terraclick-flooring-topaz-mese-178",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Topaz Mese",
+        "en": "Topaz Mese"
+      },
+      "code": "A-33",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF7mmAC3 / C31Box : 2.7873m"
+      },
+      "image": "/catalog/branded/178-elmelegi-v3.webp",
+      "originalImage": "data/source-images/178.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/178/Topaz-Mese",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/170_68c6a629b3f23_1200.webp",
+      "sourceSha256": "2b783b7d471a5df8c4c65e55d3228afa1266e0229b3ee7da8989dc326b933eb4",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "85160ff8915cd9c5c635d3dd6e3132a4b6012881b622a49d12b4568fbcfccdd3"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "177",
+      "slug": "terraclick-flooring-akik-mese-177",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Akik Mese",
+        "en": "Akik Mese"
+      },
+      "code": "A-32",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF7mmAC3 / C31Box : 2.7873m"
+      },
+      "image": "/catalog/branded/177-elmelegi-v3.webp",
+      "originalImage": "data/source-images/177.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/177/Akik-Mese",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/169_68c6a5eb75430_1200.webp",
+      "sourceSha256": "31d4a98515e88a733cfad14b4a52d7f351dfb846d81b65f0f53c9c4ee729d00a",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-b.png",
+        "floorStart": 675,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "7e369392d7b98763c4f70b887a1430d1fb9132928d166013163832bc1e744e4e"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "176",
+      "slug": "terraclick-flooring-jasper-oak-176",
+      "family": "flooring",
+      "category": "terraclick-flooring",
+      "categoryName": {
+        "ar": "أرضيات TerraClick",
+        "en": "TerraClick Flooring"
+      },
+      "name": {
+        "ar": "Jasper Oak",
+        "en": "Jasper Oak"
+      },
+      "code": "A-31",
+      "description": {
+        "ar": "أرضيات TerraClick",
+        "en": "HDF7mmAC3 / C31Box : 2.7873m"
+      },
+      "image": "/catalog/branded/176-elmelegi-v3.webp",
+      "originalImage": "data/source-images/176.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/176/Jasper-Oak",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/168_68c6a5a072898_1200.webp",
+      "sourceSha256": "df8104930042107cd72e80d13e4a5cfa74b6aa5f215c57d2063f23f749a1c846",
+      "composite": {
+        "background": "/backgrounds/flooring/terraclick-room-a.png",
+        "floorStart": 685,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "7246c87a70d6bd9a9e7edc0799525639a4ae40ecb956988ab3d5050459b767e4"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "196",
+      "slug": "varioclic-flooring-stockholm-196",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Stockholm",
+        "en": "Stockholm"
+      },
+      "code": "D-04",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC5 / C33Box : 2.3237m"
+      },
+      "image": "/catalog/branded/196-elmelegi-v3.webp",
+      "originalImage": "data/source-images/196.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/196/Stockholm",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/188_68c6b41db41cc_1200.webp",
+      "sourceSha256": "72fd88ee9e7d14b89477a9436503021851154b4b06b10cab74dc8eb9d7b2adb3",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "d89224347edba9a4895efde05489150bdba04feaac0a91334e5a18667af4acd6"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "195",
+      "slug": "varioclic-flooring-stilo-berlin-acs-195",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Stilo Berlin Acs",
+        "en": "Stilo Berlin Acs"
+      },
+      "code": "D-03",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC5 / C33Box : 2.3237m"
+      },
+      "image": "/catalog/branded/195-elmelegi-v3.webp",
+      "originalImage": "data/source-images/195.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/195/Stilo-Berlin-Acs",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/187_68c6b3dd47f3a_1200.webp",
+      "sourceSha256": "b9d94b3a70fb82385d999ddb3ee5ca7fe0aa205dfd8209fef7c53e87cb4ed7d2",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-b.png",
+        "floorStart": 650,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "b528699c3b27f41cb7fbaca71ab62001911151c1734f438ad24d921de999b678"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "194",
+      "slug": "varioclic-flooring-movido-194",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Movido",
+        "en": "Movido"
+      },
+      "code": "C-77",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC5 / C33Box : 2.3237m"
+      },
+      "image": "/catalog/branded/194-elmelegi-v3.webp",
+      "originalImage": "data/source-images/194.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/194/Movido",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/186_68c6b3939ed1b_1200.webp",
+      "sourceSha256": "e56648c5c33489fbd9b819ef03883cd367e54409f756b73054e86eb6352ed201",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "1b4fbfee04e1ded44bc93dbb66a6bbe31e29086c0bb776510509b5f5a4ba6f02"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "193",
+      "slug": "varioclic-flooring-alto-193",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Alto",
+        "en": "Alto"
+      },
+      "code": "C-73",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC5 / C33Box : 2.3237m"
+      },
+      "image": "/catalog/branded/193-elmelegi-v3.webp",
+      "originalImage": "data/source-images/193.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/193/Alto",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/185_68c6b34ee6224_1200.webp",
+      "sourceSha256": "a01f3ea0345228239990f6f8c221a3170cb4df55a517c6256f13f65d63bbd3df",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-b.png",
+        "floorStart": 650,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "2519e813bd57316850b234a5df2e3c0630a843e12128ac3207d1ecc959aebbd3"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "192",
+      "slug": "varioclic-flooring-inebolu-192",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Inebolu",
+        "en": "Inebolu"
+      },
+      "code": "825",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC4 / C32Box : 2.3237m"
+      },
+      "image": "/catalog/branded/192-elmelegi-v3.webp",
+      "originalImage": "data/source-images/192.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/192/Inebolu",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/184_68c6b29886c3f_1200.webp",
+      "sourceSha256": "15005f06eac288879eac85a3697ecf34b06c839e3813bae9518c604fe89038c6",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "0eab2351b65580448f4eb411d047933cc7617ef2ec8cf7d18e98379fcb060824"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "191",
+      "slug": "varioclic-flooring-koyesgiz-191",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Koyesgiz",
+        "en": "Koyesgiz"
+      },
+      "code": "836",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC4 / C32Box : 2.3237m"
+      },
+      "image": "/catalog/branded/191-elmelegi-v3.webp",
+      "originalImage": "data/source-images/191.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/191/Koyesgiz",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/183_68c6b1ce72510_1200.webp",
+      "sourceSha256": "dfefd717b3289b39514bc9a78978404aaa5c9c9e18d47c73cf5831772ff6206a",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-b.png",
+        "floorStart": 650,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "09649971aa06d86d05c1388fed59f07fe14268bc51b6cdca41a2210ed5b3741f"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "190",
+      "slug": "varioclic-flooring-manyas-190",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Manyas",
+        "en": "Manyas"
+      },
+      "code": "645",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC4 / C32Box : 2.3237m"
+      },
+      "image": "/catalog/branded/190-elmelegi-v3.webp",
+      "originalImage": "data/source-images/190.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/190/Manyas",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/182_68c6b18225762_1200.webp",
+      "sourceSha256": "810e0efa4a3ced9fea206e8e9188e613304ad2c007911bc937f0911e687f0dd4",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "4c1de74728f08a927e0ea198605c2646dbcab4e5f54717a2a888c0a07ecdc281"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "189",
+      "slug": "varioclic-flooring-akasya-189",
+      "family": "flooring",
+      "category": "varioclic-flooring",
+      "categoryName": {
+        "ar": "أرضيات VarioClic",
+        "en": "VarioClic Flooring"
+      },
+      "name": {
+        "ar": "Akasya",
+        "en": "Akasya"
+      },
+      "code": "336",
+      "description": {
+        "ar": "أرضيات VarioClic",
+        "en": "HDF8mmAC4 / C32Box : 2.3237m"
+      },
+      "image": "/catalog/branded/189-elmelegi-v3.webp",
+      "originalImage": "data/source-images/189.webp",
+      "sourceUrl": "https://elsalam-decoration.com/en/product/189/Akasya",
+      "sourceImageUrl": "https://elsalam-decoration.com/img/products/181_68c6b13e7d62a_1200.webp",
+      "sourceSha256": "60979202a6e93080a6824c03cd4d3951ddef292585379037eba17118caeb5a55",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-b.png",
+        "floorStart": 650,
+        "sampleCrop": {
+          "left": 698,
+          "top": 701,
+          "width": 427,
+          "height": 577
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "9d94f9b2d2733612b334f2222855b311ba6fae38c76c4dc138b5fd3a6c8f000d"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc001",
+      "slug": "spc-flooring-heritage-1223-24",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC هيريتج 1223-24",
+        "en": "SPC Flooring Heritage 1223-24"
+      },
+      "code": "1223-24",
+      "description": {
+        "ar": "مجموعة WoodLine، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "WoodLine collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc001-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc001-1223-24.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-2",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-2",
+      "sourceSha256": "26568aa9633f94692b91bdda5ea99f82dd9a9d0b6dfda77c1bf0766fc41fbaf5",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 2,
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "8ce404975930b27b4820b871f5decb70b46d557140f11fbb76473a1bac11d0f9"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc002",
+      "slug": "spc-flooring-cedar-1113-37",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC سيدر 1113-37",
+        "en": "SPC Flooring Cedar 1113-37"
+      },
+      "code": "1113-37",
+      "description": {
+        "ar": "مجموعة WoodLine، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "WoodLine collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc002-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc002-1113-37.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-3",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-3",
+      "sourceSha256": "79532b50f50ee631497f84995613392a4f5e6dbd651d4e3a96f186824363a2ef",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 3,
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "35f2c861519e654bbc683ce0b5bc3e63ec20d3c54968242899f3198bffbc2d16"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc003",
+      "slug": "spc-flooring-earth-ysd-1328-3",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC إيرث YSD 1328-3",
+        "en": "SPC Flooring Earth YSD 1328-3"
+      },
+      "code": "YSD 1328-3",
+      "description": {
+        "ar": "مجموعة Majestic Forest، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "Majestic Forest collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc003-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc003-ysd-1328-3.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-4",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-4",
+      "sourceSha256": "cd087536e92f674c59a80fe04555e37baf8c5a6293d3605c5ce1bd05d953486a",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 4,
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "f11a2803e3884a2bed97de868a8b267e80c082f55822ad978f5b0f86bf80030b"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc004",
+      "slug": "spc-flooring-barkwood-10381-15",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC باركوود 10381-15",
+        "en": "SPC Flooring Barkwood 10381-15"
+      },
+      "code": "10381-15",
+      "description": {
+        "ar": "مجموعة WoodLine، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "WoodLine collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc004-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc004-10381-15.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-5",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-5",
+      "sourceSha256": "65034ac896db66f7635ed69c0260ebfde859ae6f00c5e0aaa342b15db47921b5",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 5,
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "5cfd08b811824a75311486c919ed0d4b30589e1a692966064cbc8fb1d3684e50"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc005",
+      "slug": "spc-flooring-barkwood-3014-8",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC باركوود 3014-8",
+        "en": "SPC Flooring Barkwood 3014-8"
+      },
+      "code": "3014-8",
+      "description": {
+        "ar": "مجموعة WoodLine، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "WoodLine collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc005-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc005-3014-8.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-6",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-6",
+      "sourceSha256": "454cde8c6c48f5c297b1edd69d914c9164694cec28bd1f08a85a633870091d3a",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 6,
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "b631bbc8644f8f7bd077e5bf8db782781a7f47dc7e86c7e845d4787d21493254"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc006",
+      "slug": "spc-flooring-barkwood-1359-3",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC باركوود 1359-3",
+        "en": "SPC Flooring Barkwood 1359-3"
+      },
+      "code": "1359-3",
+      "description": {
+        "ar": "مجموعة WoodLine، أرضيات SPC مصرية، مقاومة للمياه بنسبة 100٪، سُمك 5 مم، فئة مقاومة للاحتكاك 33.",
+        "en": "WoodLine collection. Egyptian SPC flooring, 100% waterproof, 5 mm thickness, abrasion class 33."
+      },
+      "image": "/catalog/branded/spc006-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc006-1359-3.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-7",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/pdf/page-7",
+      "sourceSha256": "3af1c891a4e51deffeac321580ba6e0b47fcf3afe6ede718269a9fa28e13e766",
+      "sourceSampleCrop": {
+        "left": 29,
+        "top": 309,
+        "width": 247,
+        "height": 569
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "SPC KAMSTON-1.pdf",
+      "sourcePage": 7,
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 29,
+          "top": 309,
+          "width": 247,
+          "height": 569
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "4586f73808210f672e3e1d3ac9d8e5c4f3142fb8bec146194f61bd164ee09eed"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc007",
+      "slug": "turkish-spc-herringbone-135",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC تركي هيرينغبون 135",
+        "en": "Turkish SPC Herringbone 135"
+      },
+      "code": "135",
+      "description": {
+        "ar": "أرضيات SPC تركية بنمط هيرينغبون، مقاس 75 × 15 سم، سُمك 5 مم، فئة مقاومة للاحتكاك 33، تغطية العبوة 1.80 م².",
+        "en": "Turkish SPC herringbone flooring, 75 × 15 cm, 5 mm thickness, abrasion class 33, 1.80 m² box coverage."
+      },
+      "image": "/catalog/branded/spc007-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc007-turkish-herringbone-135.jpg",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/whatsapp/code-135",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/whatsapp/code-135",
+      "sourceSha256": "8ee5371db3fae08a1138c8718794511729dcb8581540bd4fbbdef01d072abf95",
+      "sourceSampleCrop": {
+        "left": 100,
+        "top": 180,
+        "width": 680,
+        "height": 900
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "WhatsApp Image 2026-08-19 at 12.14.29.jpeg",
+      "composite": {
+        "background": "/backgrounds/flooring/agt-room-b.png",
+        "floorStart": 625,
+        "sampleCrop": {
+          "left": 100,
+          "top": 180,
+          "width": 680,
+          "height": 900
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "6e2b30b1e22c5a4000a172236fe47455114673826d7d376c860467bd3f33f29a"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    },
+    {
+      "id": "spc008",
+      "slug": "turkish-spc-133",
+      "family": "flooring",
+      "category": "spc-flooring",
+      "categoryName": {
+        "ar": "أرضيات SPC",
+        "en": "SPC Flooring"
+      },
+      "name": {
+        "ar": "أرضيات SPC تركي 133",
+        "en": "Turkish SPC 133"
+      },
+      "code": "133",
+      "description": {
+        "ar": "أرضيات SPC تركية، مقاس 75 × 15 سم، سُمك 5 مم، فئة مقاومة للاحتكاك 33، تغطية العبوة 1.80 م².",
+        "en": "Turkish SPC flooring, 75 × 15 cm, 5 mm thickness, abrasion class 33, 1.80 m² box coverage."
+      },
+      "image": "/catalog/branded/spc008-elmelegi-v3.webp",
+      "originalImage": "data/source-images/spc-flooring/spc008-turkish-133-recovered.png",
+      "sourceUrl": "customer-upload://2026-08-19-spc-flooring/whatsapp/code-133-visible-sample",
+      "sourceImageUrl": "customer-upload://2026-08-19-spc-flooring/whatsapp/code-133-visible-sample",
+      "sourceSha256": "92753ffe06704356bbaac35eeb2ac15acb5bbf6546a15469f4fc3ef55e4c71ee",
+      "sourceSampleCrop": {
+        "left": 0,
+        "top": 0,
+        "width": 450,
+        "height": 576
+      },
+      "uploadBatch": "2026-08-19-spc-flooring",
+      "sourceDocument": "Screenshot 2026-08-19 at 12.28.59 PM.png",
+      "sourceRecovery": "Exact visible material strip mirrored vertically; no invented product imagery.",
+      "composite": {
+        "background": "/backgrounds/flooring/varioclic-room-a.png",
+        "floorStart": 590,
+        "sampleCrop": {
+          "left": 0,
+          "top": 0,
+          "width": 450,
+          "height": 576
+        },
+        "samplePlacement": {
+          "left": 840,
+          "top": 980,
+          "width": 300,
+          "height": 405
+        },
+        "exactSamplePixelHash": "7e27609952d09dbbcae07a7ea37d88559e4f8a7a20f412e3861db7a4d33c781c"
+      },
+      "imageWidth": 1200,
+      "imageHeight": 1500
+    }
+  ]
+}
